@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Enter remaining range</title>
+
+</head>
+<body>
+<div>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#3CF2A0}a:hover{color:#7DF7C0}
+button{font-family:inherit}
+</style>
+
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #0A0E13; font-family: Inter, system-ui, sans-serif; color: #F3F6F9;">
+
+  <svg width="390" height="844" viewBox="0 0 390 844" style="position: absolute; left: 0; top: 0;" aria-hidden="true">
+    <rect width="390" height="844" fill="#0D1218"></rect>
+    <rect x="250" y="140" width="110" height="90" rx="16" fill="#0F1D17"></rect>
+    <g stroke="#161E28" stroke-width="5" fill="none"><path d="M0 110 H390 M0 250 H390 M64 0 V844 M196 0 V844 M318 0 V844 M0 180 H390"></path></g>
+    <g stroke="#283443" stroke-width="13" fill="none" stroke-linecap="round"><path d="M250 -10 C 240 200, 290 400, 260 860"></path><path d="M-10 320 C 100 310, 200 350, 400 290"></path></g>
+    <rect width="390" height="844" fill="rgba(5,8,11,0.55)"></rect>
+  </svg>
+
+  <div style="position: absolute; left: 0; right: 0; top: 176px; bottom: 0; background: #121820; border-radius: 32px 32px 0 0; border-top: 1px solid rgba(255,255,255,0.08); padding: 10px 20px 34px; display: flex; flex-direction: column; gap: 22px; box-sizing: border-box;">
+    <div style="width: 40px; height: 5px; border-radius: 3px; background: rgba(255,255,255,0.18); align-self: center;"></div>
+
+    <div style="display: flex; align-items: flex-start; justify-content: space-between;">
+      <div style="display: flex; flex-direction: column; gap: 6px;">
+        <h1 style="margin: 0; font: 600 24px 'Space Grotesk', sans-serif; letter-spacing: -0.4px;">How far can you go?</h1>
+        <p style="margin: 0; font: 400 14px Inter, sans-serif; color: #A3AEBB;">Enter the range shown on your dashboard.</p>
+      </div>
+      <button aria-label="Close" style="width: 40px; height: 40px; border-radius: 50%; border: 0; background: #19212B; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F3F6F9" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+      </button>
+    </div>
+
+    <!-- big readout -->
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 18px 0 6px;">
+      <div style="display: flex; align-items: baseline; gap: 8px;">
+        <span style="font: 700 84px 'Space Grotesk', sans-serif; letter-spacing: -3px; line-height: 1; color: #F3F6F9;">87</span>
+        <span style="font: 600 24px 'Space Grotesk', sans-serif; color: #3CF2A0;">km</span>
+      </div>
+      <span style="font: 500 13px Inter, sans-serif; color: #A3AEBB;">Usable range after 10% reserve: <span style="color: #F3F6F9; font-weight: 600;">78 km</span></span>
+    </div>
+
+    <!-- slider -->
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <div style="position: relative; height: 44px; display: flex; align-items: center;">
+        <div style="position: absolute; left: 0; right: 0; height: 10px; border-radius: 5px; background: #222C38;"></div>
+        <div style="position: absolute; left: 0; width: 43%; height: 10px; border-radius: 5px; background: #3CF2A0;"></div>
+        <div style="position: absolute; left: calc(43% - 14px); width: 28px; height: 28px; border-radius: 50%; background: #F3F6F9; border: 4px solid #3CF2A0; box-sizing: border-box; box-shadow: 0 0 0 8px rgba(60,242,160,0.15);"></div>
+        <input type="range" min="0" max="200" value="87" aria-label="Remaining range in kilometres" style="position: absolute; left: 0; right: 0; width: 100%; opacity: 0; height: 44px; margin: 0;">
+      </div>
+      <div style="display: flex; justify-content: space-between; font: 500 12px Inter, sans-serif; color: #7D8898;"><span>0</span><span>50</span><span>100</span><span>150</span><span>200 km</span></div>
+    </div>
+
+    <!-- presets -->
+    <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px;">
+      <button style="height: 44px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.08); background: #19212B; color: #F3F6F9; font: 600 14px 'Space Grotesk', sans-serif;">25</button>
+      <button style="height: 44px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.08); background: #19212B; color: #F3F6F9; font: 600 14px 'Space Grotesk', sans-serif;">50</button>
+      <button style="height: 44px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.08); background: #19212B; color: #F3F6F9; font: 600 14px 'Space Grotesk', sans-serif;">100</button>
+      <button style="height: 44px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.08); background: #19212B; color: #F3F6F9; font: 600 14px 'Space Grotesk', sans-serif;">150</button>
+    </div>
+
+    <!-- options -->
+    <div style="display: flex; flex-direction: column; border-radius: 18px; background: #19212B; border: 1px solid rgba(255,255,255,0.06);">
+      <label style="display: flex; align-items: center; gap: 12px; padding: 14px 16px; min-height: 52px; box-sizing: border-box;">
+        <span style="flex-grow: 1; display: flex; flex-direction: column; gap: 2px;">
+          <span style="font: 600 14px Inter, sans-serif;">Keep a safety reserve</span>
+          <span style="font: 400 12px Inter, sans-serif; color: #A3AEBB;">Only show chargers you reach with 10% to spare</span>
+        </span>
+        <input type="checkbox" checked aria-label="Keep a safety reserve" style="position: absolute; opacity: 0; width: 1px; height: 1px;">
+        <span aria-hidden="true" style="width: 50px; height: 30px; border-radius: 15px; background: #3CF2A0; position: relative; flex-shrink: 0;"><span style="position: absolute; right: 3px; top: 3px; width: 24px; height: 24px; border-radius: 50%; background: #04130C;"></span></span>
+      </label>
+      <div style="height: 1px; background: rgba(255,255,255,0.06); margin: 0 16px;"></div>
+      <div style="display: flex; align-items: center; gap: 12px; padding: 12px 16px;">
+        <span style="flex-grow: 1; font: 600 14px Inter, sans-serif;">Units</span>
+        <div role="group" aria-label="Units" style="display: flex; padding: 3px; border-radius: 12px; background: #0F141B;">
+          <button aria-pressed="true" style="height: 34px; padding: 0 16px; border-radius: 10px; border: 0; background: #2A3442; color: #F3F6F9; font: 600 13px Inter, sans-serif;">km</button>
+          <button aria-pressed="false" style="height: 34px; padding: 0 16px; border-radius: 10px; border: 0; background: transparent; color: #A3AEBB; font: 600 13px Inter, sans-serif;">mi</button>
+        </div>
+      </div>
+    </div>
+
+    <a href="03-chargers-in-range.html" style="margin-top: auto; height: 58px; border-radius: 18px; background: #3CF2A0; color: #04130C; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 10px; font: 700 16px Inter, sans-serif; box-shadow: 0 14px 34px rgba(60,242,160,0.3);">
+      Show reachable chargers
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#04130C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+    </a>
+  </div>
+</div>
+</div>
+
+</body>
+</html>

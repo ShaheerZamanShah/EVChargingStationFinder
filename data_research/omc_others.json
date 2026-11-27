@@ -1,0 +1,582 @@
+[
+  {
+    "name": "APL Hassan Filling Station, Blue Area (Jinnah Avenue)",
+    "operator": "Attock Petroleum Limited (APL)",
+    "address": "Hassan Filling Station, Jinnah Avenue, G-7/3 Blue Area, Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.7167069,
+    "lng": 73.0675525,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 180,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://www.apl.com.pk/locator-data/GasStations.js",
+      "https://beta.openchargemap.org/poi/details/479896",
+      "https://www.apl.com.pk/",
+      "https://en.dailypakistan.com.pk/26-Jul-2020/pakistan-gets-maiden-electric-vehicle-charger-unit",
+      "https://propakistani.pk/2020/07/20/attock-petroleum-to-inaugurate-an-electric-car-charging-station-in-islamabad/",
+      "https://propakistani.pk/2024/09/26/attock-petroleum-to-set-up-ev-charging-facility-at-its-fuel-stations/",
+      "https://dailytimes.com.pk/1229360/attock-petroleum-expands-ev-charging-network/"
+    ],
+    "notes": "APL COCO site (locator code 20101007300020003001). First APL EV charger, set up July 2020 on Jinnah Avenue; upgraded per APL Annual Report 2023-24. OCM-479896 lists 1x CCS2 180 kW DC at 33.71672,73.06782 (about 25 m from the APL locator point). APL reports state its 3 original chargers are 180 kW fast chargers."
+  },
+  {
+    "name": "APL Garrison Filling Station, Jhanda Chichi",
+    "operator": "Attock Petroleum Limited (APL)",
+    "address": "Garrison Filling Station, Jhanda Chichi, Old Airport Road, Rawalpindi",
+    "city": "Rawalpindi",
+    "province": "Punjab",
+    "lat": 33.588243,
+    "lng": 73.0750129,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": null,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://www.apl.com.pk/locator-data/GasStations.js",
+      "https://beta.openchargemap.org/poi/details/479903",
+      "https://www.apl.com.pk/",
+      "https://propakistani.pk/2024/09/26/attock-petroleum-to-set-up-ev-charging-facility-at-its-fuel-stations/",
+      "https://dailytimes.com.pk/1229360/attock-petroleum-expands-ev-charging-network/"
+    ],
+    "notes": "APL COCO site (locator code 20101008600020003001). Charger commissioned per APL Annual Report 2023-24. OCM-479903 lists 1x CCS2 DC (power not stated), usage cost 110 per unit. Probably one of APL's three original 180 kW chargers, but the power is not confirmed for this site."
+  },
+  {
+    "name": "APL EV Charger, Islamabad Club",
+    "operator": "Attock Petroleum Limited (APL)",
+    "address": "Islamabad Club, Club Road / Murree Road, Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.7050573,
+    "lng": 73.1059512,
+    "coord_source": "geocoded_address",
+    "connectors": [],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://www.apl.com.pk/",
+      "https://propakistani.pk/2024/09/26/attock-petroleum-to-set-up-ev-charging-facility-at-its-fuel-stations/",
+      "https://dailytimes.com.pk/1229360/attock-petroleum-expands-ev-charging-network/"
+    ],
+    "notes": "APL website: 'we currently offer our services at the Islamabad Club, Jinnah Avenue, and the Garrison'. Commissioned per APL Annual Report 2023-24. This is not an APL fuel outlet and does not appear in the APL locator. The coordinate is the OSM/Photon centroid of the Islamabad Club grounds, and the exact charger spot inside the club is unknown. The club may restrict access to members. Connector and power are not published, though APL says its 3 original chargers are 180 kW."
+  },
+  {
+    "name": "APL Model Filling Station, F-11 Markaz",
+    "operator": "Attock Petroleum Limited (APL) with HUBCO Green",
+    "address": "Plot No. 32, Hilal Road, F-11 Markaz, Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.68551,
+    "lng": 72.98573,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://hubcogreen.com/",
+      "https://hubcogreen.com/charging/",
+      "https://www.apl.com.pk/locator-data/GasStations.js",
+      "https://dps.psx.com.pk/download/document/283611.pdf",
+      "https://beta.openchargemap.org/poi/details/480715"
+    ],
+    "notes": "Listed on the HUBCO Green station map as 'APL - F11 Markaz' (60 kW). APL Annual Report 2026 says charging was commissioned at Model Filling Station. The coordinate comes from HUBCO Green's locator and matches the APL locator (33.6853624,72.98567802). OCM-480715 shows 2x 60 kW DC 'Hubco' units but still marks the site 'Planned', which looks stale. HUBCO Green says all its chargers are CCS2. The charger count of 2 comes from OCM."
+  },
+  {
+    "name": "APL Hakla Service Area (South), M-1",
+    "operator": "Attock Petroleum Limited (APL) with HUBCO Green",
+    "address": "Hakla Service Area, Islamabad-Peshawar Motorway M-1, near Hakla interchange",
+    "city": "Hakla",
+    "province": "Punjab",
+    "lat": 33.62584,
+    "lng": 72.84782,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://hubcogreen.com/",
+      "https://hubcogreen.com/charging/",
+      "https://www.apl.com.pk/locator-data/GasStations.js",
+      "https://dps.psx.com.pk/download/document/283611.pdf"
+    ],
+    "notes": "HUBCO Green locator entry 'HGL - APL Hakla (S)', 120 kW. APL Annual Report 2026 says charging was commissioned at Hakla Service Station. The north/south labels are swapped between sources: APL's locator calls this point 'North' (33.62587,72.847937). The point is in Attock District, Punjab, at the M-1 start near Islamabad."
+  },
+  {
+    "name": "APL Hakla Service Area (North), M-1",
+    "operator": "Attock Petroleum Limited (APL) with HUBCO Green",
+    "address": "Hakla Service Area, Islamabad-Peshawar Motorway M-1, near Hakla interchange",
+    "city": "Hakla",
+    "province": "Punjab",
+    "lat": 33.63213,
+    "lng": 72.84182,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://hubcogreen.com/",
+      "https://hubcogreen.com/charging/",
+      "https://www.apl.com.pk/locator-data/GasStations.js",
+      "https://dps.psx.com.pk/download/document/283611.pdf"
+    ],
+    "notes": "HUBCO Green locator entry 'HGL - APL Hakla (N)', 120 kW. APL's locator calls this point 'South' (33.63193,72.84172), so the bound labels differ between sources."
+  },
+  {
+    "name": "APL Dandewal (Painsra) Service Area (South), M-4",
+    "operator": "Attock Petroleum Limited (APL) with HUBCO Green",
+    "address": "Dandewal Service Area (South), 205 km M-4 Faisalabad-Multan Motorway, near Pensra interchange",
+    "city": "Painsra",
+    "province": "Punjab",
+    "lat": 31.3487,
+    "lng": 72.79834,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://hubcogreen.com/",
+      "https://hubcogreen.com/charging/",
+      "https://www.apl.com.pk/locator-data/GasStations.js",
+      "https://dps.psx.com.pk/download/document/287510.pdf",
+      "https://dps.psx.com.pk/download/document/283611.pdf"
+    ],
+    "notes": "HUBCO Green locator entry 'HGL - APL Painsra (S)', 120 kW. APL's Q1 FY2027 report (quarter to 30 Sep 2026) says the Dandewal Service Area chargers on M-4 are now operational with HUBCO Green. APL locator point: 31.347363,72.80123."
+  },
+  {
+    "name": "APL Dandewal (Painsra) Service Area (North), M-4",
+    "operator": "Attock Petroleum Limited (APL) with HUBCO Green",
+    "address": "Dandewal Service Area (North), 205 km M-4 Faisalabad-Multan Motorway, near Pensra interchange",
+    "city": "Painsra",
+    "province": "Punjab",
+    "lat": 31.34959,
+    "lng": 72.79716,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://hubcogreen.com/",
+      "https://hubcogreen.com/charging/",
+      "https://www.apl.com.pk/locator-data/GasStations.js",
+      "https://dps.psx.com.pk/download/document/287510.pdf",
+      "https://dps.psx.com.pk/download/document/283611.pdf"
+    ],
+    "notes": "HUBCO Green locator entry 'HGL - APL Painsra (N)', 120 kW. APL Q1 FY2027 report says it is operational. APL locator point: 31.350662,72.795296."
+  },
+  {
+    "name": "APL Rashakai Service Area, M-1",
+    "operator": "Attock Petroleum Limited (APL)",
+    "address": "TOPI F/S, Rashakai Service Area, Peshawar-Islamabad Motorway M-1",
+    "city": "Rashakai",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.09222502583815,
+    "lng": 72.06938946551155,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 70,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://beta.openchargemap.org/poi/details/479845",
+      "https://dps.psx.com.pk/download/document/283611.pdf",
+      "https://www.apl.com.pk/locator-data/GasStations.js"
+    ],
+    "notes": "APL Annual Report 2026 says charging was commissioned at 'Rashakai Service Station'. OCM-479845 lists 1x CCS2 70 kW DC and labels it South-bound, but its coordinate matches APL's 'Rashakai Service Area North' locator point (34.0921767,72.0693053) to within 10 m. The bound is unverified, and the south-bound APL outlet is at 34.0907762,72.0701677. This site is not on the HUBCO Green map, so the charging partner (possibly Huawei/AE Power) is unknown."
+  },
+  {
+    "name": "APL Sunny Star Filling Station, Gujranwala",
+    "operator": "Attock Petroleum Limited (APL) dealer site; charger operator unknown",
+    "address": "Sunny Star Filling Station, Jinnah Road, near Sialkot Bypass, Gujranwala",
+    "city": "Gujranwala",
+    "province": "Punjab",
+    "lat": 32.179980497373236,
+    "lng": 74.22597382942149,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 80,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://beta.openchargemap.org/poi/details/478448",
+      "https://www.apl.com.pk/locator-data/GasStations.js"
+    ],
+    "notes": "OCM-478448 lists an 80 kW CCS2 DC charger at 'Sunny star filling station'. The APL locator has 'Sunny Star Filling Station Gujranwala' (code 2010206400001, Sialkot Bypass) at 32.179816,74.2259881, within 20 m, so the host is an APL dealer outlet. APL's own reports do not list this charger, which may be dealer-installed or third-party."
+  },
+  {
+    "name": "APL Park View Filling Station, F-9/G-9 (New Blue Area)",
+    "operator": "Attock Petroleum Limited (APL) with Huawei / AE Power",
+    "address": "Park View Filling Station, Main Jinnah Avenue New Road, near F-9 Park, New Blue Area, Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.6955,
+    "lng": 73.029,
+    "coord_source": "approximate",
+    "connectors": [],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://dps.psx.com.pk/download/document/283611.pdf",
+      "https://dps.psx.com.pk/download/document/287510.pdf",
+      "https://www.apl.com.pk/locator-data/GasStations.js",
+      "https://profit.pakistantoday.com.pk/2025/10/17/attock-petroleum-and-huawei-partner-to-develop-ev-charging-network-in-pakistan/"
+    ],
+    "notes": "APL Annual Report 2026 lists a charger 'installed or under development' at Park View Filling Station, F-9. The Q1 FY2027 report says a heavy-duty Huawei/AE Power charger was installed at an unnamed COCO site in Islamabad, likely this one but not confirmed. APL's locator coordinate for this site (33.5498815,73.0696626) is clearly wrong, about 17 km south. The coordinate here is approximate, placed on Jinnah Avenue at the F-9/G-9 boundary near F-9 Park, and should be verified."
+  },
+  {
+    "name": "APL Tandlianwala Service Area, M-3",
+    "operator": "Attock Petroleum Limited (APL)",
+    "address": "Tandlianwala Service Area, Lahore-Abdul Hakeem (Multan) Motorway M-3, District Faisalabad",
+    "city": "Tandlianwala",
+    "province": "Punjab",
+    "lat": 31.16204,
+    "lng": 73.29493,
+    "coord_source": "official_locator",
+    "connectors": [],
+    "status": "planned",
+    "hours": null,
+    "source_urls": [
+      "https://dps.psx.com.pk/download/document/283611.pdf",
+      "https://www.apl.com.pk/locator-data/GasStations.js"
+    ],
+    "notes": "APL Annual Report 2026 lists a charger 'installed or under development' at Tandlianwala, and no later report confirms it is operational. Which bound gets the charger is unknown. The coordinate is APL's 'Tandlian Wala Service Area North' locator point. APL's south-bound point (31.04561,73.03992) is about 27 km away, so at least one of the two is inaccurate."
+  },
+  {
+    "name": "PARCO Gunvor (TotalEnergies) Jasmine Service Station, MM Alam Road",
+    "operator": "PARCO Gunvor Ltd (formerly Total PARCO) with HUBCO Green",
+    "address": "Plot #22, B1-C, MM Alam Road, Gulberg III, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.50649,
+    "lng": 74.34915,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://hubcogreen.com/",
+      "https://hubcogreen.com/charging/",
+      "https://beta.openchargemap.org/poi/details/475594",
+      "https://beta.openchargemap.org/poi/details/498562"
+    ],
+    "notes": "HUBCO Green locator entry 'PGL Jasmine Gulberg' (HGL - PGL Jasmine), 120 kW. OCM-475594 'HUBCO Green - Total Parco' (31.50564,74.34910, 120 kW CCS2) is the same site. OCM-498562 'Total EV Charging Station, MM Alam Rd Block B1', also HUBCO Green 120 kW, is pinned about 1.2 km north at 31.51696,74.35250. It is probably a duplicate pin, since HUBCO Green lists only one PGL site in Lahore, but a second Total site on MM Alam Road cannot be ruled out."
+  },
+  {
+    "name": "PARCO Gunvor Red Clay Filling Station",
+    "operator": "PARCO Gunvor Ltd with HUBCO Green",
+    "address": "Red Clay FS, Adali Colony, Multan",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 30.19073,
+    "lng": 71.44179,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://hubcogreen.com/",
+      "https://hubcogreen.com/charging/"
+    ],
+    "notes": "HUBCO Green locator entry 'PGL red Clay FS' (HGL - PGL Red Clay), 120 kW. PGL means PARCO Gunvor Limited. No press coverage found."
+  },
+  {
+    "name": "Total PARCO EV Charging Station, Packages Mall",
+    "operator": "Total PARCO Pakistan (now PARCO Gunvor)",
+    "address": "Packages Mall, Walton Road, Nishtar Town, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.472972368570154,
+    "lng": 74.3558336459774,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 50,
+        "count": 1
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://dailytimes.com.pk/840229/total-parco-pakistan-inaugurates-charging-station/",
+      "https://propakistani.pk/2021/11/09/total-parco-installs-its-first-electric-car-charging-station-at-lahore-mall/",
+      "https://enggpost.com/?p=17373",
+      "https://beta.openchargemap.org/poi/details/478374"
+    ],
+    "notes": "Total PARCO's first EV charger, inaugurated 8 Nov 2021 at Packages Mall Lahore and described as a fast charger (25-40 min). Its current operation under PARCO Gunvor is unconfirmed. The coordinate and the 50 kW CCS2 spec come from OCM-478374 'EV Charger, Packages Mall', which has an unknown operator and may or may not be this unit. Packages Mall also has a separate GoGreen Avenue 120 kW charger (OCM-478137)."
+  },
+  {
+    "name": "Total station, Hali Road (OCM listing)",
+    "operator": "TotalEnergies / PARCO Gunvor (per OCM)",
+    "address": "Hali Road, Muslim Town, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.5224727086281,
+    "lng": 74.34533358879276,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 3,
+        "count": 5
+      }
+    ],
+    "status": "planned",
+    "hours": null,
+    "source_urls": [
+      "https://beta.openchargemap.org/poi/details/190065"
+    ],
+    "notes": "Old OCM-190065 entry, operator TotalEnergies (FR), status 'Planned For Future Date'. The equipment listed is 5x 3 kW 220 V 'Blue Commando' sockets. It is not corroborated by any official or news source, so treat it as low confidence."
+  },
+  {
+    "name": "GO COCO Lahore #3 (now Aramco-branded), opposite Expo Centre",
+    "operator": "Gas & Oil Pakistan Ltd (GO) / Aramco",
+    "address": "Sher Ali Road, opposite Expo Centre Road, Trade Centre, Johar Town, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.460174,
+    "lng": 74.261058,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://www.gno.com.pk/pump-finder/",
+      "https://www.gno.com.pk/wp-content/uploads/2021/01/RD.xlsx",
+      "https://propakistani.pk/2020/05/15/go-becomes-first-oil-company-to-offer-ev-charging-at-petrol-stations-in-pakistan/",
+      "https://www.pakwheels.com/blog/?p=138143",
+      "https://beta.openchargemap.org/poi/details/498497"
+    ],
+    "notes": "GO's first EV charger, ABB-made, inaugurated 15 May 2020 at COCO-3 near Expo Centre. This is the only outlet flagged e_electric=1 in GO's official pump-finder data (RD.xlsx, rd_no 1153). OCM-498497 'Aramco' lists 1x CCS2 DC (power not stated) at 31.46006,74.26107, the same site, which indicates it now carries Aramco branding (Aramco owns 40% of GO)."
+  },
+  {
+    "name": "Aramco (GO) Station, Ataturk Avenue / Embassy Road G-6/4",
+    "operator": "Aramco / Gas & Oil Pakistan (GO); charger listed as 'Elite Charging Station'",
+    "address": "Ataturk Avenue (Embassy Road), G-6/4, Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.7146018,
+    "lng": 73.0972229,
+    "coord_source": "osm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://www.openstreetmap.org/node/11160751914",
+      "https://beta.openchargemap.org/poi/details/479895",
+      "https://dailyausaf.com/en/business/saudi-aramco-opens-second-fuel-station-in-islamabad/",
+      "https://arabnews.com/node/2578001/pakistan"
+    ],
+    "notes": "Aramco's second branded station in Pakistan, opened Nov 2024 with an 'EV charging point' per press reports. The coordinate is from OSM node 11160751914 'Aramco Petroleum', which matches GO pump-finder outlet 1116 'MEHAR BRO'S P/S' within 40 m. OCM-479895 'Elite Charging Station, Aramco, Embassy Rd, G-6/4' lists 1x CCS2 120 kW DC, so the charger may be run by a third party."
+  },
+  {
+    "name": "GO Petroleum - Libra Charging Hub, Saddar",
+    "operator": "GO-branded site (per OCM); charger by Libra Energy Solutions",
+    "address": "Libra CNG / Libra Autos, Civil Lines, Saddar (near Karachi Press Club), Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.853876704340287,
+    "lng": 67.0268284938413,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 160,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://beta.openchargemap.org/poi/details/480365",
+      "https://www.dawn.com/news/1694807",
+      "https://propakistani.pk/2022/06/07/karachi-gets-pakistans-first-fast-charging-station-for-electric-cars/"
+    ],
+    "notes": "OCM-480365 'GO Petroleum - Libra Autos' lists 1x CCS2 160 kW DC. Dawn and ProPakistani (June 2022) describe the Libra Charging Hub at Libra CNG station, Saddar, with Siemens SICHARGE D chargers of up to 160 kW, unveiled with Audi. The GO branding comes only from the OCM name and is not in GO's 2021 outlet file. The charger operator is Libra Energy Solutions, not GO."
+  },
+  {
+    "name": "Hascol EV Charger, GT Road Kharian",
+    "operator": "Hascol Petroleum (host site per OCM); charger operator unknown",
+    "address": "GT Road, Kharian",
+    "city": "Kharian",
+    "province": "Punjab",
+    "lat": 32.812334509303156,
+    "lng": 73.86246292942201,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 160,
+        "count": 1
+      },
+      {
+        "type": "Type 2",
+        "power_kw": 11,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://beta.openchargemap.org/poi/details/479898"
+    ],
+    "notes": "Only evidence is community listing OCM-479898 'Hascol EV charger' (1x CCS2 160 kW DC and 1x Type 2 11 kW AC, usage cost 110). Hascol's website and press have no mention of EV charging, so this is not verified by the company."
+  },
+  {
+    "name": "GoGreen Avenue EV Charger, I-9/3",
+    "operator": "Go Green Avenue (Pvt) Ltd",
+    "address": "Plot 295, Street 1, I-9/3 Industrial Area, Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.6630340175513,
+    "lng": 73.05714106915116,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://beta.openchargemap.org/poi/details/497776",
+      "https://tribune.com.pk/story/2536391/govt-inaugurates-first-120kw-ev-charging-station-in-islamabad",
+      "https://www.techjuice.pk/pakistan-customs-dispute-puts-national-ev-charging-rollout-at-risk/"
+    ],
+    "notes": "Operator is Go Green Avenue (Pvt) Ltd, an independent charge-point operator. No evidence links it to Gas & Oil Pakistan (GO). In March 2025 the federal power minister inaugurated a GoGreen Avenue 120 kW station in Islamabad, but press reports give no address, so it is unconfirmed whether this I-9/3 site or the Centaurus one is that station. Coordinate from OCM-497776."
+  },
+  {
+    "name": "GoGreen Avenue EV Charger, Centaurus Mall",
+    "operator": "Go Green Avenue (Pvt) Ltd",
+    "address": "Basement 2, Centaurus Mall, F-8/4, Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.707577284005026,
+    "lng": 73.0493530295088,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://beta.openchargemap.org/poi/details/497495",
+      "https://tribune.com.pk/story/2536391/govt-inaugurates-first-120kw-ev-charging-station-in-islamabad",
+      "https://www.techjuice.pk/pakistan-customs-dispute-puts-national-ev-charging-rollout-at-risk/"
+    ],
+    "notes": "Independent CPO Go Green Avenue (Pvt) Ltd, not GO. Coordinate from OCM-497495. The mall also has a separate 60 kW charger in Basement 1 (OCM-479901, operator unknown)."
+  },
+  {
+    "name": "GoGreen Avenue Charging Station, Packages Mall",
+    "operator": "Go Green Avenue (Pvt) Ltd",
+    "address": "Packages Mall, Entrance 3, Walton Road, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.47173538135366,
+    "lng": 74.35603842888437,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": 1
+      },
+      {
+        "type": "Type 2",
+        "power_kw": 22,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://beta.openchargemap.org/poi/details/478137",
+      "https://tribune.com.pk/story/2536391/govt-inaugurates-first-120kw-ev-charging-station-in-islamabad",
+      "https://www.techjuice.pk/pakistan-customs-dispute-puts-national-ev-charging-rollout-at-risk/"
+    ],
+    "notes": "Independent CPO Go Green Avenue (Pvt) Ltd, not GO. Coordinate from OCM-478137."
+  }
+]

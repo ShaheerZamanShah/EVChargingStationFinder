@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Live navigation</title>
+
+</head>
+<body>
+<div>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#3CF2A0}a:hover{color:#7DF7C0}
+button{font-family:inherit}
+</style>
+
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #0A0E13; font-family: Inter, system-ui, sans-serif; color: #F3F6F9;">
+
+  <svg width="390" height="844" viewBox="0 0 390 844" style="position: absolute; left: 0; top: 0;" aria-hidden="true">
+    <rect width="390" height="844" fill="#0D1218"></rect>
+    <rect x="20" y="300" width="90" height="140" rx="16" fill="#0F1D17"></rect>
+    <g stroke="#161E28" stroke-width="6" fill="none"><path d="M0 200 H390 M0 360 H390 M0 520 H390 M60 0 V844 M320 0 V844"></path></g>
+    <g stroke="#283443" stroke-width="16" fill="none" stroke-linecap="round"><path d="M200 900 C 200 700, 190 560, 200 420 S 240 300, 330 250 S 400 220, 420 210"></path><path d="M-10 470 H 400"></path></g>
+    <path d="M200 900 C 200 700, 190 560, 200 420 S 240 300, 330 250" fill="none" stroke="rgba(60,242,160,0.25)" stroke-width="18" stroke-linecap="round"></path>
+    <path d="M200 900 C 200 700, 190 560, 200 420 S 240 300, 330 250" fill="none" stroke="#3CF2A0" stroke-width="8" stroke-linecap="round"></path>
+  </svg>
+
+  <!-- destination -->
+  <div style="position: absolute; left: 314px; top: 230px; width: 34px; height: 34px; border-radius: 12px; background: #3CF2A0; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 6px rgba(60,242,160,0.22);"><svg width="16" height="16" viewBox="0 0 24 24" fill="#04130C" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"></path></svg></div>
+
+  <!-- puck -->
+  <div style="position: absolute; left: 172px; top: 560px; width: 56px; height: 56px; border-radius: 50%; background: rgba(90,169,255,0.2); display: flex; align-items: center; justify-content: center;">
+    <div style="width: 34px; height: 34px; border-radius: 50%; background: #5AA9FF; border: 3px solid #F3F6F9; box-sizing: border-box; display: flex; align-items: center; justify-content: center;">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="#F3F6F9" aria-hidden="true"><path d="M12 3l7 18-7-4-7 4 7-18z"></path></svg>
+    </div>
+  </div>
+
+  <!-- maneuver card -->
+  <div style="position: absolute; left: 12px; right: 12px; top: 50px; border-radius: 24px; background: #3CF2A0; color: #04130C; padding: 16px 18px; display: flex; align-items: center; gap: 14px; box-shadow: 0 14px 34px rgba(0,0,0,0.5);">
+    <div style="width: 56px; height: 56px; border-radius: 16px; background: rgba(4,19,12,0.12); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#04130C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21v-7a4 4 0 0 1 4-4h9"></path><path d="m15 6 4 4-4 4"></path></svg>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 2px;">
+      <span style="font: 700 30px 'Space Grotesk', sans-serif; letter-spacing: -1px; line-height: 1;">350 m</span>
+      <span style="font: 600 16px Inter, sans-serif;">Turn right onto Quay Street</span>
+    </div>
+  </div>
+  <div style="position: absolute; left: 24px; top: 158px; height: 34px; padding: 0 14px; border-radius: 0 0 14px 14px; background: #0F2A1E; color: #3CF2A0; display: flex; align-items: center; gap: 6px; font: 600 12px Inter, sans-serif;">Then
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#3CF2A0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V6M6 12l6-6 6 6"></path></svg>
+    continue 1.2 km
+  </div>
+
+  <!-- side controls -->
+  <div style="position: absolute; right: 16px; top: 420px; display: flex; flex-direction: column; gap: 10px;">
+    <button aria-label="Mute voice guidance" style="width: 48px; height: 48px; border-radius: 16px; border: 1px solid rgba(255,255,255,0.08); background: rgba(18,24,32,0.92); display: flex; align-items: center; justify-content: center;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F3F6F9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"></path></svg>
+    </button>
+    <button aria-label="Route overview" style="width: 48px; height: 48px; border-radius: 16px; border: 1px solid rgba(255,255,255,0.08); background: rgba(18,24,32,0.92); display: flex; align-items: center; justify-content: center;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F3F6F9" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="19" r="2"></circle><circle cx="18" cy="5" r="2"></circle><path d="M8 19h8a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h8"></path></svg>
+    </button>
+  </div>
+
+  <!-- trip panel -->
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; background: #121820; border-radius: 28px 28px 0 0; border-top: 1px solid rgba(255,255,255,0.07); padding: 10px 20px 34px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 -20px 40px rgba(0,0,0,0.5);">
+    <div style="width: 40px; height: 5px; border-radius: 3px; background: rgba(255,255,255,0.18); align-self: center;"></div>
+    <div style="display: flex; align-items: center; gap: 16px;">
+      <div style="flex-grow: 1; display: flex; flex-direction: column; gap: 4px;">
+        <div style="display: flex; align-items: baseline; gap: 10px;">
+          <span style="font: 700 30px 'Space Grotesk', sans-serif; letter-spacing: -1px; color: #3CF2A0;">7 min</span>
+          <span style="font: 600 16px 'Space Grotesk', sans-serif; color: #F3F6F9;">3.6 km</span>
+        </div>
+        <span style="font: 500 13px Inter, sans-serif; color: #A3AEBB;">Arrive 14:32 · <span style="color: #F3F6F9;">~83 km range left</span></span>
+      </div>
+      <a href="01-map-home.html" style="height: 52px; padding: 0 22px; border-radius: 16px; background: #FF6B6B; color: #1A0606; text-decoration: none; display: flex; align-items: center; font: 700 15px Inter, sans-serif;">End</a>
+    </div>
+    <div style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 16px; background: #19212B;">
+      <span style="width: 36px; height: 36px; border-radius: 12px; background: rgba(60,242,160,0.14); display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#3CF2A0" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"></path></svg></span>
+      <span style="flex-grow: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0;"><span style="font: 600 14px Inter, sans-serif;">Harbour Hub Supercharge</span><span style="font: 500 12px Inter, sans-serif; color: #A3AEBB;">350 kW · 5 of 8 free</span></span>
+      <span style="font: 600 12px Inter, sans-serif; color: #3CF2A0;">Live</span>
+    </div>
+  </div>
+</div>
+</div>
+
+</body>
+</html>

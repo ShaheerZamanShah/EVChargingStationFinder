@@ -1,0 +1,3702 @@
+[
+  {
+    "name": "HUBCO Green - The Ocean Mall",
+    "operator": "HUBCO Green (Pvt) Ltd",
+    "address": "The Ocean Mall, G-3 Khayaban-e-Iqbal, Block 9 Clifton, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.82379,
+    "lng": 67.03552,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/karachi/hubco-the-ocean-mall-7cf998/",
+      "https://www.brecorder.com/news/40343816/hubco-green-launches-its-first-ev-charging-station-at-ocean-mall-karachi",
+      "https://saraicharge.com/operators/hubco-green/",
+      "https://www.evraah.com/networks/hubco-green",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-263, Hubco Green (Pvt) Ltd, registered at 9th Floor Ocean Tower, Block-9 Clifton, 30 kW. HUBCO Green's first station, inaugurated 21 Jan 2025 at Ocean Mall, Clifton. Sarai lists the address as 'Karachi Cantonment Askari 2'; the mall is on Khayaban-e-Iqbal, Block 9 Clifton. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - PSO Q-Star Service Station",
+    "operator": "HUBCO Green (Pvt) Ltd / PSO",
+    "address": "Q-Star Service Station (PSO), Main Korangi Road, opposite CSD, near Gora Qabristan, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.85299,
+    "lng": 67.05273,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/karachi/hubco-pso-q-star-7ecd2d/",
+      "https://propakistani.pk/2025/02/14/hubco-partners-with-pso-to-set-up-ev-charging-stations-at-its-fuel-pumps/",
+      "https://saraicharge.com/operators/hubco-green/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-18, PSO & Hubco, Qstar Service Station, Main Korangi Road opposite CSD near Gora Qabristan, 60 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - Metro Safari Store",
+    "operator": "HUBCO Green (Pvt) Ltd",
+    "address": "Metro Safari Store parking, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.921481,
+    "lng": 67.105963,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://www.evraah.com/stations/hubco-charger-metro-safari-karachi",
+      "https://zvolta.com/ev-charging-stations/karachi/ev-charging-metro-safari-store",
+      "https://www.evraah.com/networks/hubco-green"
+    ],
+    "notes": "EVraah lists operator HUBCO GREEN, 30 kW CCS2, 2 bays; zVolta lists the same pin as an independent 30 kW DC charger at Metro Safari store parking. Coordinates: EVraah station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - PSO Muslimabad",
+    "operator": "HUBCO Green (Pvt) Ltd / PSO",
+    "address": null,
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.8785,
+    "lng": 67.063,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 60,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/ev-charging-stations/karachi/pso-hubco-green-muslimabad"
+    ],
+    "notes": "Only source is the zVolta directory listing \"PSO Hubco Green - Muslimabad\" (60 kW DC). Not found in the NEECA list or other directories; connector type not stated. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - PSO Al-Falah Petroleum Service",
+    "operator": "HUBCO Green (Pvt) Ltd / PSO",
+    "address": "Al-Falah Petroleum Service (PSO), Main Wadhu, Hyderabad Bypass Road, Hyderabad",
+    "city": "Hyderabad",
+    "province": "Sindh",
+    "lat": 25.41621,
+    "lng": 68.33894,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/hyderabad/hubco-pso-al-falah-112641/",
+      "https://www.evraah.com/stations/al-falah-petroleum-service-hyderabad",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-87, PSO & Hubco, Al-Falah Petroleum Service, Main Wadhu, Hyderabad Bypass Road, 60 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - PSO New Ali Trucking Station",
+    "operator": "HUBCO Green (Pvt) Ltd / PSO",
+    "address": "New Ali Trucking Station (PSO), N-5 National Highway, near Moro Toll Plaza, Moro",
+    "city": "Moro",
+    "province": "Sindh",
+    "lat": 26.69047,
+    "lng": 68.02584,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/moro/hubco-pso-new-ali-moro-c0915e/",
+      "https://www.evraah.com/stations/new-ali-truck-station-nawabshah",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-88, PSO & Hubco, New Ali Trucking Station, National Highway (N-5) Moro, near Moro Toll Plaza, 60 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - PSO Beadal Petroleum Services",
+    "operator": "HUBCO Green (Pvt) Ltd / PSO",
+    "address": "Beadal Petroleum Services (PSO), Rohri-Arror Road, near Bypass, N-5, Rohri/Sukkur",
+    "city": "Sukkur",
+    "province": "Sindh",
+    "lat": 27.66847,
+    "lng": 68.92956,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/sukkur/hubco-pso-bedal-sukkur-1ce5c1/",
+      "https://www.evraah.com/stations/beadal-petroleum-ser-sukkur",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-86, PSO & Hubco, Beadal Petroleum Services, Arror Road, Rohri, near Bypass Road, National Highway, 60 kW. Sarai and zVolta pins agree (27.66847, 68.92956); EVraah pins it ~6 km away at 27.69633, 68.87346. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - PSO Zahir Pir Service Area (North Bound, M-5)",
+    "operator": "HUBCO Green (Pvt) Ltd / PSO",
+    "address": "M-5 Motorway, Zahir Pir Service Area, Zahir Pir",
+    "city": "Zahir Pir",
+    "province": "Punjab",
+    "lat": 28.9223,
+    "lng": 70.62308,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/zahir-pir/hubco-zahir-pir-north-m-5-bdd967/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-90, PSO & Hubco, Zahir Pir M-5 Service Area North Side, Rahim Yar Khan, 60 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - PSO Zahir Pir Service Area (South Bound, M-5)",
+    "operator": "HUBCO Green (Pvt) Ltd / PSO",
+    "address": "M-5 Motorway, Zahir Pir Service Area",
+    "city": "Zahir Pir",
+    "province": "Punjab",
+    "lat": 28.92009,
+    "lng": 70.62385,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/zahir-pir/hubco-zahir-pir-south-m-5-745936/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-89, PSO & Hubco, Rahim Yar Khan M-5 Service Area South Side, 60 kW (assumed to be the Zahir Pir south-bound site). Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - PSO Sher Shah Petroleum, Multan Service Area (North Bound, M-5)",
+    "operator": "HUBCO Green (Pvt) Ltd / PSO",
+    "address": "M-5 Multan Service Area, North bound, Multan",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 29.99675,
+    "lng": 71.38622,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/multan/hubco-pso-multan-north-m-5-8187fe/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-107, PSO & Hubco, Sher Shah Petroleum Service, M-5 Multan Service Area (Northern side), 60 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - PSO Multan Petroleum Service, Multan Service Area (South Bound, M-5)",
+    "operator": "HUBCO Green (Pvt) Ltd / PSO",
+    "address": "M-5 Multan Service Area, South bound, Multan",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 29.99471,
+    "lng": 71.38788,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/multan/hubco-pso-multan-south-m-5-7c14d9/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-106, PSO & Hubco, Multan Petroleum Service, M-5 Multan Service Area, 60 kW. Sarai/zVolta pin used; EVraah pins this site ~1.5 km north at 30.00773, 71.38558. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - PSO Magic River (M-2 North Bound)",
+    "operator": "HUBCO Green (Pvt) Ltd / PSO / BYD",
+    "address": "M-2 Motorway, PSO Magic River, near Lahore, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.54595,
+    "lng": 74.25535,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/lahore/hubco-pso-magic-river-north-m-2-acb556/",
+      "https://propakistani.pk/2025/06/26/hubco-green-expands-its-nev-charging-network-to-lahore-islamabad-motorway-in-partnership-with-pso/",
+      "https://www.brecorder.com/news/amp/40369473",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-19, PSO & Hubco, Magic River F/S, Lahore-Islamabad Motorway (M-2) North Bound, Lahore Bypass, 60 kW. Jointly unveiled by BYD Pakistan (Mega Motor), HUBCO Green and PSO in June 2025 as their first NEV fast-charging station on M-2. EVraah lists it under PSO at 180 kW; NEECA says 60 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - PSO Bahria Service Station",
+    "operator": "HUBCO Green (Pvt) Ltd / PSO",
+    "address": "Bahria Service Station (PSO), Plot 103-A, Sector A/B, Bahria Town, Canal Road, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.38479,
+    "lng": 74.16887,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/lahore/hubco-pso-bahria-filling-station-41e923/",
+      "https://www.evraah.com/stations/bahria-s-s-lahore",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-20, PSO & Hubco, Bahria Service Station, Plot 103A Bahria Town, Main Canal Road, Lahore, 60 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - Total Parco Jasmine, MM Alam Road",
+    "operator": "HUBCO Green (Pvt) Ltd / Total Parco",
+    "address": "Total Parco (PGL Jasmine), 22/C/3 MM Alam Road, Gulberg III, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.50564,
+    "lng": 74.3491,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/lahore/hubco-total-gulberg-8e6a2e/",
+      "https://www.evraah.com/stations/hubco-green-total-parco-lahore",
+      "https://www.evraah.com/networks/hubco-green",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-142, Parco Gunvor Limited, Plot 22/C/3 MM Alam Road Gulberg-III, 60 kW (directories list 120 kW). Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - Total Parco River Crossing, Wazirabad",
+    "operator": "HUBCO Green (Pvt) Ltd / Total Parco",
+    "address": "Total Parco River Crossing, Main GT Road, opposite Kinara Hotel, Wazirabad",
+    "city": "Wazirabad",
+    "province": "Punjab",
+    "lat": 32.47849,
+    "lng": 74.09325,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/gujrat/hubco-total-parco-river-crossing-65fc47/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-207, Parco Gunvor Limited, Main GT Road Wazirabad opposite Kinara Hotel, 120 kW (assumed same site). Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - PSO Marwat Filling Station, I-8 Markaz",
+    "operator": "HUBCO Green (Pvt) Ltd / PSO",
+    "address": "Marwat Filling Station (PSO), Plot 2, I-8 Markaz, Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.6681,
+    "lng": 73.07716,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/islamabad/hubco-pso-marwat-ebeb9e/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-17, PSO & Hubco, Marwat Filling Station, Plot No. 2, I-8 Markaz, 60 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - Attock Petroleum Model Filling Station, F-11 Markaz",
+    "operator": "HUBCO Green (Pvt) Ltd / Attock Petroleum",
+    "address": "Model Filling Station (APL), Plot 32, F-11 Markaz, Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.68529,
+    "lng": 72.98569,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/islamabad/hubco-apl-f-11-6a1f07/",
+      "https://propakistani.pk/2025/04/25/attock-petroleum-partners-with-hubco-subsidiary-to-install-ev-charging-stations-across-pakistan/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-54, Attock Petroleum, Model Filling Station, Plot-32 F-11 Markaz, 150 kW (directories list 60 kW). Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - Attock Petroleum Hakla Service Area (North Bound, M-1)",
+    "operator": "HUBCO Green (Pvt) Ltd / Attock Petroleum",
+    "address": "Hakla Service Area (North Bound), Islamabad-Peshawar Motorway M-1",
+    "city": "Hakla",
+    "province": "Punjab",
+    "lat": 33.63193,
+    "lng": 72.84174,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/rawalpindi/hubco-apl-hakla-north-m-1-94e68b/",
+      "https://www.evraah.com/stations/hubco-apl-hakla-north-m-1-islamabad-capital-territory",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-52, Attock Petroleum, Hakla Service Area, M-1 North Bound carriageway, 150 kW. Directories disagree on which Hakla pin is north vs south bound (zVolta swaps them); the two pins are ~800 m apart either side of the motorway. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - Attock Petroleum Hakla Service Area (South Bound, M-1)",
+    "operator": "HUBCO Green (Pvt) Ltd / Attock Petroleum",
+    "address": "Hakla Rest Area, Islamabad-Peshawar Motorway, Hakla",
+    "city": "Hakla",
+    "province": "Punjab",
+    "lat": 33.62662,
+    "lng": 72.84724,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      },
+      {
+        "type": "CHAdeMO",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/rawalpindi/hubco-apl-hakla-south-m-1-42b6d6/",
+      "https://www.evraah.com/stations/hubco-apl-hakla-south-m-1-islamabad",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-53, Attock Petroleum, Hakla Service Area, M-1 South Bound carriageway, 150 kW. See north-bound note: north/south assignment of pins differs between directories. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - Attock Petroleum Dandewal/Painsra Service Area (North Bound, M-4)",
+    "operator": "HUBCO Green (Pvt) Ltd / Attock Petroleum",
+    "address": "Painsra Service Area M-4 North Bound, Painsra",
+    "city": "Painsra",
+    "province": "Punjab",
+    "lat": 31.34965,
+    "lng": 72.7977,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/painsra/hubco-painsra-north-m-4-e001fa/",
+      "https://www.evraah.com/stations/ev-charger-painsra-service-area-m-4-north-bound",
+      "https://www.evraah.com/networks/hubco-green",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-58, Attock Petroleum, Dandewal Service Area (North Bound) Km 205, M-4, Chak 276/JB, District Faisalabad, 120 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - Attock Petroleum Dandewal/Painsra Service Area (South Bound, M-4)",
+    "operator": "HUBCO Green (Pvt) Ltd / Attock Petroleum",
+    "address": "Painsra Service Area M-4 South Bound, Painsra",
+    "city": "Painsra",
+    "province": "Punjab",
+    "lat": 31.3481,
+    "lng": 72.7981,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/painsra/hubco-painsra-south-m-4-dd7cc9/",
+      "https://www.evraah.com/stations/ev-charger-attock-station-painsra-m4-south-faisalabad",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-59, Attock Petroleum, Dandewal Service Area (South Bound) Km 205, M-4, 120 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - ZETA Mall",
+    "operator": "HUBCO Green (Pvt) Ltd",
+    "address": "ZETA Mall, opposite Giga Mall, GT Road (DHA Phase 2), Islamabad/Rawalpindi",
+    "city": "Rawalpindi",
+    "province": "Punjab",
+    "lat": 33.51975,
+    "lng": 73.15844,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "11:00-21:00 (7 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/rawalpindi/hubco-zeta-mall-ce03b6/",
+      "https://www.evraah.com/stations/hubco-zeta-mall-rawalpindi"
+    ],
+    "notes": "An OSM charging_station node (13985411254) sits at the ZETA/Giga Mall location. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "HUBCO Green - Alpine Hotel & Resort",
+    "operator": "HUBCO Green (Pvt) Ltd / Alpine Energy",
+    "address": "Alpine Hotel & Resort, Upper Town, Nathia Gali",
+    "city": "Nathia Gali",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.07448,
+    "lng": 73.38325,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "08:00-22:00 (7 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/nathia-gali/hubco-alpine-hotel-055e8e/",
+      "https://www.evraah.com/stations/hubco-green-limited-alpine-hotel-resort-nathia-gali",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-156, Alpine Energy, Alpine Hotel & Resort, Upper Town Nathia Gali, 30 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Indigost - Chakri Service Area (North Bound, M-2)",
+    "operator": "Indigost Engineering (Pvt) Ltd",
+    "address": "M-2 Motorway, Chakri Service Area, Chakri",
+    "city": "Chakri",
+    "province": "Punjab",
+    "lat": 33.32171,
+    "lng": 72.78327,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 360.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/chakri/cng-station-chakri-north-bound-m-2-e86149/",
+      "https://saraicharge.com/operators/indigost/",
+      "https://propakistani.pk/2026/07/02/major-motorway-gets-ultrafast-ev-charging-stations/",
+      "https://www.evraah.com/stations/cng-station-chakri-north-bound-m-2-chakri",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-80, Indigost Engineering Private Limited, MSA Chakri North, Motorway M-2, 240 kW. July 2026 press reports ultrafast \"360 KVA\" chargers (up to 4 cars at once) live at Chakri (N), Kallar Kahar (S), Bhera (N&S) and Sial Mor (N). Directories list 360 kW; NEECA registers 240 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Indigost - Kallar Kahar Service Area (South Bound, M-2)",
+    "operator": "Indigost Engineering (Pvt) Ltd",
+    "address": "M-2 Motorway, Kallar Kahar",
+    "city": "Kallar Kahar",
+    "province": "Punjab",
+    "lat": 32.78199,
+    "lng": 72.71727,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 360.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/kallar-kahar/kallar-kahar-service-area-south-bound-3425f1/",
+      "https://saraicharge.com/operators/indigost/",
+      "https://propakistani.pk/2026/07/02/major-motorway-gets-ultrafast-ev-charging-stations/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-79, Indigost Engineering Private Limited, MSA Kallar Kahar (South), Motorway M-2, 240 kW. Directories list 360 kW; NEECA registers 240 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Indigost - Sial Service Area (North Bound, M-2)",
+    "operator": "Indigost Engineering (Pvt) Ltd",
+    "address": "M-2 Motorway, Sial Service Area, Sial",
+    "city": "Sial",
+    "province": "Punjab",
+    "lat": 31.96847,
+    "lng": 73.11154,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 360.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/sial/sial-service-area-north-bound-m-2-f98192/",
+      "https://saraicharge.com/operators/indigost/",
+      "https://propakistani.pk/2026/07/02/major-motorway-gets-ultrafast-ev-charging-stations/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-81, Indigost Engineering Private Limited, MSA Sial (North), Motorway M-2, 240 kW. Sarai brands it \"Indigost Solar\"; zVolta labels it \"NHA EV Network\". Directories list 360 kW; NEECA 240 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Kallar Kahar Service Area (North Bound, M-2)",
+    "operator": "Nova Spire (Pvt) Ltd (\"NHA EV Network\")",
+    "address": "M-2 Motorway, Kallar Kahar",
+    "city": "Kallar Kahar",
+    "province": "Punjab",
+    "lat": 32.76934,
+    "lng": 72.71905,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 180.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/kallar-kahar/kallar-kahar-service-area-north-bound-charger-2-039820/",
+      "https://www.evraah.com/stations/kallar-kahar-service-area-north-bound-kallar-kahar",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-75, Nova Spire Private Limited (Kallar Kahar), Kallar Kahar Service Area North M-2, 240 kW. Sarai operator label \"NHA EV Network\" (180 kW); EVraah/zVolta 360 kW; NEECA 240 kW. Operator attribution to Nova Spire is from the NEECA registry. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Sial Service Area (South Bound, M-2)",
+    "operator": "Nova Spire (Pvt) Ltd (\"NHA EV Network\")",
+    "address": "M-2 Motorway, Sial Service Area, Sial",
+    "city": "Sial",
+    "province": "Punjab",
+    "lat": 31.97079,
+    "lng": 73.11318,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/sial/sial-service-area-south-bound-m-2-3bf241/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-74, Nova Spire Private Limited (Sial), Sial Service Area South on M-2, 240 kW. Sarai lists 120 kW, zVolta 240 kW; NEECA 240 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Go Green Avenue - I-9/3 Industrial Area",
+    "operator": "Go Green Avenue (Pvt) Ltd",
+    "address": "Plot 295 Street 1, I-9/3, Islamabad, Federal",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.66303,
+    "lng": 73.05714,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/islamabad/go-green-avenue-i-9-3-ev-charger-101905/",
+      "https://www.evraah.com/stations/go-green-avenue-i-9-3-ev-charger-islamabad",
+      "https://profit.pakistantoday.com.pk/2025/03/25/pakistans-first-120kw-fast-ev-charging-station-launched",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-1, CSN Lounge Pvt Ltd, Plot 295 & 296, Street 3, Industrial Area I-9/3, 120 kW (same plot). Probably the 120 kW station developed by GoGreen Avenue and inaugurated by Power Minister Awais Leghari in March 2025 (press gives only \"Islamabad\"). Sarai also lists \"Haval Experience I-9/3\" at Plot 295-296, the same site. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Go Green Avenue - Centaurus Mall (Basement B2)",
+    "operator": "Go Green Avenue (Pvt) Ltd",
+    "address": "Centaurus Mall, basement parking B2, Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.70758,
+    "lng": 73.04935,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "10:00-21:00 (7 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/islamabad/go-green-avenue-centaurus-mall-b2-a3822a/",
+      "https://saraicharge.com/operators/go-green-avenue/",
+      "https://www.evraah.com/stations/go-green-avenue-centaurus-mall-b2-islamabad-capital-territory",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-139, Go Green Avenue Private Limited, Centaurus Mall, Jinnah Avenue, F-8/4, 120 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Go Green Avenue - Mall of Lahore",
+    "operator": "Go Green Avenue (Pvt) Ltd",
+    "address": "Mall of Lahore, 172 Tufail Road, Lahore Cantt",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.5293,
+    "lng": 74.37872,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 180.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "10:00-22:00 (7 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/lahore/go-green-mall-of-lahore-01ac23/",
+      "https://www.evraah.com/stations/ev-charger-mall-of-lahore-lahore",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-134, Go Green Avenue Private Limited, Mall of Lahore, 200 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Go Green Avenue - Packages Mall",
+    "operator": "Go Green Avenue (Pvt) Ltd",
+    "address": "Packages Mall, Walton Road, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.47174,
+    "lng": 74.35604,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": null
+      },
+      {
+        "type": "Type 2",
+        "power_kw": 22,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/lahore/go-green-charging-packages-mall-charger-2-2d7816/",
+      "https://saraicharge.com/operators/go-green-avenue/",
+      "https://zvolta.com/ev-charging-stations/lahore/go-green-charging-packages-mall",
+      "https://saraicharge.com/chargers/lahore/ev-charging-packages-mall-2nd-acc9ad/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-138, Go Green Avenue Private Limited, Packages Mall, Walton Road, 260 kW. Sarai lists two 22 kW Type 2 AC chargers here (Go Green + a second unnamed unit); zVolta lists a 120 kW DC unit; NEECA registers 260 kW total. Open Charge Map also lists a Go Green Avenue station at Packages Mall Entrance 3. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Go Green Charging - Main Boulevard Gulberg",
+    "operator": "Go Green Avenue (Pvt) Ltd",
+    "address": "Main Boulevard Gulberg, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.51448,
+    "lng": 74.34251,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 22.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/lahore/go-green-charging-main-boulevard-gulberg-cf519d/",
+      "https://saraicharge.com/operators/go-green-avenue/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Go Green Avenue - Hascol Lalik Chowk, DHA Phase 2",
+    "operator": "Go Green Avenue (Pvt) Ltd / Hascol",
+    "address": "Sector U DHA Phase 2, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.47464,
+    "lng": 74.4045,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/lahore/hascol-dha-ph-2-9bb908/",
+      "https://saraicharge.com/operators/go-green-avenue/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-137, Go Green Avenue Private Limited, Hascol Lalik Chowk, Main Boulevard DHA, 150 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Go Green Avenue - Giga Mall",
+    "operator": "Go Green Avenue (Pvt) Ltd",
+    "address": "Giga Mall, DHA Phase 2 (DHA Entrance Side), Rawalpindi",
+    "city": "Rawalpindi",
+    "province": "Punjab",
+    "lat": 33.52111,
+    "lng": 73.15852,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "11:00-23:00 (7 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/rawalpindi/go-green-giga-mall-ev-station-charger-2-d46945/",
+      "https://www.evraah.com/stations/go-green-giga-mall-ev-station-rawalpindi",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-140, Go Green Avenue Private Limited, Giga Mall, Main GT Road, DHA Phase II, 180 kW. Directories list 60-120 kW; NEECA 180 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Go Green Avenue - Shaheen Petroleum, GT Road near Bahria Town",
+    "operator": "Go Green Avenue (Pvt) Ltd",
+    "address": null,
+    "city": "Rawalpindi",
+    "province": "Punjab",
+    "lat": 33.540276,
+    "lng": 73.117422,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 120,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/ev-charging-stations/rawalpindi/go-green-avenue-bahria-town-rawalpindi",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-136, Go Green Avenue Private Limited, Shaheen Petroleum, GT Road near Bahria Town, 150 kW. zVolta lists 120 kW DC; connector type not stated. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "Go Green - Suzuki Gujar Khan Motors",
+    "operator": "Go Green Avenue (Pvt) Ltd / Suzuki Gujar Khan Motors",
+    "address": "Main G.T. Rd, near Majeed Morh, Gujar Khan",
+    "city": "Gujar Khan",
+    "province": "Punjab",
+    "lat": 33.28668,
+    "lng": 73.2787,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/gujar-khan/suzuki-gujar-khan-motors-89ad5a/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-141, Suzuki Gujar Khan Motors (Go Green), Main GT Road near Majeed Morh, 120 kW. Directories list 30 kW DC. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Go Green Avenue - JAC Sialkot City Motors",
+    "operator": "Go Green Avenue (Pvt) Ltd / JAC Sialkot City Motors",
+    "address": "Novel More, Near Rajco Factory, Wazirabad Road, Sialkot",
+    "city": "Sialkot",
+    "province": "Punjab",
+    "lat": 32.48993,
+    "lng": 74.47453,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "08:00-23:59 (7 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/sialkot/jac-sialkot-city-motors-31643e/",
+      "https://zvolta.com/ev-charging-stations/sialkot/jac-sialkot-city-motors-30kw-dc-charger"
+    ],
+    "notes": "Car-dealership charger; zVolta attributes it to Go Green Avenue, Sarai lists no operator. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Go Green - Haval Flagship Motors, Landhi",
+    "operator": "Go Green Avenue (Pvt) Ltd / Haval Flagship Motors",
+    "address": "3, Sector 27 Landhi Town, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.84356,
+    "lng": 67.14736,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "09:00-18:00 (6 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/karachi/haval-flagship-motors-5dd073/",
+      "https://zvolta.com/ev-charging-stations"
+    ],
+    "notes": "Car-dealership charger; zVolta attributes it to Go Green, Sarai lists no operator. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Go Green Avenue - Hascol Bhara Kahu, Murree Road",
+    "operator": "Go Green Avenue (Pvt) Ltd / Hascol",
+    "address": "Hascol Barakahu, Main Murree Road, Bhara Kahu, Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.738068,
+    "lng": 73.185495,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 150,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-133, Go Green Avenue Private Limited, Hascol Barakahu, Main Murree Road, Bhara Kahu, 150 kW. Known only from the NEECA registration (Apr 2026); not yet on any public map. Coordinates are the locality centroid from Photon/OSM geocoding, not the pump itself."
+  },
+  {
+    "name": "Go Green Avenue - Hascol Park Road, Chatta Bakhtawar",
+    "operator": "Go Green Avenue (Pvt) Ltd / Hascol",
+    "address": "Hascol, Park Road, Chatta Bakhtawar, Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.665444,
+    "lng": 73.1538,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 150,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-135, Go Green Avenue Private Limited, Hascol Park Road, Chatta Bakhtawar, 150 kW. Known only from the NEECA registration (Apr 2026); not yet on any public map. Coordinates are the locality centroid from Photon/OSM geocoding, not the pump itself."
+  },
+  {
+    "name": "Go Green Avenue - Sukheki Service Area (South Bound, M-2)",
+    "operator": "Go Green Avenue (Pvt) Ltd",
+    "address": "Sukheki Service Area, South Bound, M-2 Motorway, District Hafizabad",
+    "city": "Sukheki",
+    "province": "Punjab",
+    "lat": 31.908447,
+    "lng": 73.56993,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 360,
+        "count": null
+      }
+    ],
+    "status": "planned",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/ev-charging-stations",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-132, Go Green Avenue Private Limited, Sukheki Service Area South Bound M-2, 360 kW. zVolta shows it as \"COMING SOON\". Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "EVX / Tesla Industries - I-10/3",
+    "operator": "Gugo Industries (Pvt) Ltd (EVX / \"Tesla Industries Pakistan\")",
+    "address": "Plot 81-G, Street 6, I-10/3 Industrial Area, Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.65437,
+    "lng": 73.03622,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/islamabad/ev-charging-station-i-10-3-tesla-industries-a12f6f/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-63, Gugo Industries (Pvt.) Ltd., Plot 81-G, Street 6, Sector I-10/3, 180 kW. Directories list 60 kW CCS2; NEECA 180 kW. \"Tesla Industries\" is a local brand, not Tesla Inc. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "EVX (GUGO) - Centaurus Mall (Basement B1)",
+    "operator": "Gugo Industries (Pvt) Ltd (EVX / \"Tesla Industries Pakistan\")",
+    "address": "Basement 1, Centaurus Mall, Islamabad, Federal",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.70811,
+    "lng": 73.05017,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CHAdeMO",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "10:00-21:00 (7 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/islamabad/evx-gugo-charger-in-centaurus-mall-charger-2-812f36/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Tesla Arcade - Mumtaz City",
+    "operator": "Gugo Industries (Pvt) Ltd (EVX / \"Tesla Industries Pakistan\")",
+    "address": "Tesla Arcade, Fatima Jinnah Rd, Mumtaz City, Islamabad",
+    "city": "Rawalpindi",
+    "province": "Punjab",
+    "lat": 33.58638,
+    "lng": 72.85919,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      },
+      {
+        "type": "CHAdeMO",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/rawalpindi/tesla-mumtaz-city-64c65c/"
+    ],
+    "notes": "Sarai operator label \"GUGO Industries (Tesla Pakistan)\". Mumtaz City is on the Islamabad/Rawalpindi boundary off Fatima Jinnah Road. Possibly NEECA C-151 (Sameer Bin Amir, Plot 5/27-A Mumtaz City, 120 kW), unconfirmed. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "EVX - Musiari, Murree",
+    "operator": "Gugo Industries (Pvt) Ltd (EVX / \"Tesla Industries Pakistan\")",
+    "address": "Musiari Link Road, Murree",
+    "city": "Murree",
+    "province": "Punjab",
+    "lat": 33.89192,
+    "lng": 73.4033,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/murree/murree-ev-charger-bc446e/",
+      "https://www.evraah.com/stations/evx-ev-charger-murree",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-121, Gugo Industries (Pvt.) Ltd., Musyari, Murree, 90 kW. Sarai: 120 kW, 2 points; EVraah calls it \"EVX EV Charger\" 50 kW and pins it ~1.6 km north (33.90568, 73.39267). Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Gugo Industries - Kamahan Interchange, Lahore Ring Road",
+    "operator": "Gugo Industries (Pvt) Ltd (EVX / \"Tesla Industries Pakistan\")",
+    "address": "Shop 2-3-4, Moza Atta Buksh Road, Kamahan Interchange, Ring Road, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.449,
+    "lng": 74.3836,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 120,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-108, Gugo Industries (Pvt.) Ltd., Kamahan Interchange, Ring Road, 120 kW. NEECA registration only. Coordinate is the Ring Road segment at Kamahan from Photon/OSM, not the exact plot."
+  },
+  {
+    "name": "Gugo Industries - CNG pump near Naz Cinema, Vehari Road",
+    "operator": "Gugo Industries (Pvt) Ltd (EVX / \"Tesla Industries Pakistan\")",
+    "address": "CNG Pump near Naz Cinema, Vehari Road, Multan",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 30.178124,
+    "lng": 71.445806,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 150,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-143, Nasir Mahmood (Gugo Industries (Pvt.) Ltd.), CNG Pump near Naz Cinema, Vehari Road, 150 kW. NEECA registration only. Coordinate is the OSM \"Naz Cinema\" POI (Photon), used as a landmark proxy."
+  },
+  {
+    "name": "Dewan A-Charge - Bhera Service Area (North Bound, M-2)",
+    "operator": "A-Charge (Dewan Motors (Pvt) Ltd)",
+    "address": "M2 Bhera Service Area, Bhera",
+    "city": "Bhera",
+    "province": "Punjab",
+    "lat": 32.45363,
+    "lng": 72.8861,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "08:00-20:00 (7 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/bhera/dewan-a-charge-bhera-north-52c305/",
+      "https://www.evraah.com/stations/dewan-a-ev-charge-bhera-north-bhera",
+      "https://propakistani.pk/2026/07/02/major-motorway-gets-ultrafast-ev-charging-stations/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-117, Dewan Motors Pvt Ltd., Bhera North Area Motorway M-2, 120 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Dewan A-Charge - Bhera Service Area (South Bound, M-2)",
+    "operator": "A-Charge (Dewan Motors (Pvt) Ltd)",
+    "address": "M2 Bhera Rest Area, Bhera",
+    "city": "Bhera",
+    "province": "Punjab",
+    "lat": 32.45513,
+    "lng": 72.8883,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 240.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/bhera/dewan-a-charge-bhera-south-62da74/",
+      "https://www.evraah.com/stations/dewan-a-charge-bhera-south-bhera",
+      "https://propakistani.pk/2026/07/02/major-motorway-gets-ultrafast-ev-charging-stations/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-118, Dewan Motors Pvt Ltd., Bhera South Area Motorway M-2, 120 kW. Directories list 240 kW; NEECA 120 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "A-Charge - Metro Cash & Carry Thokar Niaz Baig",
+    "operator": "A-Charge (Dewan Motors (Pvt) Ltd)",
+    "address": "Metro Cash & Carry, Thokar Niaz Baig, Amarkot, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.46718,
+    "lng": 74.23536,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      },
+      {
+        "type": "CHAdeMO",
+        "power_kw": 60.0,
+        "count": null
+      },
+      {
+        "type": "Type 2",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "09:00-22:00",
+    "source_urls": [
+      "https://saraicharge.com/chargers/lahore/a-charge-metro-thokar-15a99b/",
+      "https://www.evraah.com/stations/a-charge-metro-thokar-lahore"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "A-Charge - Ali Baba CNG Filling Station, Nooriabad (M-9)",
+    "operator": "A-Charge / Ali Baba CNG Filling Station",
+    "address": "Karachi-Hyderabad Motorway, Nooriabad",
+    "city": "Nooriabad",
+    "province": "Sindh",
+    "lat": 25.17876,
+    "lng": 67.80125,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 150.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/nooriabad/ali-baba-cng-filling-station-42738c/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-77, Ali Baba CNG Filling Station, R.S. No. 1476-1479, Deh Kalo Kohar, Nooriabad, District Jamshoro, 120 kW. Sarai operator label \"A Charge\"; link to Dewan A-Charge network assumed from branding. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Harro Rest Area (North Bound, M-1)",
+    "operator": "Orbit Energy (Imex Associates)",
+    "address": "Motorway, M-1 Harro Rest Area North Bound, Koliya",
+    "city": "Hassan Abdal",
+    "province": "Punjab",
+    "lat": 33.83366,
+    "lng": 72.6248,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      },
+      {
+        "type": "Type 2",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/wah/m1-harro-rest-area-north-bfe42c/",
+      "https://zvolta.com/ev-charging-stations/harro/harro-rest-area-north-bound",
+      "https://www.evraah.com/stations/m1-harro-rest-area-north-ev-charger-wah-cantonment",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-120, Imex Associates, Harro Service Area North, near Burhan Interchange, M-1, Hassan Abdal, 120 kW. Sarai operator label \"Alamgir Sb\"; zVolta lists operator Orbit Energy. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Harro Rest Area (South Bound, M-1)",
+    "operator": "Orbit Energy (Imex Associates)",
+    "address": "Motorway, M-1 Harro Rest Area South Bound, Burhan",
+    "city": "Hassan Abdal",
+    "province": "Punjab",
+    "lat": 33.83578,
+    "lng": 72.62594,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      },
+      {
+        "type": "Type 2",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/wah/m1-harro-rest-area-south-c4730f/",
+      "https://zvolta.com/ev-charging-stations/harro/harro-rest-area-south-bound",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-119, Imex Associates, Harro Service Area South, near Burhan Interchange, M-1, 120 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Orbit Energy - Total Parco Green Filling Station",
+    "operator": "Orbit Energy / Total Parco",
+    "address": "Sohawa Diloana, Sargodha Rd, Mandi Bahauddin",
+    "city": "Mandi Bahauddin",
+    "province": "Punjab",
+    "lat": 32.54717,
+    "lng": 73.46336,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 80.0,
+        "count": null
+      },
+      {
+        "type": "Type 2",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/mandi-bahauddin/total-parco-green-filling-station-8457c4/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-162, Faisal Imran (Parco Gunvor Ltd), Mouza Sohawa Diloana, Sargodha Road, Mandi Bahauddin, 80 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Flash EV - Mall VIII, Mumtaz City",
+    "operator": "Flash Electric Vehicle Charging Network (Pvt) Ltd (Malik Group)",
+    "address": "Plot #8, Mumtaz City, Islamabad",
+    "city": "Rawalpindi",
+    "province": "Punjab",
+    "lat": 33.58207,
+    "lng": 72.8541,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/rawalpindi/mall-viii-mumtaz-city-8d61d4/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-185, Flash EV Charging Network Pvt Ltd, Mall 8, Commercial 8, Ravi Block, Fatima Jinnah Road, Mumtaz City, 120 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Flash EV - Fossil Petrol Pump, Sheikhupura",
+    "operator": "Flash Electric Vehicle Charging Network (Pvt) Ltd (Malik Group) / Fossil Energy",
+    "address": "Lahore - Sargodha Rd, Jhaamke",
+    "city": "Sheikhupura",
+    "province": "Punjab",
+    "lat": 31.74028,
+    "lng": 73.86873,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      },
+      {
+        "type": "GB/T DC",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/sheikhupura/fossil-petrol-pump-9426f2/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-131, Fossil Energy Pvt Ltd (Flash), Mouza Jamke, Km 11-12 from Sheikhupura (Lahore-Sargodha Road), 120 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Flash EV - Malik Filling Station, Guldasht Town",
+    "operator": "Flash Electric Vehicle Charging Network (Pvt) Ltd (Malik Group)",
+    "address": "Malik Filling Station, Khasra 3067, Zarar Shaheed Road, beside Rangers HQ, Guldasht Town, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.543682,
+    "lng": 74.419202,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 50,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-29, Malik Filling Station, Khasra 3067, Zarar Shaheed Road, beside Rangers HQ, Guldasht Town, Lahore, 50 kW. Known only from the NEECA registry (2025 provisional registration, several since expired); not on any public charger map, so operation is unverified. Coordinate is a nearby landmark/locality from Photon/OSM geocoding, not the exact plot."
+  },
+  {
+    "name": "Flash EV - North Nazimabad (near Jinnah College for Women)",
+    "operator": "Flash Electric Vehicle Charging Network (Pvt) Ltd (Malik Group)",
+    "address": "Plot SF 1/1-05 near M.A. Jinnah College for Women, near Matric Board, North Nazimabad, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.925251,
+    "lng": 67.029481,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 50,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-30, Plot SF 1/1-05 near M.A. Jinnah College for Women, near Matric Board, North Nazimabad, Karachi, 50 kW. Known only from the NEECA registry (2025 provisional registration, several since expired); not on any public charger map, so operation is unverified. Coordinate is a nearby landmark/locality from Photon/OSM geocoding, not the exact plot."
+  },
+  {
+    "name": "Flash EV - Superhighway Nooriabad",
+    "operator": "Flash Electric Vehicle Charging Network (Pvt) Ltd (Malik Group)",
+    "address": "Plot H-6/A, Superhighway (M-9), Nooriabad, District Jamshoro",
+    "city": "Nooriabad",
+    "province": "Sindh",
+    "lat": 25.178834,
+    "lng": 67.808636,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 50,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-31, Plot H-6/A, Superhighway (M-9), Nooriabad, District Jamshoro, 50 kW. Known only from the NEECA registry (2025 provisional registration, several since expired); not on any public charger map, so operation is unverified. Coordinate is a nearby landmark/locality from Photon/OSM geocoding, not the exact plot."
+  },
+  {
+    "name": "Flash EV - Malir Halt, Shah Faisal Town",
+    "operator": "Flash Electric Vehicle Charging Network (Pvt) Ltd (Malik Group)",
+    "address": "Plot A-21 & A-22, Shah Faisal Town, Jinnah Avenue, Malir Halt, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.8849,
+    "lng": 67.17511,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 120,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-66, Plot A-21 & A-22, Shah Faisal Town, Jinnah Avenue, Malir Halt, Karachi, 120 kW. Known only from the NEECA registry (2025 provisional registration, several since expired); not on any public charger map, so operation is unverified. Coordinate is a nearby landmark/locality from Photon/OSM geocoding, not the exact plot."
+  },
+  {
+    "name": "Flash EV - Empire Petroleum, Ghani Chowrangi SITE",
+    "operator": "Flash Electric Vehicle Charging Network (Pvt) Ltd (Malik Group)",
+    "address": "E-32/B, Ghani Chowrangi, SITE, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.894223,
+    "lng": 66.989592,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 120,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-67, E-32/B, Ghani Chowrangi, SITE, Karachi, 120 kW. Known only from the NEECA registry (2025 provisional registration, several since expired); not on any public charger map, so operation is unverified. Coordinate is a nearby landmark/locality from Photon/OSM geocoding, not the exact plot."
+  },
+  {
+    "name": "Flash EV - Malik Service Station (Shell), Shahrah-e-Faisal",
+    "operator": "Flash Electric Vehicle Charging Network (Pvt) Ltd (Malik Group)",
+    "address": "Malik Service Station (Shell), Main Shahrah-e-Faisal, PAF Base Faisal land, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.876486,
+    "lng": 67.117652,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 120,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-69, Malik Service Station (Shell), Main Shahrah-e-Faisal, PAF Base Faisal land, Karachi, 120 kW. Known only from the NEECA registry (2025 provisional registration, several since expired); not on any public charger map, so operation is unverified. Coordinate is a nearby landmark/locality from Photon/OSM geocoding, not the exact plot."
+  },
+  {
+    "name": "Flash EV - Gulshan Service Station, University Road",
+    "operator": "Flash Electric Vehicle Charging Network (Pvt) Ltd (Malik Group)",
+    "address": "P.P-1, Block-14, Gulshan-e-Iqbal, University Road, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.896578,
+    "lng": 67.072194,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 120,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-71, P.P-1, Block-14, Gulshan-e-Iqbal, University Road, Karachi, 120 kW. Known only from the NEECA registry (2025 provisional registration, several since expired); not on any public charger map, so operation is unverified. Coordinate is a nearby landmark/locality from Photon/OSM geocoding, not the exact plot."
+  },
+  {
+    "name": "Flash EV - Plot 33 near NIPA, Gulshan-e-Iqbal",
+    "operator": "Flash Electric Vehicle Charging Network (Pvt) Ltd (Malik Group)",
+    "address": "Plot 33, near NIPA, Gulshan-e-Iqbal, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.917822,
+    "lng": 67.097137,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 120,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-85, Plot 33, near NIPA, Gulshan-e-Iqbal, Karachi, 120 kW. Known only from the NEECA registry (2025 provisional registration, several since expired); not on any public charger map, so operation is unverified. Coordinate is a nearby landmark/locality from Photon/OSM geocoding, not the exact plot."
+  },
+  {
+    "name": "Flash EV / PSO - Al-Askar Service Station, DHA Phase VIII",
+    "operator": "Flash Electric Vehicle Charging Network (Pvt) Ltd (Malik Group)",
+    "address": "Al-Askar Service Station, Street 26, Khayaban-e-Ghalib, DHA Phase VIII, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.77904,
+    "lng": 67.074219,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 80,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-64 (PSO / Malik Enterprise), Al-Askar Service Station, Street 26, Khayaban-e-Ghalib, DHA Phase VIII, Karachi, 80 kW. Known only from the NEECA registry (2025 provisional registration, several since expired); not on any public charger map, so operation is unverified. Coordinate is a nearby landmark/locality from Photon/OSM geocoding, not the exact plot."
+  },
+  {
+    "name": "Malik Enterprises - Corps Filling Station near NICVD",
+    "operator": "Flash Electric Vehicle Charging Network (Pvt) Ltd (Malik Group)",
+    "address": "Corps Filling Station, near NICVD, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.818887,
+    "lng": 67.048705,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 120,
+        "count": 2
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-150 (Malik Enterprises, 2 x 120 kW), Corps Filling Station, near NICVD, Karachi, 120 kW. Known only from the NEECA registry (2025 provisional registration, several since expired); not on any public charger map, so operation is unverified. Coordinate is a nearby landmark/locality from Photon/OSM geocoding, not the exact plot."
+  },
+  {
+    "name": "Solcraft - PSO Rehmat Petroleum",
+    "operator": "Solcraft / PSO",
+    "address": "Chen One Rd, off at PSO, D Ground Block B People's Colony No 1, Faisalabad",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.40986,
+    "lng": 73.10835,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/faisalabad/pso-rehmat-petroleum-418b9b/",
+      "https://saraicharge.com/operators/solcraft/",
+      "https://www.evraah.com/stations/pso-ev-charger-rehmat-petroleum-faisalabad",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-124, PSO, Rehmat P/S, 233-B People Colony, D Ground, 120 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Solcraft - Caltex Estate Avenue, SITE",
+    "operator": "Solcraft / Caltex",
+    "address": "32B, Sindh Industrial Trading Estate, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.89369,
+    "lng": 66.98841,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/karachi/caltex-ev-charger-karachi-892f1d/",
+      "https://saraicharge.com/operators/solcraft/",
+      "https://www.evraah.com/stations/caltex-estate-avenue-ev-charger-karachi"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Solcraft - PSO DHA Multan",
+    "operator": "Solcraft / PSO",
+    "address": "Main Jinnah Ave, DHA Multan, Multan",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 30.29306,
+    "lng": 71.5036,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/multan/pso-dha-multan-7cc304/",
+      "https://saraicharge.com/operators/solcraft/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-127, PSO, DHA P/S, DHA Jinnah Gate, Bosan Road, 120 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "CITA - Mall of Faisalabad",
+    "operator": "CITA Pakistan",
+    "address": "Office # 202-A, 2nd Floor, Mall of Faisalabad, Chak 208 Rd, Zia Colony Nasar Ullah Khan Town, Faisalabad",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.43824,
+    "lng": 73.13817,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 160.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "09:00-21:00 (7 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/faisalabad/mall-of-faisalabad-20d8b5/",
+      "https://zvolta.com/ev-charging-stations"
+    ],
+    "notes": "zVolta lists operator CITA; Sarai lists no operator. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "CITA - PSO Khurshid Akbar, Sambrial",
+    "operator": "CITA Pakistan / PSO",
+    "address": "Sialkot - Wazirabad Dual Carriageway, Sambrial",
+    "city": "Sambrial",
+    "province": "Punjab",
+    "lat": 32.47505,
+    "lng": 74.32213,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 160,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/sambrial/pso-khurshid-akbar-30bf6d/",
+      "https://zvolta.com/ev-charging-stations",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-300 (probable), Gulzaib Akbar Cheema, near EPZ, Wazirabad Road, Sambrial, 120 kW. zVolta lists operator CITA Pakistan, 160 kW DC; connector type not stated. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Electrify - Total Al Quraish Filling Station, FIEDMC",
+    "operator": "Electrify Pakistan / Total Parco",
+    "address": "Total Parco Pump, Expressway, FIEDMC, Faisalabad",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.6481,
+    "lng": 73.22685,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/faisalabad/total-quraish-filling-station-740b76/",
+      "https://www.evraah.com/stations/ev-charger-mall-viii-mumtaz-city-islamabad",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-152, Farhan Qaiser, Al Quraish Filling Station (Total Parco), Plot A-45, FIEDMC (M-3 Industrial City), 150 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Inverex EV - Faisal Town",
+    "operator": "Inverex Motors (Pvt) Ltd (Inverex EV)",
+    "address": "Plot 801, Block C Faisal Town, Lahore, 54770",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.46829,
+    "lng": 74.30712,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      },
+      {
+        "type": "GB/T DC",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/lahore/inverex-ev-charger-d6d310/",
+      "https://www.evraah.com/stations/inverex-ev-faisal-town-lahore",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-68, Invertex/Inverex Motors (Pvt) Limited, Plot 801, Block C, Faisal Town, 180 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Inverex EV - Bangalore Town, Shahrah-e-Faisal",
+    "operator": "Inverex Motors (Pvt) Ltd (Inverex EV)",
+    "address": "Plot No. 14, Main Shahra-e-Faisal, Karachi Administration Employees Housing Society Bangalore Town, Karachi, Sindh",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.868,
+    "lng": 67.0853,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "09:00-17:00 (6 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/karachi/inverex-charging-station-d862db/",
+      "https://www.evraah.com/stations/inverex-charging-station-karachi",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-76, Inverex Motors (Private) Limited, Plot 14, Bangalore Town, Main Shahrah-e-Faisal, 180 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Inverex EV - Shell Star Filling Station, Dadu",
+    "operator": "Inverex Motors (Pvt) Ltd (Inverex EV) / Shell",
+    "address": "sehwan Road, Dādu, 76200",
+    "city": "Dadu",
+    "province": "Sindh",
+    "lat": 26.71189,
+    "lng": 67.75091,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/dadu/shell-star-filling-station-d36b52/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-204, Star Filling Station Petroleum Services, Indus Highway, Deh Pipri, Dadu, 30 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Nextera - Shell Amanat & Hassan Zahid, Khurrianwala",
+    "operator": "Nextera / Shell",
+    "address": "Shell Pump, Khurrianwala",
+    "city": "Khurrianwala",
+    "province": "Punjab",
+    "lat": 31.50403,
+    "lng": 73.27049,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/faisalabad/shell-amanat-hassan-zahid-e7a0d2/"
+    ],
+    "notes": "Sarai operator label \"Nextera\". Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Zvolta - Bilal Filling Station, Karachi-Hyderabad Motorway (M-9)",
+    "operator": "Zvolta (Z-Volta (Pvt) Ltd) / Bilal Petroleum",
+    "address": "Bilal Filling Station (Caltex), near BBQ Tonight, Karachi-Hyderabad Motorway M-9, Malir Cantonment, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.986311,
+    "lng": 67.209557,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 50,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/stations/bilal-filling-station-karachi-hyderabad-motorway",
+      "https://saraicharge.com/chargers/karachi/bilal-petroleum-ev-charger-c233a5/",
+      "https://www.evraah.com/stations/bilal-ev-charging-station-caltex-karachi",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-277 (probable), Bilal Petroleum, Plot 255 Deh Tore, Gadap Town, District Malir, 150 kW. Listed on the operator's own zVolta app/station map (official locator). zVolta: 50 kW CCS2; Sarai: 150 kW. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "Zvolta - IBA Karachi (University Enclave)",
+    "operator": "Zvolta (Z-Volta (Pvt) Ltd)",
+    "address": "IBA, University Enclave, Karachi University, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.940741,
+    "lng": 67.115576,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": null,
+        "count": null
+      },
+      {
+        "type": "Type 2",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/stations/iba-karachi"
+    ],
+    "notes": "Listed on the operator's own zVolta app/station map (official locator). zVolta page lists 4 chargers (AC and DC, CCS2 + Type 2); power not stated. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "Zvolta - Padel at Ignite",
+    "operator": "Zvolta (Z-Volta (Pvt) Ltd)",
+    "address": "Ignite Padel Court, Block 8, Clifton, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.813315,
+    "lng": 67.022896,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/stations/padel-at-ignite"
+    ],
+    "notes": "Listed on the operator's own zVolta app/station map (official locator). Also has universal sockets for e-bikes/rickshaws. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "Zvolta - Work Hall PECHS",
+    "operator": "Zvolta (Z-Volta (Pvt) Ltd)",
+    "address": "F Street 36, Block 6, PECHS, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.864597,
+    "lng": 67.071094,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/stations/work-hall"
+    ],
+    "notes": "Listed on the operator's own zVolta app/station map (official locator). Also has universal sockets for e-bikes/rickshaws. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "Zvolta - OKLA West EV's",
+    "operator": "Zvolta (Z-Volta (Pvt) Ltd)",
+    "address": "404-E PIA Main Boulevard, PIA Housing Scheme / Wapda Town, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.446802,
+    "lng": 74.280724,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/stations/okla-west-ev-s",
+      "https://saraicharge.com/chargers/lahore/okla-west-evs-505da1/"
+    ],
+    "notes": "Listed on the operator's own zVolta app/station map (official locator). Also has universal sockets for e-bikes/rickshaws. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "Zvolta - Awan LPG Plant (GM Awan Filling Station)",
+    "operator": "Zvolta (Z-Volta (Pvt) Ltd)",
+    "address": "GM Awan Filling Station, 4 km MM Road, Harnoli, District Mianwali",
+    "city": "Mianwali",
+    "province": "Punjab",
+    "lat": 32.252054,
+    "lng": 71.520107,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/stations/awan-lpg-plant"
+    ],
+    "notes": "Listed on the operator's own zVolta app/station map (official locator). Also has universal sockets for e-bikes/rickshaws. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "Sarai - 360 Auto Studio",
+    "operator": "Sarai (Thingsty)",
+    "address": null,
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.81269,
+    "lng": 67.04993,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 22.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/karachi/360-auto-studio-689a70/",
+      "https://saraicharge.com/operators/"
+    ],
+    "notes": "One of Sarai's own network chargers on its own app/map (official locator); street address not published. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Sarai - Baykee HQ",
+    "operator": "Sarai (Thingsty)",
+    "address": null,
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.38126,
+    "lng": 74.33899,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/lahore/baykee-hq-59c2d1/",
+      "https://saraicharge.com/operators/"
+    ],
+    "notes": "One of Sarai's own network chargers on its own app/map (official locator); street address not published. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Sarai - Charging Point",
+    "operator": "Sarai (Thingsty)",
+    "address": null,
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.4617,
+    "lng": 74.21998,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/lahore/charging-point-cc24df/",
+      "https://saraicharge.com/operators/"
+    ],
+    "notes": "One of Sarai's own network chargers on its own app/map (official locator); street address not published. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Sarai - Zubaida Hospital",
+    "operator": "Sarai (Thingsty)",
+    "address": null,
+    "city": "Phool Nagar",
+    "province": "Punjab",
+    "lat": 31.21329,
+    "lng": 73.95361,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/phool-nagar/zubaida-hospital-4c2a3a/",
+      "https://saraicharge.com/operators/"
+    ],
+    "notes": "One of Sarai's own network chargers on its own app/map (official locator); street address not published. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Clover Vault EV Chargers - Central Park Housing Society",
+    "operator": "Clover Pakistan Ltd",
+    "address": "Clover Vault EV Charger Stations No. 1-3, Central Park Housing Society, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.5204,
+    "lng": 74.3587,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 120,
+        "count": 4
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-173 to C-176, Clover Pakistan Limited, 4 x 120 kW at Central Park Housing Society. NEECA registration only (Jun 2026). Coordinate is Lahore city-level ONLY (society could not be geocoded) - do not use for navigation."
+  },
+  {
+    "name": "Skypower EV Charger - Race Course Road, Halloki",
+    "operator": "Skypower",
+    "address": "Plot 4536, Race Course Road, Halloki, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.371567,
+    "lng": 74.283163,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-148, Skypower, 180 kW. NEECA registration only. Coordinate is Halloki village centroid (Photon/OSM)."
+  },
+  {
+    "name": "Fivo Energy - Valencia Town",
+    "operator": "Fivo Energy (SMC-Pvt) Ltd",
+    "address": "119-A1 Valencia Town, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.406673,
+    "lng": 74.258269,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 120,
+        "count": 2
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-261(1-2), Fivo Energy (SMC Private) Limited, 2 x 120 kW. NEECA registration only. Coordinate is Valencia suburb centroid (Photon/OSM)."
+  },
+  {
+    "name": "Smart Solar - OPF Housing Society",
+    "operator": "Smart Solar (Waqas Khaleeq)",
+    "address": "Overseas Pakistanis Foundation (OPF) Housing Society, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.5204,
+    "lng": 74.3587,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 120,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-238, Waqas Khaleeq, OPF Housing Society, 120 kW (same registrant as the Smart Solar Johar Town charger C-237). NEECA registration only. Coordinate is Lahore city-level ONLY."
+  },
+  {
+    "name": "SECP EV Charger - G-13/1 (near Metro Station)",
+    "operator": "Securities & Exchange Commission of Pakistan (government)",
+    "address": "G-13/1, Mouve Area, near Metro Station, Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.645321,
+    "lng": 72.9611,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 160,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-105, SECP, 160 kW. Government-registered charger; unclear whether public. Coordinate is the G-13/1 sector centroid (Photon/OSM). Sarai separately lists a 250 kW \"G13 PSO Petrol Pump\" at 33.64041, 72.95972, which may or may not be related."
+  },
+  {
+    "name": "FWO EV Charger - Engineer Officers Mess, Kashmir Road",
+    "operator": "Frontier Works Organization (government)",
+    "address": "Engineer Officers Mess, Kashmir Road, Rawalpindi Cantt",
+    "city": "Rawalpindi",
+    "province": "Punjab",
+    "lat": 33.594405,
+    "lng": 73.049074,
+    "coord_source": "geocoded_address",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 240,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-188, Frontier Works Organization, 240 kW. Government-registered (Jul 2026) charger inside a military mess - probably not open to the public. Coordinate is the OSM POI \"Engineer's officers mess\" via Photon."
+  },
+  {
+    "name": "Abdul Hakim M-4 Toll Plaza EV Charger",
+    "operator": "Independent",
+    "address": "M-4 Motorway, outside Abdul Hakeem toll plaza, Abdul Hakim, Punjab",
+    "city": "Abdul Hakim",
+    "province": "Punjab",
+    "lat": 30.56145,
+    "lng": 72.08087,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/abdul-hakim/abdul-hakim-05a602/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Suraj EV Charging Station",
+    "operator": "Independent",
+    "address": "Abdul Hakim Rd, Abdul Haqim, Jaladiagarh",
+    "city": "Abdul Hakim",
+    "province": "Punjab",
+    "lat": 30.56116,
+    "lng": 72.08225,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/abdul-hakim/suraj-ev-charging-station-283073/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Sona Chandi EV Charger (Sona Chandi CNG)",
+    "operator": "Independent (Sona Chandi CNG Station)",
+    "address": "Near Azam Chowk, Old Bypass, Bahawalpur",
+    "city": "Bahawalpur",
+    "province": "Punjab",
+    "lat": 29.38147,
+    "lng": 71.62825,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/bahawalpur/sona-chandi-ev-charger-8d5692/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-181, Mian Shahid Iqbal, Sona Chandi CNG Station, Chandi Peer, Karachi Mor, KLP Road, 80 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Balakot EV Hub",
+    "operator": "Balakot EV Hub LLP",
+    "address": "Near Shell Pump, Balakot",
+    "city": "Balakot",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.54462,
+    "lng": 73.34894,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/balakot/balakot-ev-hub-627f0b/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-255, Balakot EV Hub LLP, Mohallah Bilyani, Main N-15 Mansehra-Naran Road, 120 kW. Sarai lists a 7 kW solar-powered AC unit; NEECA registers 120 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Cedarwood Hotel and Resort Shogran",
+    "operator": "Cedarwood Hotel",
+    "address": "Shogran",
+    "city": "Shogran",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.63992,
+    "lng": 73.45988,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/balakot/cedarwood-hotel-and-resort-shogran-eb72e8/"
+    ],
+    "notes": "Hotel charger. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Pine View Hotel & Restaurant",
+    "operator": "Pine View Hotel",
+    "address": "Tarrana, Balakot",
+    "city": "Balakot",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.50006,
+    "lng": 73.35236,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/balakot/pine-view-hotel-restaurant-26b6ee/"
+    ],
+    "notes": "Hotel charger. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Chan EV Charging Station Bhera",
+    "operator": "Chan EV",
+    "address": "Interchange, Bhera",
+    "city": "Bhera",
+    "province": "Punjab",
+    "lat": 32.4628,
+    "lng": 72.88305,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      },
+      {
+        "type": "CHAdeMO",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/bhera/chan-ev-charging-station-bhera-fae055/"
+    ],
+    "notes": "At Chan Cafe & Restaurant near Bhera Interchange (off M-2). Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Thal Rice Mill - Chowk Azam",
+    "operator": "Independent (Thal Rice Mill)",
+    "address": "Chowk Azam, Layyah District",
+    "city": "Chowk Azam",
+    "province": "Punjab",
+    "lat": 30.98834,
+    "lng": 71.2165,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/chowk-azam/thal-rice-mill-chowk-azam-3c55ac/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Din Mahar EV Charger",
+    "operator": "Independent",
+    "address": "8 No Din Muhammad Mahar, Daharki",
+    "city": "Daharki",
+    "province": "Sindh",
+    "lat": 27.89377,
+    "lng": 69.75515,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "09:00-17:00 (7 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/daharki/din-mahar-ev-charger-04cd30/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Shakir Petroleum EV Charger",
+    "operator": "Independent (Shakir Petroleum)",
+    "address": "RIZVI CHOWK, DEEPALPUR-KASUR ROAD, Depalpur, 56180",
+    "city": "Depalpur",
+    "province": "Punjab",
+    "lat": 30.67718,
+    "lng": 73.67172,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/depalpur/shakir-petroleum-c92718/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Malik Petroleum Dharabi Charger",
+    "operator": "Malik Petroleum",
+    "address": "11 km from Balkasar Interchange, M-2, Balkasar",
+    "city": "Dharabi",
+    "province": "Punjab",
+    "lat": 32.94255,
+    "lng": 72.56932,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 7.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/dharabi/malik-petroleum-dharabi-charger-fa1c88/"
+    ],
+    "notes": "About 11 km from Balkasar Interchange, M-2. Connector not stated. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Civic EV Charging Station (Civic CNG)",
+    "operator": "Independent (Civic CNG Station)",
+    "address": "opposite Paradise Valley, Civic Center Faisalabad, 38000",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.46662,
+    "lng": 73.19042,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/faisalabad/civic-ev-charging-station-1b76b0/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-208, Civic CNG Station, opposite Paradise Valley, Main Sheikhupura Road, 120 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Zainab Engineering EV Station",
+    "operator": "The Zainab Engineering",
+    "address": "2-KM Jhang Road, near Gulfishan Morr, Opposite Opal One, Gulfishan Colony, Faisalabad",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.40519,
+    "lng": 73.04389,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "GB/T AC",
+        "power_kw": 7.0,
+        "count": null
+      },
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/faisalabad/zainab-engineering-ev-station-3925e1/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Centre Point Hotel - M-4 Gojra",
+    "operator": "Centre Point Hotel",
+    "address": "M-4 Motorway, outside Gojra Toll Plaza, Gojra",
+    "city": "Gojra",
+    "province": "Punjab",
+    "lat": 31.1627,
+    "lng": 72.64297,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/gojra/centre-point-hotel-m-4-gojra-22d690/"
+    ],
+    "notes": "Hotel charger outside Gojra toll plaza, M-4. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Sunny Star CNG EV Charger",
+    "operator": "Independent (Sunny Star CNG)",
+    "address": "Sunny star filling station, Jinnah Rd, near Sialkot Bypass, Gujranwala, Punjab",
+    "city": "Gujranwala",
+    "province": "Punjab",
+    "lat": 32.17998,
+    "lng": 74.22597,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 80.0,
+        "count": null
+      },
+      {
+        "type": "GB/T DC",
+        "power_kw": 80.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/gujranwala/ev-charging-station-c1f7ea/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-203, Raza Hameed, Sunny Star CNG Station, Sialkot Bypass Road, 80 kW. zVolta labels this site Attock Petroleum. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Landmark III EV Charging",
+    "operator": "Independent (Landmark III)",
+    "address": "5 NUST Service Rd, H-13, Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.63886,
+    "lng": 72.98396,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 22.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "11:00-21:00 (7 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/islamabad/landmark-iii-ev-charging-fe9b38/"
+    ],
+    "notes": "H-13, NUST service road. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "EV Charging Station - North Karachi Industrial Area 12-D",
+    "operator": "Independent (Muhammad Shehzad Haider)",
+    "address": "North Karachi Industrial Area, Sector 12-D, Plot No. 11, Karachi, Sindh",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.96986,
+    "lng": 67.08859,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 240.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/karachi/ev-charging-station-fd64b6/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-210, Muhammad Shehzad Haider, Plot 11, Sector 12-D, North Karachi Industrial Area, 120 kW. Sarai lists 240 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "EV Charging Station - North Nazimabad Block A",
+    "operator": "Independent (Muhammad Shahzad Haider)",
+    "address": "North Nazimabad, Block-A, Office No. 15, KDA Apartment, Shop No. 34, Last Shop, St-08, Karachi, Sindh",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.93192,
+    "lng": 67.03615,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/karachi/ev-charging-station-4f4234/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-101, Muhammad Shahzad Haider, St-08, Office 15, Block A, North Nazimabad, 60 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Dolmen Mall Clifton AC Charger",
+    "operator": "Dolmen Mall",
+    "address": "Dolmen Mall, Clifton, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.80213,
+    "lng": 67.03002,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 22.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "12:00-21:00 (7 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/karachi/dolmen-mall-clifton-3a282d/"
+    ],
+    "notes": "Mall charger. EVraah's URL slug for this listing is \"hubco-dollmen-mall\", suggesting a HUBCO Green link, but no listing names HUBCO as operator. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Aziz Light and Solar EV Charger",
+    "operator": "Independent (Aziz Light & Solar)",
+    "address": "Main Bypass, Shah Hussain, Khairpur",
+    "city": "Khairpur",
+    "province": "Sindh",
+    "lat": 27.53756,
+    "lng": 68.71635,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "09:30-19:00 (7 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/khairpur/aziz-light-and-solar-5cc5dd/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Petropak CNG - Kharian (GT Road)",
+    "operator": "Petropak CNG",
+    "address": "Next to Mall of Kharian, GT Road, Kharian",
+    "city": "Kharian",
+    "province": "Punjab",
+    "lat": 32.81234,
+    "lng": 73.86246,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 160.0,
+        "count": null
+      },
+      {
+        "type": "Type 2",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/kharian/petropak-cng-kharian-gt-road-f4390e/"
+    ],
+    "notes": "EVraah notes a Hascol forecourt. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "AL-Ghani Petroleum 1 (North Bound)",
+    "operator": "Al-Ghani Petroleum",
+    "address": "Chak Pirana, Kharian",
+    "city": "Kharian",
+    "province": "Punjab",
+    "lat": 32.75032,
+    "lng": 73.91404,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/kharian/al-ghani-petroleum-1-north-bound-7d6226/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "AL-Ghani Petroleum 2 (South Bound)",
+    "operator": "Al-Ghani Petroleum",
+    "address": "Chak Pirana Kharian, Kharian",
+    "city": "Kharian",
+    "province": "Punjab",
+    "lat": 32.74907,
+    "lng": 73.91616,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/kharian/al-ghani-petroleum-2-south-bound-bad990/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Vital Canal Filling Station EV Charger",
+    "operator": "Vital Petroleum (Irfan Ali)",
+    "address": "Mohlanwal Rd, near Doctors Society, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.46144,
+    "lng": 74.23089,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 240.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/lahore/vital-canal-filling-station-888d80/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-100 (Vital Petrol Pump, 60 kW) and C-165 (Irfan Ali, 420 kW + 180 kW) at Mouza Amar Kot, Mohlanwal/Canal Road. Sarai lists 240 kW; EVraah 60 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Smart Solar EV Charger - Johar Town",
+    "operator": "Smart Solar (Waqas Khaleeq)",
+    "address": "497 - A Revenue Employees operative housing Society Block D 1 Phase 1 Johar Town, Lahore, 54000",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.45667,
+    "lng": 74.28021,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/lahore/smart-solar-c1ebfd/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-237, Waqas Khaleeq, 497-A Revenue Employees CHS, Block D-1, Johar Town, 120 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Basilico by Sara - Gulberg",
+    "operator": "Multiline",
+    "address": "57-T, Block T Gulberg 2, Lahore, 54000",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.51861,
+    "lng": 74.35421,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 11.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/lahore/basilico-by-sara-gulberg-1e699e/"
+    ],
+    "notes": "Restaurant charger. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Basilico by Sara - Lake City",
+    "operator": "Independent (Basilico)",
+    "address": "Downtown, Block M2A Lake City, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.36949,
+    "lng": 74.25119,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "09:00-21:00 (7 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/lahore/basilico-by-sara-lake-city-093295/"
+    ],
+    "notes": "Restaurant charger. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "National Filling Station AC Charger",
+    "operator": "Independent (National Filling Station)",
+    "address": "GT Road Islam Park Station, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.58841,
+    "lng": 74.42356,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/lahore/national-filling-station-ac-charger-ed6c90/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Bhurban AC Charger",
+    "operator": "Independent",
+    "address": "Behind Kundan Bazar Bhurban, Bhurban",
+    "city": "Murree",
+    "province": "Punjab",
+    "lat": 33.96821,
+    "lng": 73.46201,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/murree/bhurban-ac-charger-64dcd0/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Khattak Lodge Murree",
+    "operator": "Khattak Lodge",
+    "address": "48 Bank Road, Murree",
+    "city": "Murree",
+    "province": "Punjab",
+    "lat": 33.91009,
+    "lng": 73.40005,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/murree/khattak-lodge-murree-25fdda/"
+    ],
+    "notes": "Guest-house charger. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Shangrila Hotel & Resort Murree",
+    "operator": "Shangrila Hotel",
+    "address": "Lawrence College Road, Adjacent to Punjab House، Murree Bypass, Murree, 47150",
+    "city": "Murree",
+    "province": "Punjab",
+    "lat": 33.89841,
+    "lng": 73.37887,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/murree/shangrila-hotel-resort-0763e1/"
+    ],
+    "notes": "Hotel charger. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "ZAR Suites Jhika Gali",
+    "operator": "ZAR Suites",
+    "address": "Jhika Gali, Murree",
+    "city": "Murree",
+    "province": "Punjab",
+    "lat": 33.91358,
+    "lng": 73.41501,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 7.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/murree/zar-suites-6c52f6/"
+    ],
+    "notes": "Hotel charger; connector not stated. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Pearl-Continental Hotel Bhurban",
+    "operator": "PC Hotel",
+    "address": "Bhurban, Murree",
+    "city": "Murree",
+    "province": "Punjab",
+    "lat": 33.95699,
+    "lng": 73.45914,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 3.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/murree/pearl-continental-hotel-bhurban-939b87/"
+    ],
+    "notes": "Hotel charger (3 kW). Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Adventures Resort Naran",
+    "operator": "Adventures Resort",
+    "address": "Burawai, Naran",
+    "city": "Naran",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.94059,
+    "lng": 73.86325,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 7.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/naran/adventures-resort-naran-581f4f/"
+    ],
+    "notes": "Hotel charger; connector not stated. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Luxus Naran",
+    "operator": "Luxus Hotel",
+    "address": "bypass, Naran",
+    "city": "Naran",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.90726,
+    "lng": 73.65252,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/naran/luxus-naran-944b9a/"
+    ],
+    "notes": "Hotel charger. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "DoubleTree by Hilton Nathiagali",
+    "operator": "DoubleTree by Hilton",
+    "address": "Doubletree by Hilton, Nathia Gali",
+    "city": "Nathia Gali",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.06778,
+    "lng": 73.4002,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/nathia-gali/doubletree-by-hilton-nathiagali-993ba7/"
+    ],
+    "notes": "Hotel charger. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Hotel Elites NathiaGali",
+    "operator": "Hotel Elites",
+    "address": "Nathia Gali Rd, adjacent MCB Bank, Nathia Gali",
+    "city": "Nathia Gali",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.07097,
+    "lng": 73.3835,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 20.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "12:00-01:00 (7 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/nathia-gali/hotel-elites-nathiagali-e4a91e/"
+    ],
+    "notes": "Hotel charger. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Al-Madina CNG Station - M-9 Nooriabad",
+    "operator": "Al-Madina CNG",
+    "address": "M-9 Motorway, Nooriabad",
+    "city": "Nooriabad",
+    "province": "Sindh",
+    "lat": 25.17851,
+    "lng": 67.80735,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 150.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/nooriabad/al-madina-cng-station-m-9-nooriabad-4a5c60/"
+    ],
+    "notes": "zVolta lists 50 kW, EVraah 120 kW, Sarai 150 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "EV Charging - Peshawar Cantt",
+    "operator": "Independent",
+    "address": "AH1, Defence Colony, Peshawar",
+    "city": "Peshawar",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.01002,
+    "lng": 71.5392,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "11:00-20:00 (7 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/peshawar/ev-charging-peshawar-cantt-cf5cad/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "EV Charging Station - Pindi Bhattian (M-2 Interchange)",
+    "operator": "Independent (Shalimar Petroleum)",
+    "address": "Pindi Bhattian",
+    "city": "Pindi Bhattian",
+    "province": "Punjab",
+    "lat": 31.93404,
+    "lng": 73.28701,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 180.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/pindi-bhattian/ev-charging-station-pindi-bhattian-0c2c5b/",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-254 (probable), Shalimar Petroleum, M-2 Motorway Interchange, Jalalpur Road, Pindi Bhattian, 150 kW. Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Iqra EV Charging Station",
+    "operator": "Independent",
+    "address": "Ganj Shakar Colony Sahiwal",
+    "city": "Sahiwal",
+    "province": "Punjab",
+    "lat": 30.68402,
+    "lng": 73.08397,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 22.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/sahiwal/iqra-ev-charging-station-731494/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Rashid Petroleum Services EV Charger",
+    "operator": "Independent (Rashid Petroleum)",
+    "address": "Khawaja Arif",
+    "city": "Khawaja Arif",
+    "province": "Punjab",
+    "lat": 30.47048,
+    "lng": 73.0541,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/sahiwal/rashid-petroleum-14d7c2/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Skyline Tower EV Charger",
+    "operator": "Skyline Tower",
+    "address": "Ghani Park Sargodha",
+    "city": "Sargodha",
+    "province": "Punjab",
+    "lat": 32.05229,
+    "lng": 72.70406,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 20,
+        "count": null
+      },
+      {
+        "type": "CHAdeMO",
+        "power_kw": 20,
+        "count": null
+      },
+      {
+        "type": "GB/T DC",
+        "power_kw": 20,
+        "count": null
+      },
+      {
+        "type": "Other",
+        "power_kw": null,
+        "count": null
+      },
+      {
+        "type": "Type 2",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/sargodha/skyline-tower-sargodha-280a99/"
+    ],
+    "notes": "Multi-standard 20 kW unit (CCS2, CHAdeMO, GB/T, Type 1, Type 2). Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Tehzeeb Food Court EV Charger",
+    "operator": "Tehzeeb Food Court",
+    "address": "Jhang road. Toba tek singh.",
+    "city": "Toba Tek Singh",
+    "province": "Punjab",
+    "lat": 31.00292,
+    "lng": 72.46474,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 22.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "10:00-02:00 (7 days/week)",
+    "source_urls": [
+      "https://saraicharge.com/chargers/toba-tek-singh/tehzeeb-food-court-06d4b9/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "9th Star Arcade EV Charger",
+    "operator": "Independent",
+    "address": "Next to Bundu Khan resturant, Opposite to DHA, Multan, Punjab",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 30.29386,
+    "lng": 71.50238,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/multan/9th-star-arcade-b2cac4/"
+    ],
+    "notes": "Coordinates: Sarai (saraicharge.com) station pin / Google Maps destination link."
+  },
+  {
+    "name": "Emporium Mall AC Charger (Parking)",
+    "operator": "Emporium Mall",
+    "address": "Lahore | Emporium Mall | Lahore, AC charger in parking area",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.467189,
+    "lng": 74.26598,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 22,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://www.evraah.com/stations/emporium-mall-ac-charger-in-parking-area-lahore"
+    ],
+    "notes": "Mall charger. Coordinates: EVraah station pin / Google Maps destination link."
+  },
+  {
+    "name": "Zesora Nathia Gali EV Charger",
+    "operator": "Zesora (hotel)",
+    "address": null,
+    "city": "Nathia Gali",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.067862,
+    "lng": 73.396177,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 22,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/ev-charging-stations/nathia-gali/zesora-nathia-gali"
+    ],
+    "notes": "Only source is the zVolta directory (DC, 22 kW); connector type not stated. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "Amin Hotel EV Charger",
+    "operator": "Amin Hotel",
+    "address": null,
+    "city": "Peshawar",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.0155,
+    "lng": 71.582423,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 7,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/ev-charging-stations/peshawar/amin-hotel-ev-charger"
+    ],
+    "notes": "Only source is the zVolta directory (AC, 7 kW); connector type not stated. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "Premier Inn Grand Gulberg",
+    "operator": "Premier Inn",
+    "address": null,
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.501845,
+    "lng": 74.34508,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 7,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/ev-charging-stations/lahore/premier-inn-grand-gulberg"
+    ],
+    "notes": "Only source is the zVolta directory (AC, 7 kW); connector type not stated. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "Khan G EV Station - GT Road",
+    "operator": "Independent (Khan G Filling Station)",
+    "address": null,
+    "city": "Mullan Mansoor",
+    "province": "Punjab",
+    "lat": 33.901412,
+    "lng": 72.283564,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 120,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/ev-charging-stations/mullan-mansoor/khan-g-ev-station-gt-road",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA EVCI registry: C-183, Khan G Filing Station, Malah Mansoor, Rawalpindi-Peshawar GT Road, Tehsil Hazro, District Attock, 120 kW. Only source is the zVolta directory (DC, 120 kW); connector type not stated. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "Brix EV Charging Station",
+    "operator": "Independent",
+    "address": null,
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.420167,
+    "lng": 73.034749,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 22,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/ev-charging-stations/faisalabad/brix-ev-charging-station"
+    ],
+    "notes": "Only source is the zVolta directory (DC, 22 kW); connector type not stated. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "Power Solar EV Charging",
+    "operator": "Independent (Power Solar)",
+    "address": null,
+    "city": "Sahiwal",
+    "province": "Punjab",
+    "lat": 30.662192,
+    "lng": 73.109127,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 22,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/ev-charging-stations/sahiwal/power-solar-ev-charging"
+    ],
+    "notes": "Only source is the zVolta directory (AC, 22 kW); connector type not stated. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "Sun Power Solar EV Charger",
+    "operator": "Sun Power Solar",
+    "address": null,
+    "city": "Sahiwal",
+    "province": "Punjab",
+    "lat": 30.683863,
+    "lng": 73.071655,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 22,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/ev-charging-stations/sahiwal/sun-power-solar-ev-charger"
+    ],
+    "notes": "Only source is the zVolta directory (AC, 22 kW); connector type not stated. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "Moon Charging Station",
+    "operator": "Moon Charging Station",
+    "address": null,
+    "city": "Pakpattan",
+    "province": "Punjab",
+    "lat": 30.431239,
+    "lng": 73.287903,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 7,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/ev-charging-stations/pakpattan/moon-charging-station"
+    ],
+    "notes": "Only source is the zVolta directory (AC, 7 kW); connector type not stated. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "Malik 85 EV Charging Station",
+    "operator": "Independent",
+    "address": null,
+    "city": "Muzaffargarh",
+    "province": "Punjab",
+    "lat": 30.09491,
+    "lng": 71.195242,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 7,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/ev-charging-stations/muzaffargarh/malik-85-ev-charging-station"
+    ],
+    "notes": "Only source is the zVolta directory (DC, 7 kW); connector type not stated. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "Allah Nawaz EV Charger",
+    "operator": "Independent",
+    "address": null,
+    "city": "Khanpur",
+    "province": "Punjab",
+    "lat": 28.661346,
+    "lng": 70.652596,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 7,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/ev-charging-stations/khanpur/allah-nawaz"
+    ],
+    "notes": "Only source is the zVolta directory (AC, 7 kW); connector type not stated. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "DOHS Phase 1 EV Charger",
+    "operator": "Independent",
+    "address": null,
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.957058,
+    "lng": 67.18674,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 7,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/ev-charging-stations/karachi/dohs-phase-1-ev-charger"
+    ],
+    "notes": "Only source is the zVolta directory (AC, 7 kW); connector type not stated. Coordinates: zVolta map pin / Google Maps destination link."
+  },
+  {
+    "name": "Urban Energy EV Charger",
+    "operator": "Urban Energy",
+    "address": null,
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.930431,
+    "lng": 67.203699,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 7,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://zvolta.com/ev-charging-stations/karachi/urban-energy"
+    ],
+    "notes": "Only source is the zVolta directory (AC, 7 kW); connector type not stated. Coordinates: zVolta map pin / Google Maps destination link."
+  }
+]

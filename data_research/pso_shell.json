@@ -1,0 +1,1833 @@
+[
+  {
+    "name": "PSO Beadal Petroleum Services",
+    "operator": "Pakistan State Oil (PSO) / HUBCO Green",
+    "address": "Rohri-Aror Road, S.No.8 Deh Pount, Tappa Rohri (N-5 bypass), Rohri",
+    "city": "Sukkur",
+    "province": "Sindh",
+    "lat": 27.668473,
+    "lng": 68.929555,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://psopk.com/en/ev-stations-locator",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/sukkur/hubco-pso-bedal-sukkur-1ce5c1/",
+      "https://evraah.com/stations/beadal-petroleum-ser-sukkur"
+    ],
+    "notes": "PSO locator status 'Installed'. HUBCO Green-operated 60 kW DC charger (Listed in NEECA EV charging station provisional registration ledger (cert C-86, 60 kW).) Sarai: confirmed working by a driver. EVraah shows different coordinates (27.69633, 68.87346); PSO official coordinates used."
+  },
+  {
+    "name": "PSO New Ali Truck Station",
+    "operator": "Pakistan State Oil (PSO) / HUBCO Green",
+    "address": "KM 323/324 National Highway (N-5), Deh Wad Pagia, near Moro Toll Plaza, Taluka Moro",
+    "city": "Moro",
+    "province": "Sindh",
+    "lat": 26.69046,
+    "lng": 68.025678,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://psopk.com/en/ev-stations-locator",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/moro/hubco-pso-new-ali-moro-c0915e/",
+      "https://evraah.com/stations/new-ali-truck-station-nawabshah"
+    ],
+    "notes": "PSO locator status 'Installed'. HUBCO Green 60 kW DC (NEECA cert C-88). Sarai: confirmed working."
+  },
+  {
+    "name": "PSO Bahria Service Station",
+    "operator": "Pakistan State Oil (PSO) / HUBCO Green",
+    "address": "Plot 103/A, Bahria Town, Main Canal Road",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.384656,
+    "lng": 74.16909,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://psopk.com/en/ev-stations-locator",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/lahore/hubco-pso-bahria-filling-station-41e923/",
+      "https://evraah.com/stations/bahria-s-s-lahore"
+    ],
+    "notes": "PSO locator status 'Installed'. HUBCO Green 60 kW DC (NEECA cert C-20). Sarai: confirmed working."
+  },
+  {
+    "name": "PSO Bhera North Service Area (M-2)",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "M-2 Lahore-Islamabad Motorway, Bhera Service Area, Islamabad-bound side",
+    "city": "Bhera",
+    "province": "Punjab",
+    "lat": 32.4548,
+    "lng": 72.8865,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 180,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://psopk.com/en/ev-stations-locator",
+      "https://psopk.com/en/fuels/electric-vehicle-charger",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/bhera/pso-bhera-north-m-2-408597/",
+      "https://evraah.com/stations/bhera-north-interchange-service-area-bhera",
+      "https://propakistani.pk/2022/08/29/pso-inaugurates-ev-charging-stations-on-islamabad-lahore-motorway/"
+    ],
+    "notes": "PSO locator status 'Installed'; PSO inaugurated M-2 Bhera chargers in Aug 2022. Current charger reported by Sarai/EVraah as 180 kW CCS2, 2 points (confirmed working by drivers). NEECA lists 'Task Associates' 180 kW at Bhera North (C-12); a separate Dewan Motors 'A-Charge' 120 kW charger (C-117) at the same service area is a different operator and not included here."
+  },
+  {
+    "name": "PSO Bhera South Service Area (M-2)",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "M-2 Lahore-Islamabad Motorway, Bhera Service Area, Lahore-bound side",
+    "city": "Bhera",
+    "province": "Punjab",
+    "lat": 32.4539,
+    "lng": 72.8874,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": null
+      },
+      {
+        "type": "CCS2",
+        "power_kw": 60,
+        "count": null
+      },
+      {
+        "type": "Type 2",
+        "power_kw": 11,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://psopk.com/en/ev-stations-locator",
+      "https://psopk.com/en/fuels/electric-vehicle-charger",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/bhera/pso-bhera-south-m-2-charger-3-2e1485/",
+      "https://evraah.com/stations/bhera-south-interchange-service-area-bhera",
+      "https://propakistani.pk/2022/08/29/pso-inaugurates-ev-charging-stations-on-islamabad-lahore-motorway/"
+    ],
+    "notes": "PSO locator status 'Installed'. Sarai reports 3 chargers at this spot: 11 kW Type 2 AC (confirmed working) plus 120 kW and 60 kW DC; EVraah lists CCS2 120 kW, 4 bays. NEECA lists 'Task Associates' 180 kW at Bhera South (C-13). Dewan 'A-Charge' 240 kW charger at the same service area (NEECA C-118) is a separate operator, not included."
+  },
+  {
+    "name": "PSO Al-Falah Petroleum Service",
+    "operator": "Pakistan State Oil (PSO) / HUBCO Green",
+    "address": "Hyderabad Bypass, Karachi-Hyderabad route, opposite Wadhu Wah Gate",
+    "city": "Hyderabad",
+    "province": "Sindh",
+    "lat": 25.41644,
+    "lng": 68.33912,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://psopk.com/en/ev-stations-locator",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/hyderabad/hubco-pso-al-falah-112641/",
+      "https://evraah.com/stations/al-falah-petroleum-service-hyderabad"
+    ],
+    "notes": "PSO locator status 'Installed'. HUBCO Green 60 kW DC (NEECA cert C-87). Sarai: confirmed working."
+  },
+  {
+    "name": "PSO DHA Multan Filling Station",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Plot CC-01, Sector C, Phase 1, DHA Multan (DHA Jinnah Gate, Bosan Road)",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 30.29354,
+    "lng": 71.50353,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://psopk.com/en/ev-stations-locator",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/multan/pso-dha-multan-7cc304/",
+      "https://evraah.com/stations/pso-ev-charger-multan-fs-multan"
+    ],
+    "notes": "PSO locator status 'Installed'. NEECA registers PSO 'DHA P/S, DHA Jinnah Gate on Bosan Road Multan' 120 kW (C-127), assumed same site. Sarai: 120 kW CCS2 x2, operated by Solcraft, confirmed working."
+  },
+  {
+    "name": "PSO Q-Star Service Station",
+    "operator": "Pakistan State Oil (PSO) / HUBCO Green",
+    "address": "Main Korangi Road, opposite CSD, near Gora Qabristan",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.85302,
+    "lng": 67.05308,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://psopk.com/en/ev-stations-locator",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/karachi/hubco-pso-q-star-7ecd2d/",
+      "https://evraah.com/stations/q-star-service-station-karachi-ev-charger"
+    ],
+    "notes": "PSO locator status 'Installed'. HUBCO Green 60 kW DC (NEECA cert C-18). Sarai: confirmed working."
+  },
+  {
+    "name": "PSO Magic River Services (M-2 Rest Stop)",
+    "operator": "Pakistan State Oil (PSO) / HUBCO Green",
+    "address": "1-2 km from Babu Sabu Interchange, Lahore-Islamabad Motorway M-2 (Islamabad-bound), near Ravi Toll Plaza",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.545301,
+    "lng": 74.253738,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://psopk.com/en/ev-stations-locator",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/lahore/hubco-pso-magic-river-north-m-2-acb556/",
+      "https://evraah.com/stations/magic-river-services-limited-lahore",
+      "https://www.pakwheels.com/blog/hubco-green-expands-its-nev-charging-network-to-lahore-islamabad-motorway-in-partnership-with-pso/"
+    ],
+    "notes": "PSO locator status 'Installed'. First HUBCO Green-PSO motorway station, inaugurated June 2025: one 60 kW charger able to charge two vehicles (NEECA C-19). EVraah lists 180 kW, which conflicts with news/NEECA/Sarai (60 kW)."
+  },
+  {
+    "name": "PSO Multan Petroleum Service (M-5 Multan Service Area South)",
+    "operator": "Pakistan State Oil (PSO) / HUBCO Green",
+    "address": "Multan-Sukkur Motorway (M-5), Multan Service Area (southern side)",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 30.007731,
+    "lng": 71.385583,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://psopk.com/en/ev-stations-locator",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/multan/hubco-pso-multan-south-m-5-7c14d9/",
+      "https://evraah.com/stations/multan-petroleum-service-multan"
+    ],
+    "notes": "PSO locator status 'Installed'. HUBCO Green 60 kW DC (NEECA C-106). Sarai: confirmed working (Sarai pin ~1.4 km from PSO coordinates)."
+  },
+  {
+    "name": "PSO Marwat Filling Station",
+    "operator": "Pakistan State Oil (PSO) / HUBCO Green",
+    "address": "Plot No. 2, I-8 Markaz (Rehman Baba Road)",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.668048,
+    "lng": 73.077308,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://psopk.com/en/ev-stations-locator",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/islamabad/hubco-pso-marwat-ebeb9e/",
+      "https://evraah.com/stations/marwat-filling-station-islamabad",
+      "https://propakistani.pk/2025/05/16/another-byd-ev-charging-station-goes-live-in-islamabad-find-out-the-location/"
+    ],
+    "notes": "PSO locator status 'Installed'. Commissioned May 2025 by BYD, HUBCO Green and PSO; 60 kW (NEECA C-17). Sarai: confirmed working."
+  },
+  {
+    "name": "PSO S/S 89 Zahir Pir North (M-5)",
+    "operator": "Pakistan State Oil (PSO) / HUBCO Green",
+    "address": "Motorway M-5 Service Area, north side, Zahir Pir, Rahim Yar Khan",
+    "city": "Zahir Pir",
+    "province": "Punjab",
+    "lat": 28.922335,
+    "lng": 70.622736,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://psopk.com/en/ev-stations-locator",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/zahir-pir/hubco-zahir-pir-north-m-5-bdd967/",
+      "https://evraah.com/stations/pso-s-s-89-zahirpir-north-zahir-pir"
+    ],
+    "notes": "PSO locator status 'Installed'. HUBCO Green 60 kW DC (NEECA C-90). Sarai: confirmed working."
+  },
+  {
+    "name": "PSO S/S 90 Zahir Pir South (M-5)",
+    "operator": "Pakistan State Oil (PSO) / HUBCO Green",
+    "address": "Motorway M-5 Service Area, south side, Zahir Pir, Rahim Yar Khan",
+    "city": "Zahir Pir",
+    "province": "Punjab",
+    "lat": 28.920229,
+    "lng": 70.624012,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://psopk.com/en/ev-stations-locator",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/zahir-pir/hubco-zahir-pir-south-m-5-745936/",
+      "https://evraah.com/stations/pso-s-s-90-zahirpir-south-zahir-pir"
+    ],
+    "notes": "PSO locator status 'Installed'. HUBCO Green 60 kW DC (NEECA C-89). Sarai: confirmed working."
+  },
+  {
+    "name": "PSO Rehmat Petroleum",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "233-B People's Colony, D Ground",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.409798,
+    "lng": 73.108278,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://psopk.com/en/ev-stations-locator",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/faisalabad/pso-rehmat-petroleum-418b9b/",
+      "https://evraah.com/stations/pso-ev-charger-rehmat-petroleum-faisalabad"
+    ],
+    "notes": "PSO locator status 'Installed'. NEECA: PSO 120 kW (C-124). Sarai: 120 kW CCS2 x2, operated by Solcraft, confirmed working."
+  },
+  {
+    "name": "PSO Sher Shah Petroleum Service (M-5 Multan Service Area North)",
+    "operator": "Pakistan State Oil (PSO) / HUBCO Green",
+    "address": "Multan-Sukkur Motorway (M-5), Multan Service Area (northern side)",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 29.996481,
+    "lng": 71.386024,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://psopk.com/en/ev-stations-locator",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/multan/hubco-pso-multan-north-m-5-8187fe/",
+      "https://evraah.com/stations/sher-shah-petroleum-service-ev-charger-multan"
+    ],
+    "notes": "PSO locator status 'Installed'. HUBCO Green 60 kW DC (NEECA C-107). Sarai: confirmed working by 2 drivers."
+  },
+  {
+    "name": "PSO Sunshine Petroleum",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Girja Chowk, Abid Majeed Road, Lahore Cantt",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.522507,
+    "lng": 74.379608,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 180,
+        "count": 1
+      },
+      {
+        "type": "Type 2",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://psopk.com/en/ev-stations-locator",
+      "https://psopk.com/en/fuels/electric-vehicle-charger",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/lahore/pso-girja-chowk-5dfd7f/",
+      "https://evraah.com/stations/sunshine-petroleum-ev-charger-lahore"
+    ],
+    "notes": "PSO locator status 'Installed'; PSO's second EV site after F-7 Islamabad. NEECA registration C-14 (capacity printed as '202'). Sarai: 180 kW CCS2, confirmed working; EVraah also lists a Type 2 AC point (power not stated)."
+  },
+  {
+    "name": "PSO Capri Gas Station (PSO Electro), F-7 Markaz",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Capri Gas Station, F-7 Markaz",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.72147,
+    "lng": 73.05971,
+    "coord_source": "osm",
+    "connectors": [],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://psopk.com/en/fuels/electric-vehicle-charger",
+      "https://propakistani.pk/2020/07/29/pso-installs-its-first-electric-vehicle-charging-facility-in-islamabad/",
+      "https://tribune.com.pk/story/2257029/islamabads-first-ev-charging-station-starts-working"
+    ],
+    "notes": "PSO's first EV charger ('PSO Electro'), inaugurated 29 Jul 2020 (Express Tribune credits Barqtron). Not in PSO's current EV locator, so may be decommissioned. Coordinates are an unnamed OSM PSO fuel node in F-7 Markaz, assumed to be Capri; not verified."
+  },
+  {
+    "name": "PSO Station E-11 (BYD charger)",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "PSO station, E-11",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.694837,
+    "lng": 72.970143,
+    "coord_source": "approximate",
+    "connectors": [],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://propakistani.pk/2025/05/16/another-byd-ev-charging-station-goes-live-in-islamabad-find-out-the-location/"
+    ],
+    "notes": "ProPakistani (May 2025) lists 'PSO Station, E-11, Islamabad' among BYD's operational charging locations. No address or specs. Coordinates are the E-11/1 Markaz centroid (approximate)."
+  },
+  {
+    "name": "PSO Apex II Station, Multan Cantt",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Wallayatabad, Vehari Road, Multan Cantt",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 30.1789,
+    "lng": 71.446,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": null
+      },
+      {
+        "type": "CHAdeMO",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/multan/pakistan-state-oil-pso-multan-1d4c91/",
+      "https://evraah.com/stations/pso-apex-ii-station-ev-charger-multan"
+    ],
+    "notes": "Not on PSO locator or NEECA list. Sarai: 'PSO Multan Cantt', 120 kW, CCS2 + CHAdeMO, 2 points, confirmed working; EVraah lists 60 kW CCS2/CHAdeMO. Coordinates from Sarai/EVraah Google Maps links (agree within ~150 m; OSM 'Apex CNG' node at same spot)."
+  },
+  {
+    "name": "PSO Punjab Filling Station, Rachna Town",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Chak 214 RB, P-60 Satiana Road, Rachna Town",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.39188,
+    "lng": 73.11918,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://evraah.com/stations/ev-charger-pso-faisalabad",
+      "https://saraicharge.com/chargers/faisalabad/pso-rachna-town-faisalabad-59748a/"
+    ],
+    "notes": "Not on PSO locator. EVraah 'EV Charger PSO Punjab F/S' 120 kW CCS2 x2 (last verified 4 Nov 2026); Sarai lists it, not yet driver-confirmed. Coordinates from aggregator Google Maps link."
+  },
+  {
+    "name": "PSO Gas Centre-2 EV Charge Hub",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Gas Center-2 Filling Station, opposite Kamboh Bus Stand, Pahari Pura, Ring Road",
+    "city": "Peshawar",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.028729,
+    "lng": 71.61559,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": null
+      },
+      {
+        "type": "CHAdeMO",
+        "power_kw": 120,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/peshawar/pso-gas-centre-2-ev-charge-hub-3afc41/",
+      "https://evraah.com/stations/pso-gas-centre-2-ev-charge-hub-peshawar",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "PSO-branded dealer site. NEECA registers 'Gas Center-2 Filling Station' 120 kW (C-8, dealer registrant). Sarai/EVraah: 120 kW CCS2 + CHAdeMO, confirmed working. Coordinates from aggregator Google Maps link."
+  },
+  {
+    "name": "PSO Pak Filling Station, Damthal",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Zafarwal Road, Damthal",
+    "city": "Narowal",
+    "province": "Punjab",
+    "lat": 32.264111,
+    "lng": 74.891167,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/narowal/pso-petrol-pump-damthal-5ec369/",
+      "https://evraah.com/stations/pso-ev-charging-station-narowal",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "Sarai/EVraah list 120 kW CCS2 x2 at the PSO pump in Damthal, confirmed working. NEECA C-122 registers a 120 kW charger 'near PSO pump, Dhamthal, Narowal-Zafarwal Road' under a private registrant, so the charger may be third-party run at/next to the PSO site."
+  },
+  {
+    "name": "PSO Petrol Pump G-13",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Service Road West, G-13",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.640405,
+    "lng": 72.959715,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 250,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/islamabad/g13-pso-petrol-pump-a4d717/"
+    ],
+    "notes": "Driver-added listing on Sarai: 250 kW DC, connectors not published, confirmed working by 5 drivers. Not on PSO locator or NEECA list; operator of the charger not stated."
+  },
+  {
+    "name": "PSO N-95 Alladhand, Dheri",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "N-95 (Swat Expressway/N-95), Dheri Alladhand",
+    "city": "Landakay / Malakand",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.649033,
+    "lng": 72.090691,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 90,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://saraicharge.com/chargers/landakay/pso-n-95-alladhand-dheri-d5eedb/"
+    ],
+    "notes": "Sarai lists a 90 kW CCS2 charger 'operated by PSO' (imported from a public charger index), not yet driver-confirmed. Sarai pin is ~4 km north of Dheri Alladhand village; position not verified."
+  },
+  {
+    "name": "PSO Khurshid Akbar Filling Station",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Sialkot-Wazirabad Dual Carriageway",
+    "city": "Sambrial",
+    "province": "Punjab",
+    "lat": 32.475045,
+    "lng": 74.322127,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 160,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/sambrial/pso-khurshid-akbar-30bf6d/"
+    ],
+    "notes": "Driver-added Sarai listing: 160 kW DC, 2 points, connectors not published, confirmed working by 5 drivers. Charger operator not stated."
+  },
+  {
+    "name": "PSO Galaxy Filling Station",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Kashmir Road, Kotli Behram",
+    "city": "Sialkot",
+    "province": "Punjab",
+    "lat": 32.510285,
+    "lng": 74.518694,
+    "coord_source": "geocoded_address",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA registration C-259 (PSO, 180 kW). Coordinates geocoded to Kotli Behram Chowk on Kashmir Road (Photon); exact forecourt not verified."
+  },
+  {
+    "name": "PSO Waqar Filling Station",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "8/9 on Shorkot City to Shorkot Cantt Road",
+    "city": "Shorkot",
+    "province": "Punjab",
+    "lat": 30.819388,
+    "lng": 72.151149,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 60,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-123 (60 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Placed on Shorkot Cantt Road (Photon road geocode)."
+  },
+  {
+    "name": "PSO Nadee & Co",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Chak 212 RB, Tariqabad, Main Rajbah Road (opposite Faisalabad Railway Station)",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.417281,
+    "lng": 73.096651,
+    "coord_source": "geocoded_address",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 60,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-125 (60 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Geocoded to Faisalabad Railway Station on Rajbah Road; the station is described as opposite it."
+  },
+  {
+    "name": "PSO Al Wahid Petroleum Service",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Qadirpur Raan Bypass (N-5), Mauza Qadirpur Raan Gharbi",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 30.292279,
+    "lng": 71.672236,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 60,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-126 (60 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Placed at Qadirpur Raan town centroid."
+  },
+  {
+    "name": "PSO Malik Bashir & Sons",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Lohi Bhair, Islamabad Expressway",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.574035,
+    "lng": 73.157528,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 120,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-128 (120 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Placed at Lohi Bher railway station on Islamabad Expressway."
+  },
+  {
+    "name": "PSO Awan Associates, F-6 Markaz",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "F-6 Markaz",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.72822,
+    "lng": 73.07834,
+    "coord_source": "osm",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 120,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-129 (120 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Coordinates are an unnamed OSM PSO fuel node in F-6 Markaz, assumed to be this site."
+  },
+  {
+    "name": "PSO 88, D-12 Markaz",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "D-12 Markaz",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.701604,
+    "lng": 72.948178,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 60,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-130 (60 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Placed at D-12 Markaz centroid."
+  },
+  {
+    "name": "PSO QRK-4 Filling Station, Indus Service Area (M-1 North Bound)",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Indus Service Area, North Bound, Motorway M-1",
+    "city": "Attock",
+    "province": "Punjab",
+    "lat": 33.99237,
+    "lng": 72.42601,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-233 (180 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Placed at the OSM 'Indus River Resort' services node on M-1; side of motorway not distinguished."
+  },
+  {
+    "name": "PSO Motorway Filling Station, Indus Service Area (M-1 South Bound)",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Indus Service Area, South Bound, Motorway M-1",
+    "city": "Swabi",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 33.99237,
+    "lng": 72.42601,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-234 (180 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Placed at the OSM 'Indus River Resort' services node on M-1; side of motorway not distinguished."
+  },
+  {
+    "name": "PSO Jamal Filling Station",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Opposite Giga Mall, G.T. Road",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.521233,
+    "lng": 73.158032,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-235 (180 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Placed at Giga Mall (station is opposite it on GT Road)."
+  },
+  {
+    "name": "PSO United Filling Station",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Chak No. 88/9-L, Lahore-Multan Road, Bypass Sahiwal",
+    "city": "Sahiwal",
+    "province": "Punjab",
+    "lat": 30.67151,
+    "lng": 73.111057,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-236 (180 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. City-level (Sahiwal) coordinates."
+  },
+  {
+    "name": "PSO Mazhar Filling Station",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "B/W 1410/14 on G.T. Road at Kharian",
+    "city": "Kharian",
+    "province": "Punjab",
+    "lat": 32.811,
+    "lng": 73.865,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-251 (180 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. City-level (Kharian, GT Road) coordinates."
+  },
+  {
+    "name": "PSO S/S 25 (Ittehad)",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "P-1 Main Khayaban-e-Ittehad, DHA",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.80245,
+    "lng": 67.077488,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-252 (180 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Placed on Khayaban-e-Ittehad (road geocode)."
+  },
+  {
+    "name": "PSO Roshan Service Station",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Near PAF Base Faisal, Shahrah-e-Faisal",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.878337,
+    "lng": 67.115536,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-253 (180 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Placed at PAF Base Faisal (station is near it on Shahrah-e-Faisal)."
+  },
+  {
+    "name": "PSO Ranipur Station",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Survey No. 167, Ranipur, Taluka Sobhodero (Gambat)",
+    "city": "Ranipur, Khairpur",
+    "province": "Sindh",
+    "lat": 27.287029,
+    "lng": 68.50438,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-262 (180 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Town-level (Ranipur) coordinates."
+  },
+  {
+    "name": "PSO Abid Petroleum",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Park Road",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.649757,
+    "lng": 73.154922,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-290 (180 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Placed on Park Road near COMSATS (road geocode); Park Road is long."
+  },
+  {
+    "name": "PSO DHA Filling Station, Defence Mall Avenue",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Defence Mall Avenue, DHA Phase 1",
+    "city": "Rawalpindi",
+    "province": "Punjab",
+    "lat": 33.549462,
+    "lng": 73.093727,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-291 (180 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Placed on Defence Road 1st Avenue, DHA Phase 1 (road geocode)."
+  },
+  {
+    "name": "PSO S/S 93 Wall Street",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Building I.I. Chundrigar Road (Ex-Traffic Store)",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.850213,
+    "lng": 67.012331,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-292 (180 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Placed on I.I. Chundrigar Road (road geocode)."
+  },
+  {
+    "name": "PSO Arabian Gasoline",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "St 1/9, Sector 15, Korangi Township",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.838396,
+    "lng": 67.10956,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-293 (180 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Placed at Korangi Sector 15 area centroid."
+  },
+  {
+    "name": "PSO S/S 28 Bhittai",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "28 A-9, Main Korangi Road, Karachi East",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.834282,
+    "lng": 67.097803,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-294 (180 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Placed on Main Korangi Road (road geocode)."
+  },
+  {
+    "name": "PSO S/S-71 (Army Golden Arrow)",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Khyber Road, opposite Defence Officers Colony, Peshawar Cantt",
+    "city": "Peshawar",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.010021,
+    "lng": 71.539201,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-295 (180 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Placed at Sarai's 'EV Charging - Peshawar Cantt' pin (AH1, Defence Colony; 60 kW CCS2, confirmed working), which may be this site but is not labelled PSO."
+  },
+  {
+    "name": "PSO Alpha Filling Station",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Plot No. 1, Sector 15-B, Buffer Zone",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.964354,
+    "lng": 67.068971,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-296 (180 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Placed in Sector 15-B Buffer Zone (POI geocode)."
+  },
+  {
+    "name": "PSO Al-Askar Service Station (Malik Enterprise)",
+    "operator": "Pakistan State Oil (PSO)",
+    "address": "Street 26, Khayaban-e-Ghalib, DHA Phase VIII",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.77904,
+    "lng": 67.074219,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 80,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-64 (80 kW) under PSO; no other confirmation found and operational status not verified. Connector types not published. Registrant 'PSO / Malik Enterprise' (Flash EV). Placed on Khayaban-e-Ghalib (road geocode)."
+  },
+  {
+    "name": "Shell Askari Service Station (Askari-4)",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "A-1 Rashid Minhas Road, Gulistan-e-Johar",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.900972,
+    "lng": 67.116972,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 50,
+        "count": null
+      },
+      {
+        "type": "CHAdeMO",
+        "power_kw": 50,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://www.shell.com.pk/shell-stations/shell-recharge.html",
+      "https://shellretaillocator.geoapp.me/api/v2/locations/10125933?format=json&locale=en_PK",
+      "https://find.shell.com/pk/fuel/10125933-shell-askari-service-station/en_PK",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/karachi/ev-charging-station-gulistan-e-johar-a8b0d9/",
+      "https://evraah.com/stations/shell-askari-ev-charging-station-karachi",
+      "https://www.dawn.com/news/1634209/ke-shell-launch-vehicle-charging-station"
+    ],
+    "notes": "First Shell/K-Electric 50 kW rapid charger (July 2021). Shell locator: Shell Recharge, 2 charging points, connectors labelled 'type_1_combo' + CHAdeMO (aggregators report CCS2). NEECA also registers a 120 kW charger here (C-241) in addition to the 50 kW unit (C-217)."
+  },
+  {
+    "name": "SPL Defence Service Station",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "39-B Khayaban-e-Bahria, DHA Phase 5",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.818036,
+    "lng": 67.066867,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 50,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://www.shell.com.pk/shell-stations/shell-recharge.html",
+      "https://shellretaillocator.geoapp.me/api/v2/locations/10125886?format=json&locale=en_PK",
+      "https://find.shell.com/pk/fuel/10125886-spl-defence-service-station/en_PK",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/karachi/shell-recharge-charging-station-f0b998/",
+      "https://evraah.com/stations/hp-spl-defence-service-station-karachi"
+    ],
+    "notes": "Shell locator: Shell Recharge, 50 kW, 2 charging points, connector labelled 'type_1_combo' (aggregators report CCS2). NEECA registers a 180 kW Wafi Energy charger at this address (C-161), possibly an upgrade."
+  },
+  {
+    "name": "SPL Oasis Filling Station (M-9)",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "Main Super Highway / M-9 Karachi-Hyderabad Motorway, Gadap Town",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.985652,
+    "lng": 67.215781,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 50,
+        "count": null
+      },
+      {
+        "type": "CHAdeMO",
+        "power_kw": 50,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://www.shell.com.pk/shell-stations/shell-recharge.html",
+      "https://shellretaillocator.geoapp.me/api/v2/locations/10125959?format=json&locale=en_PK",
+      "https://find.shell.com/pk/fuel/10125959-spl-oasis-filling-station/en_PK",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/karachi/abb-charging-station-04e6cb/",
+      "https://evraah.com/stations/hp-spl-oasis-filling-station-karachi"
+    ],
+    "notes": "One of Shell's first three 50 kW rapid chargers. Shell locator: 2 charging points, 'type_1_combo' + CHAdeMO (aggregators report CCS2). NEECA also registers 50 kW (C-218) and 60 kW (C-240) chargers on Main Super Highway."
+  },
+  {
+    "name": "Shell WEPL Shami Road Filling Station",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "Shami Road, Lahore Cantt",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.521259,
+    "lng": 74.36825,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 180,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://shellretaillocator.geoapp.me/api/v2/locations/10131125?format=json&locale=en_PK",
+      "https://find.shell.com/pk/fuel/10131125-wepl-shami-road-filling-station/en_PK",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/lahore/shell-recharge-lahore-aee06f/",
+      "https://evraah.com/stations/hp-battle-axe-filling-station-lahore"
+    ],
+    "notes": "NEECA C-94 (Wafi Energy, 180 kW). Sarai: 180 kW CCS2 x2, confirmed working by 3 drivers. Coordinates are the official Shell locator site (EV not yet flagged in locator). EVraah names it 'Battle Axe' (another Shell site on Shami Road, ~15 m away in locator)."
+  },
+  {
+    "name": "Shell Bhatta Chowk Filling Station (Ghazi Road)",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "Ghazi Road / Bypass Road, Sector S, DHA Phase 2",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.494493,
+    "lng": 74.418006,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 180,
+        "count": null
+      },
+      {
+        "type": "CHAdeMO",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://shellretaillocator.geoapp.me/api/v2/locations/10125779?format=json&locale=en_PK",
+      "https://find.shell.com/pk/fuel/10125779-shell-bhatta-chowk-filling-station/en_PK",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/lahore/shell-bhatta-chowk-5773c4/",
+      "https://evraah.com/stations/shell-ev-charger-ghazi-road-lahore"
+    ],
+    "notes": "NEECA C-167 (Shell Pakistan Limited, 180 kW). Sarai: 180 kW CCS2 + CHAdeMO, 2 points, confirmed working by 6 drivers. Coordinates from Shell locator site record."
+  },
+  {
+    "name": "Shell Creek Vista Service Station",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "16th Street / Khayaban-e-Tipu Sultan, DHA Phase 8",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.778557,
+    "lng": 67.087791,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 50,
+        "count": null
+      },
+      {
+        "type": "CHAdeMO",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://shellretaillocator.geoapp.me/api/v2/locations/10125759?format=json&locale=en_PK",
+      "https://find.shell.com/pk/fuel/10125759-creek-vista-service-station/en_PK",
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/karachi/shell-ev-station-creek-vista-dha-phase-8-4d0645/",
+      "https://evraah.com/stations/creek-vista-service-station-karachi"
+    ],
+    "notes": "NEECA C-157 registers 120 kW (Wafi Energy); Sarai/EVraah list 50 kW CCS2/CHAdeMO, confirmed working. Coordinates from Shell locator site record."
+  },
+  {
+    "name": "Shell Al Hamra Town",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "Al Hamra Town, Edhi Road",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.452849,
+    "lng": 74.255169,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/lahore/shell-al-hamra-town-fff438/",
+      "https://chargepk.com/charger/shell-recharge-al-hamra-lahore.html"
+    ],
+    "notes": "NEECA C-179 (Wafi Energy, 120 kW). Sarai lists 120 kW CCS2 x2 (not yet driver-confirmed); ChargePK also lists it. Site not in Shell locator; coordinates from Sarai Google Maps link."
+  },
+  {
+    "name": "Shell Hamsafar II Filling Station",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "Suraj Kund Road, Al Jilan Town",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 30.166897,
+    "lng": 71.464073,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60,
+        "count": 2
+      }
+    ],
+    "status": "unknown",
+    "hours": "24/7",
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://saraicharge.com/chargers/multan/shell-hamsafar-ii-b1493f/"
+    ],
+    "notes": "NEECA C-247 (Wafi Energy, 60 kW). Sarai lists 60 kW CCS2 x2, operated by Shell Recharge, not yet driver-confirmed. Coordinates from Sarai Google Maps link."
+  },
+  {
+    "name": "Shell Canal Filling Station (GMSA EV charger)",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "Chak 213-R, East Canal Road / Canal Expressway, near Lyallpur Galleria",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.440006,
+    "lng": 73.134268,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120,
+        "count": 1
+      },
+      {
+        "type": "CHAdeMO",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://shellretaillocator.geoapp.me/api/v2/locations/10126348?format=json&locale=en_PK",
+      "https://find.shell.com/pk/fuel/10126348-canal-filling-station-fsb/en_PK",
+      "https://saraicharge.com/chargers/faisalabad/gmsa-ev-charger-in-shell-station-3bd72b/",
+      "https://evraah.com/stations/shell-ev-charger-faisalabad"
+    ],
+    "notes": "Sarai: 'Shell Recharge GMSA EV Charger', 120 kW CCS2/CHAdeMO, confirmed working; Sarai pin coincides (20 m) with Shell locator site 'Canal Filling Station FSB'. EVraah lists a 120 kW Shell charger 'near Lyallpur Galleria' with a pin ~3 km away; treated as the same site. Charger operator may be third party (GMSA)."
+  },
+  {
+    "name": "Shell Khurrianwala Fuel Station",
+    "operator": "Shell-branded dealer site (third-party charger)",
+    "address": "Bypass Road Chowk, Jaranwala Road, Khurrianwala",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.496915,
+    "lng": 73.274218,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30,
+        "count": 1
+      }
+    ],
+    "status": "unknown",
+    "hours": "24/7",
+    "source_urls": [
+      "https://shellretaillocator.geoapp.me/api/v2/locations/10125792?format=json&locale=en_PK",
+      "https://find.shell.com/pk/fuel/10125792-khurrianwala-fuel-station/en_PK",
+      "https://evraah.com/stations/shell-petroleum-service-khurrianwala-faisalabad",
+      "https://saraicharge.com/chargers/faisalabad/shell-amanat-hassan-zahid-e7a0d2/"
+    ],
+    "notes": "EVraah lists a 30 kW CCS2 Shell charger at this Shell locator site. Sarai lists 'Shell Amanat & Hassan Zahid', 30 kW CCS2 operated by Nextera, ~0.9 km away (not driver-confirmed); possibly the same."
+  },
+  {
+    "name": "Shell Star Filling Station, Dadu",
+    "operator": "Shell-branded dealer site (Inverex EV charger)",
+    "address": "Sehwan Road / Dadu Highway, near Main Gate",
+    "city": "Dadu",
+    "province": "Sindh",
+    "lat": 26.711889,
+    "lng": 67.75091,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/dadu/shell-star-filling-station-d36b52/",
+      "https://evraah.com/stations/shell-star-filling-station-dadu"
+    ],
+    "notes": "Sarai: 30 kW CCS2, operated by Inverex EV, confirmed working by 1 driver. Not in Shell locator or NEECA list. Coordinates from Sarai/EVraah Google Maps links (agree)."
+  },
+  {
+    "name": "Shell Indus Filling Station, Dadu",
+    "operator": "Shell-branded dealer site",
+    "address": "Main Indus Highway",
+    "city": "Dadu",
+    "province": "Sindh",
+    "lat": 26.765164,
+    "lng": 67.76306,
+    "coord_source": "google_maps_link",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30,
+        "count": 1
+      }
+    ],
+    "status": "unknown",
+    "hours": "24/7",
+    "source_urls": [
+      "https://saraicharge.com/chargers/dadu/shell-indus-filling-station-ec1e35/",
+      "https://evraah.com/stations/shell-indus-filling-station-dadu"
+    ],
+    "notes": "Sarai/EVraah: 30 kW CCS2; not yet driver-confirmed. Not in Shell locator or NEECA list."
+  },
+  {
+    "name": "Malik Service Station (Shell) - Flash EV",
+    "operator": "Shell-branded dealer site (Flash Electric / Malik Enterprise charger)",
+    "address": "Main Shahrah-e-Faisal, PAF Base Faisal land",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.880616,
+    "lng": 67.108836,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 120,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://shellretaillocator.geoapp.me/api/v2/locations/10125947?format=json&locale=en_PK",
+      "https://find.shell.com/pk/fuel/10125947-malik-service-station/en_PK"
+    ],
+    "notes": "NEECA C-69: Flash Electric Vehicle Charging Network (Malik Enterprise) at 'Malik Service Station - Shell Petrol Pump, Main Shahrah-e-Faisal', 120 kW. Coordinates are the Shell locator record for Malik Service Station."
+  },
+  {
+    "name": "Shell Kohsar Filling Station, F-6",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "F-6 School Road (F-6 Markaz)",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.731356,
+    "lng": 73.07865,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 180,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://shellretaillocator.geoapp.me/api/v2/locations/10126275?format=json&locale=en_PK",
+      "https://find.shell.com/pk/fuel/10126275-kohsar-filling-station/en_PK"
+    ],
+    "notes": "NEECA provisional EVCS registration C-93 (Wafi Energy Pakistan, 180 kW). Coordinates are the Shell locator record for the fuel station (EV not yet flagged in Shell locator). Operational status not verified. Matched NEECA 'School Road F-6 Markaz' to the only Shell locator site on F-6 School Road."
+  },
+  {
+    "name": "Shell DHA Phase 5 Filling Station",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "Education Avenue, St 16, DHA Phase 5",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.467117,
+    "lng": 74.397736,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 60,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://shellretaillocator.geoapp.me/api/v2/locations/10125843?format=json&locale=en_PK",
+      "https://find.shell.com/pk/fuel/10125843-shell-dha-phase-5-filling-station/en_PK"
+    ],
+    "notes": "NEECA provisional EVCS registration C-95 (Wafi Energy Pakistan, 60 kW). Coordinates are the Shell locator record for the fuel station (EV not yet flagged in Shell locator). Operational status not verified. Matched by street (Education Avenue) to Shell locator site."
+  },
+  {
+    "name": "SPL Model Town Filling Station",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "Model Town - Ferozepur Link Road, Block J, Model Town",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.498095,
+    "lng": 74.333293,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 60,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://shellretaillocator.geoapp.me/api/v2/locations/10125991?format=json&locale=en_PK",
+      "https://find.shell.com/pk/fuel/10125991-spl-model-town-filling-station/en_PK"
+    ],
+    "notes": "NEECA provisional EVCS registration C-96 (Wafi Energy Pakistan, 60 kW). Coordinates are the Shell locator record for the fuel station (EV not yet flagged in Shell locator). Operational status not verified. Matched to Shell locator 'SPL Model Town Filling Station' (Model Town Mor); moderate confidence."
+  },
+  {
+    "name": "SPL Samundari Road Filling Station",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "Samundri Road, near Roshan Wala Bypass",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.392368,
+    "lng": 73.076337,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 60,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://shellretaillocator.geoapp.me/api/v2/locations/10125850?format=json&locale=en_PK",
+      "https://find.shell.com/pk/fuel/10125850-spl-samundari-road-filling-station/en_PK"
+    ],
+    "notes": "NEECA provisional EVCS registration C-159 (Wafi Energy Pakistan, 60 kW). Coordinates are the Shell locator record for the fuel station (EV not yet flagged in Shell locator). Operational status not verified. Matched by road name only; Roshan Wala is ~8 km further out on Samundri Road, so this may be a different Shell site. Low-moderate confidence."
+  },
+  {
+    "name": "Shell Cantt Filling Station, University Road",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "University Road",
+    "city": "Peshawar",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.006287,
+    "lng": 71.531341,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 120,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf",
+      "https://shellretaillocator.geoapp.me/api/v2/locations/10125834?format=json&locale=en_PK",
+      "https://find.shell.com/pk/fuel/10125834-cantt-filling-station/en_PK"
+    ],
+    "notes": "NEECA provisional EVCS registration C-160 (Wafi Energy Pakistan, 120 kW). Coordinates are the Shell locator record for the fuel station (EV not yet flagged in Shell locator). Operational status not verified. Matched to the only Shell locator site on University Road, Peshawar."
+  },
+  {
+    "name": "Shell station, HMC Road Taxila",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "08 Km, HMC Road",
+    "city": "Taxila",
+    "province": "Punjab",
+    "lat": 33.74128,
+    "lng": 72.802883,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 30,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-158 (Wafi Energy Pakistan, 30 kW); no other confirmation found and operational status not verified. Placed on HMC Road (road geocode); not in Shell locator."
+  },
+  {
+    "name": "Shell station, Ghousia Town / PIA Road",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "Ghousia Town Housing Scheme, Mohammad Ali Johar Town (PIA Road)",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.470757,
+    "lng": 74.290859,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 60,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-187 (Wafi Energy Pakistan, 60 kW); no other confirmation found and operational status not verified. Placed in Johar Town (area geocode); not matched in Shell locator."
+  },
+  {
+    "name": "Shell station, Lilla",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "Lilla, Pind Dadan Khan Road, Lilla Town, Tobah, Pind Dadan Khan",
+    "city": "Jhelum",
+    "province": "Punjab",
+    "lat": 32.567476,
+    "lng": 72.752199,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 60,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-216 (Wafi Energy Pakistan, 60 kW); no other confirmation found and operational status not verified. Placed at Lilla town centroid (near M-2 Lilla interchange); not in Shell locator."
+  },
+  {
+    "name": "Shell station, Moulvi Tamizuddin Khan Road",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "Moulvi Tamizuddin Khan Road",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.845015,
+    "lng": 67.02417,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 120,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-219 (Wafi Energy Pakistan, 120 kW); no other confirmation found and operational status not verified. Placed on Moulvi Tamizuddin Khan Road (road geocode); nearest Shell locator site is Best Way Service Station (~0.4 km)."
+  },
+  {
+    "name": "Shell Formula One Filling Station",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "Chak No. 198 RB, Sheikhupura Road, Tehsil Faisalabad Saddar",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.4504,
+    "lng": 73.135,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 60,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-220 (Wafi Energy Pakistan, 60 kW); no other confirmation found and operational status not verified. City-level (Faisalabad) coordinates; Chak 198 RB on Sheikhupura Road not geocoded."
+  },
+  {
+    "name": "Shell Rao Sons Filling Station",
+    "operator": "Shell Pakistan / Wafi Energy Pakistan (Shell Recharge)",
+    "address": "Chak No. 79/NB, Sargodha-Shaheenabad Road",
+    "city": "Sargodha",
+    "province": "Punjab",
+    "lat": 31.98,
+    "lng": 72.66,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 30,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA provisional EVCS registration C-246 (Wafi Energy Pakistan, 30 kW); no other confirmation found and operational status not verified. Approximate point between Sargodha and Shaheenabad on Sargodha-Shaheenabad Road."
+  },
+  {
+    "name": "Shell outlet Jamrud Road-2 (Standard Zone Filling Station)",
+    "operator": "Shell-branded dealer site (Standard Zone Filling Station)",
+    "address": "Jamrud Road-2, opposite Police Public School",
+    "city": "Peshawar",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.007047,
+    "lng": 71.526352,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "Other",
+        "power_kw": 150,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://neeca.pk/neecafiles/EVCI_List.pdf"
+    ],
+    "notes": "NEECA C-42 registers 150 kW at 'Shell Outlet: Jumrud Road-2, Opposite Police Public School' (registrant Standard Zone Filling Station, Muradabad). Placed at Shell locator 'Garrison Filling Station PSH' (Jamrud/Khyber Road), which may not be the exact outlet."
+  }
+]

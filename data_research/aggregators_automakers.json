@@ -1,0 +1,2700 @@
+[
+  {
+    "name": "HUBCO Green - TotalEnergies PARCO Jasmine, MM Alam Road",
+    "operator": "HUBCO Green",
+    "address": "Plot#22, B1-C MM Alam Road Gulberg III, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.50565,
+    "lng": 74.34932,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://openchargemap.org/site/poi/details/475594",
+      "https://evraah.com/stations/hubco-green-total-parco-lahore",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "HUBCO Green charger at a TotalEnergies PARCO (PGL) fuel station; BYD locator lists operator \"HGL - PGL\". EVraah last verified 2026-09-28."
+  },
+  {
+    "name": "BYD / Mega Motor Company Gulberg Experience Center charger",
+    "operator": "BYD (Mega Motor Company)",
+    "address": "7 7, Block E 2 Gulberg III, Lahore, 54000, Pakistan",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.5091,
+    "lng": 74.33873,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "Dealership charger listed on BYD Pakistan official locator (type \"dealership\"). Public access may be limited to showroom hours / BYD customers."
+  },
+  {
+    "name": "BYD Metropole Experience Center charger",
+    "operator": "BYD (Mega Motor Company)",
+    "address": "16 Abdullah Haroon Rd, Civil Lines, Karachi, Pakistan",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.850212,
+    "lng": 67.030479,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://byd-mega.com/api/v1/location/search",
+      "https://news.metal.com/newscontent/103195219/byd-inaugurates-metropole-experience-center-in-pakistan"
+    ],
+    "notes": "Dealership charger at BYD Metropole Experience Center (Hotel Metropole building). Trade press reported \"over 50 dedicated charging spots\" at the centre (count unverified)."
+  },
+  {
+    "name": "BYD / Mega Motor Company CBU Yard charger",
+    "operator": "BYD (Mega Motor Company)",
+    "address": "R2Q7+7Q4, Haji Camp, Karachi, Pakistan",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.838429,
+    "lng": 67.014169,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "Listed on BYD official locator as a dealership-type charger at the MMC CBU yard near Haji Camp; likely not open to the general public."
+  },
+  {
+    "name": "HUBCO Green - PSO Q Star, Korangi Road",
+    "operator": "HUBCO Green",
+    "address": "Q Star, Main Korangi Rd, opposite CSD, D.H.A. Phase 1 Karachi Cantonment, Karachi, Pakistan",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.85299,
+    "lng": 67.05272,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://openchargemap.org/site/poi/details/498564",
+      "https://evraah.com/stations/q-star-service-station-karachi-ev-charger",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "OCM: total 60 kW shared between two vehicles. OCM usage cost: PKR 120/kWh. EVraah last verified 2026-09-12."
+  },
+  {
+    "name": "HUBCO Green - PSO Bahria Town Filling Station",
+    "operator": "HUBCO Green",
+    "address": "Plot No, 103/A Canal Gardens Main Rd, Executive Lodges Sector B Bahria Town, Lahore, Pakistan",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.38478,
+    "lng": 74.16887,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://openchargemap.org/site/poi/details/498560",
+      "https://evraah.com/stations/bahria-s-s-lahore",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "EVraah last verified 2026-09-28."
+  },
+  {
+    "name": "HUBCO Green - PSO Magic River (M-2, Ravi toll plaza)",
+    "operator": "HUBCO Green",
+    "address": "River Ravi Bridge, Lahore - Islamabad Motorway M-2",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.54574,
+    "lng": 74.2552,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://openchargemap.org/site/poi/details/475496",
+      "https://evraah.com/stations/magic-river-services-limited-lahore",
+      "https://byd-mega.com/api/v1/location/search",
+      "https://www.brecorder.com/news/amp/40369473"
+    ],
+    "notes": "First BYD/HUBCO Green/PSO NEV station on M-2; Business Recorder reported two 60 kW DC chargers. EVraah lists max 180 kW, 2 bays (CCS2). EVraah last verified 2026-10-08."
+  },
+  {
+    "name": "HUBCO Green - PSO Marwat, I-8 Markaz",
+    "operator": "HUBCO Green",
+    "address": "Rehman Baba Rd, I-8/3 I 8 Markaz I-8, Islamabad, Pakistan",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.66809,
+    "lng": 73.07717,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://openchargemap.org/site/poi/details/475404",
+      "https://evraah.com/stations/marwat-filling-station-islamabad",
+      "https://byd-mega.com/api/v1/location/search",
+      "https://propakistani.pk/2025/05/16/another-byd-ev-charging-station-goes-live-in-islamabad-find-out-the-location/"
+    ],
+    "notes": "OCM usage cost: Rs 120/unit. EVraah last verified 2026-09-28."
+  },
+  {
+    "name": "HUBCO Green - Attock (APL) F-11 Markaz",
+    "operator": "HUBCO Green",
+    "address": "Hilal Rd, F-11 Markaz, Islamabad, Pakistan",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.68551,
+    "lng": 72.98573,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://openchargemap.org/site/poi/details/480715",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "OCM marks it \"Planned\" (2 x 60 kW, connector type not given, \"Hubco\"); BYD official locator lists it as an active HGL-APL 60 kW charging station. CCS2 assumed (all HGL units are CCS2 DC). OCM usage cost: 110/- Pkr."
+  },
+  {
+    "name": "HUBCO Green - The Ocean Mall, Clifton",
+    "operator": "HUBCO Green",
+    "address": "Block 9 Clifton, Karachi, Pakistan",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.82388,
+    "lng": 67.03555,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "12:00 PM-10:00 PM (per BYD locator)",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://openchargemap.org/site/poi/details/480334",
+      "https://evraah.com/stations/hubco-ocean-mall-karachi",
+      "https://byd-mega.com/api/v1/location/search",
+      "https://www.bolnews.com/auto/2025/01/hubco-green-opens-first-ev-charging-station-in-karachi"
+    ],
+    "notes": "HUBCO Green first Karachi station, opened 21 Jan 2025. EVraah last verified 2026-09-22."
+  },
+  {
+    "name": "HUBCO Green - Metro Safari, Gulshan-e-Iqbal",
+    "operator": "HUBCO Green",
+    "address": "Main University Rd, near Safari Park, Gulshan-e-Iqbal, Karachi, Pakistan",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.92115,
+    "lng": 67.10563,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://openchargemap.org/site/poi/details/479899",
+      "https://evraah.com/stations/hubco-charger-metro-safari-karachi",
+      "https://byd-mega.com/api/v1/location/search",
+      "https://www.electromaps.com/en/charging-stations/pakistan/karachi-city/karachi/hubco-green-metro-safari"
+    ],
+    "notes": "EVraah last verified 2026-09-22."
+  },
+  {
+    "name": "HUBCO Green - Zeta Mall, GT Road",
+    "operator": "HUBCO Green",
+    "address": "Main G.T. Rd, opposite DHA 2, Zaraj Housing Society Sector A Islamabad, Pakistan",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.51992,
+    "lng": 73.15843,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://openchargemap.org/site/poi/details/475405",
+      "https://evraah.com/stations/hubco-zeta-mall-rawalpindi",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "OCM usage cost: Rs 130/unit. EVraah last verified 2026-10-08."
+  },
+  {
+    "name": "Go Green Avenue - Giga Mall EV Station",
+    "operator": "Go Green Avenue",
+    "address": "Giga Mall, DHA Phase 2 (DHA Entrance Side), Rawalpindi",
+    "city": "Rawalpindi",
+    "province": "Punjab",
+    "lat": 33.521436,
+    "lng": 73.158676,
+    "coord_source": "osm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://evraah.com/stations/go-green-giga-mall-ev-station-rawalpindi",
+      "https://www.openstreetmap.org/node/13985411254"
+    ],
+    "notes": "Coordinate from an unnamed OSM charging_station node (check_date 2026-07-03) matching EVraah \"Go Green, Giga Mall EV Station\". EVraah last verified 2026-10-07."
+  },
+  {
+    "name": "HUBCO Green - PSO Al Falah, Hyderabad Bypass",
+    "operator": "HUBCO Green",
+    "address": "Hyderabad Bypass, Bhittai Town Gate, Hyderabad, Pakistan",
+    "city": "Hyderabad",
+    "province": "Sindh",
+    "lat": 25.41621,
+    "lng": 68.33894,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://openchargemap.org/site/poi/details/479850",
+      "https://evraah.com/stations/al-falah-petroleum-service-hyderabad",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "OCM usage cost: 150. EVraah last verified 2026-09-11."
+  },
+  {
+    "name": "HUBCO Green - PSO New Ali Trucking Station, Moro (N-5)",
+    "operator": "HUBCO Green",
+    "address": "NEW ALI TRUCKING STATION PSO, national highway, Moro, Pakistan",
+    "city": "Moro",
+    "province": "Sindh",
+    "lat": 26.69047,
+    "lng": 68.02584,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://openchargemap.org/site/poi/details/479851",
+      "https://evraah.com/stations/new-ali-truck-station-nawabshah",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "OCM usage cost: 150. EVraah last verified 2026-09-28."
+  },
+  {
+    "name": "HUBCO Green - PSO Bedal Petroleum Services, Sukkur (N-5)",
+    "operator": "HUBCO Green",
+    "address": "Saleh Pat Rd, near The Police Post Aliwahn, Sukkur, Pakistan",
+    "city": "Sukkur",
+    "province": "Sindh",
+    "lat": 27.67447,
+    "lng": 68.93148,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://openchargemap.org/site/poi/details/479875",
+      "https://evraah.com/stations/beadal-petroleum-ser-sukkur",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "EVraah point (27.6963,68.8735, \"Rohri-Aror Rd\") is ~6 km from the BYD/OCM points; BYD official coordinate used. OCM usage cost: 150. EVraah last verified 2026-09-28."
+  },
+  {
+    "name": "HUBCO Green - PSO Zahir Pir Service Area North (M-5)",
+    "operator": "HUBCO Green",
+    "address": "ZahirPir Service Area North, M-5 Sukkur - Multan Motorway, Zahir Pir, Pakistan",
+    "city": "Zahir Pir",
+    "province": "Punjab",
+    "lat": 28.92234,
+    "lng": 70.62301,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://openchargemap.org/site/poi/details/479856",
+      "https://evraah.com/stations/pso-s-s-89-zahirpir-north-zahir-pir",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "OCM usage cost: 150. EVraah last verified 2026-09-22."
+  },
+  {
+    "name": "HUBCO Green - PSO Zahir Pir Service Area South (M-5)",
+    "operator": "HUBCO Green",
+    "address": "Service Area, Zāhir Pīr, Pakistan",
+    "city": "Zahir Pir",
+    "province": "Punjab",
+    "lat": 28.92008,
+    "lng": 70.62385,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://openchargemap.org/site/poi/details/479855",
+      "https://evraah.com/stations/pso-s-s-90-zahirpir-south-zahir-pir",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "OCM usage cost: 150. EVraah last verified 2026-09-22."
+  },
+  {
+    "name": "HUBCO Green - Alpine Hotel & Resort, Nathia Gali",
+    "operator": "HUBCO Green",
+    "address": "Alpine Hotel, Road, Nathia Gali, Pakistan",
+    "city": "Nathia Gali",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.07467,
+    "lng": 73.38327,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://evraah.com/stations/hubco-green-limited-alpine-hotel-resort-nathia-gali",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "EVraah last verified 2026-11-25."
+  },
+  {
+    "name": "HUBCO Green - PSO Multan Service Area North (M-5, Sher Shah Petroleum)",
+    "operator": "HUBCO Green",
+    "address": "petroleum service PSO M5, Shershah PSO petrol Pump, Sher Shah, Pakistan",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 29.99688,
+    "lng": 71.38619,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://evraah.com/stations/sher-shah-petroleum-service-ev-charger-multan",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "EVraah last verified 2026-09-19."
+  },
+  {
+    "name": "HUBCO Green - PSO Multan Service Area South (M-5, Multan Petroleum Service)",
+    "operator": "HUBCO Green",
+    "address": "Multan Sukkur Motorway, Multan, Pakistan",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 29.99486,
+    "lng": 71.38793,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://evraah.com/stations/multan-petroleum-service-multan",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "EVraah point is ~1.4 km from the BYD official coordinate; BYD coordinate used. EVraah last verified 2026-09-19."
+  },
+  {
+    "name": "HUBCO Green - Attock (APL) Hakla Service Area North (M-1)",
+    "operator": "HUBCO Green",
+    "address": "607 Street 13G, Islamabad, Pakistan",
+    "city": "Hakla",
+    "province": "Punjab",
+    "lat": 33.63213,
+    "lng": 72.84182,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://evraah.com/stations/hubco-apl-hakla-north-m-1-islamabad-capital-territory",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "EVraah last verified 2026-10-07."
+  },
+  {
+    "name": "HUBCO Green - Attock (APL) Hakla Service Area South (M-1)",
+    "operator": "HUBCO Green",
+    "address": "Islamabad-Peshawar Motorway, Islamabad, Pakistan",
+    "city": "Hakla",
+    "province": "Punjab",
+    "lat": 33.62584,
+    "lng": 72.84782,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://evraah.com/stations/hubco-apl-hakla-south-m-1-islamabad",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "EVraah point ~800 m from the BYD official coordinate; BYD coordinate used. EVraah last verified 2026-10-07."
+  },
+  {
+    "name": "BYD Pine Avenue dealership EV charger",
+    "operator": "BYD (Mega Motor Company)",
+    "address": "100 meters, Pine Avenue Road, Near Valencia Round About, Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.413866,
+    "lng": 74.250175,
+    "coord_source": "official_locator",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "09:30 AM-06:30 PM (dealership hours per BYD locator)",
+    "source_urls": [
+      "https://byd-mega.com/byd-locations",
+      "https://evraah.com/stations/byd-ev-charger-pine-avenue-lahore",
+      "https://byd-mega.com/api/v1/location/search"
+    ],
+    "notes": "BYD official locator lists this site as a dealership (coordinate from official locator); EVraah lists a 120 kW CCS2 BYD charger here. EVraah last verified 2026-09-12."
+  },
+  {
+    "name": "Emporium Mall parking EV chargers",
+    "operator": "Dewan Motors (BMW ChargeNow)",
+    "address": "Emporium Mall, Abdul Haq Road, Johar Town, Lahore 54782",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.465838,
+    "lng": 74.265053,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 22.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/209741",
+      "https://evraah.com/stations/emporium-mall-ac-charger-in-parking-area-lahore",
+      "https://propakistani.pk/2016/11/08/bmw-sets-pakistans-first-public-electric-charging-station-cars/",
+      "https://propakistani.pk/2025/05/16/another-byd-ev-charging-station-goes-live-in-islamabad-find-out-the-location/"
+    ],
+    "notes": "OCM lists a BMW ChargeNow 22 kW Type 2 (Dewan Motors installed Pakistan's first public charger here in 2016); EVraah lists 2 x 22 kW Type 2 AC. ProPakistani (May 2025) also lists Emporium Mall and an 'Emporium Charging Bay near Nishat Hotel' among BYD charger sites; that bay is not separately geolocated and may be a separate DC unit. OCM usage type: Public - Membership Required. EVraah last verified 2026-09-28."
+  },
+  {
+    "name": "Abdul Hakim EV Charger (M-4, outside Abdul Hakim toll plaza)",
+    "operator": "Unknown",
+    "address": "M-4 Motorway, outside Abdul Hakim toll plaza, Abdul Hakim, Punjab",
+    "city": "Abdul Hakim",
+    "province": "Punjab",
+    "lat": 30.561451,
+    "lng": 72.080867,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/475497",
+      "https://evraah.com/stations/abdul-hakim-ev-charger-abdul-hakim",
+      "https://evraah.com/stations/suraj-ev-charging-station-abdul-hakeem"
+    ],
+    "notes": "EVraah also lists \"Suraj EV Charging Station\" (120 kW) ~180 m away on Abdul Hakim Rd; treated as the same site. OCM usage cost: Rs 200/unit. EVraah last verified 2026-10-08."
+  },
+  {
+    "name": "PSO Pak Filling Station EV Charger, Damthal (Narowal)",
+    "operator": "PSO",
+    "address": "Damthal, Zafarwal Road, Narowal, Damthal, Punjab",
+    "city": "Narowal",
+    "province": "Punjab",
+    "lat": 32.264109,
+    "lng": 74.89116,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/475816",
+      "https://evraah.com/stations/pso-ev-charging-station-narowal"
+    ],
+    "notes": "OCM usage cost: 130. EVraah last verified 2026-09-28."
+  },
+  {
+    "name": "Go Green Avenue - Packages Mall (Entrance 3)",
+    "operator": "Go Green Avenue",
+    "address": "Packages Mall, Entrance 3, Lahore, Punjab",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.471735,
+    "lng": 74.356038,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      },
+      {
+        "type": "Type 2",
+        "power_kw": 22.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/478137"
+    ],
+    "notes": "OCM usage cost: 120."
+  },
+  {
+    "name": "TotalEnergies EV Charging Station - Packages Mall",
+    "operator": "TotalEnergies PARCO",
+    "address": "Packages Mall, Nishtar Town, Lahore, Punjab",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.472972,
+    "lng": 74.355834,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 50.0,
+        "count": 1
+      },
+      {
+        "type": "Type 2",
+        "power_kw": 43.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/478374",
+      "https://www.electromaps.com/en/charging-stations/pakistan/lahore/lahore/total-ev-charging-station-packages-mall",
+      "https://propakistani.pk/2021/11/09/total-parco-installs-its-first-electric-car-charging-station-at-lahore-mall/",
+      "https://propakistani.pk/2025/05/16/another-byd-ev-charging-station-goes-live-in-islamabad-find-out-the-location/"
+    ],
+    "notes": "Electromaps: \"Packages Mall parking, next to MG Care\", CCS2 50 kW + Type 2 43 kW. Total PARCO installed its first EV charger at a Lahore mall in Nov 2021. ProPakistani (2025) also lists Packages Mall as a BYD charger site. OCM usage cost: 120."
+  },
+  {
+    "name": "Euro-18 Charging Station, Bedian Road",
+    "operator": "Euro Oil",
+    "address": "Euro pump, Bedian Rd (near Askari 11 main gate), Lahore, Punjab",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.461862,
+    "lng": 74.436636,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 180.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/478372",
+      "https://evraah.com/stations/euro-18-charging-station-lahore"
+    ],
+    "notes": "OCM usage cost: 90. EVraah last verified 2026-10-08."
+  },
+  {
+    "name": "9th Star Arcade EV Charger (opposite DHA, Multan)",
+    "operator": "Unknown",
+    "address": "Next to Bundu Khan resturant, Opposite to DHA, Multan, Punjab",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 30.293858,
+    "lng": 71.502382,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/478375"
+    ],
+    "notes": "~110 m from EVraah \"PSO EV Charger - Multan FS\" (DHA Multan, 120 kW); possibly the same site. OCM usage cost: 90."
+  },
+  {
+    "name": "PSO EV Charger - Multan FS (DHA Multan)",
+    "operator": "PSO",
+    "address": "Plot # CC-01, Sector C, Phase 1, DHA Multan",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 30.29354,
+    "lng": 71.50353,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://evraah.com/stations/pso-ev-charger-multan-fs-multan"
+    ],
+    "notes": "~110 m from OCM \"9th Star Arcade\" (30 kW); possibly the same site. EVraah last verified 2026-09-12. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "PSO EV Charger - Bhera Service Area South (M-2)",
+    "operator": "PSO",
+    "address": "M-2 motorway, Bhera South Bound, M-2 motorway, Punjab",
+    "city": "Bhera",
+    "province": "Punjab",
+    "lat": 32.45452,
+    "lng": 72.888129,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 90.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/479853",
+      "https://evraah.com/stations/bhera-south-interchange-service-area-bhera",
+      "https://propakistani.pk/2022/08/29/pso-inaugurates-ev-charging-stations-on-islamabad-lahore-motorway/"
+    ],
+    "notes": "Dewan A-Charge also operates at the Bhera service areas (separate records). OCM usage cost: 150. EVraah lists max 120 kW, 4 bays (CCS2). EVraah last verified 2026-10-08."
+  },
+  {
+    "name": "PSO EV Charger - Bhera Service Area North (M-2)",
+    "operator": "PSO",
+    "address": "M-2 motorway, Bhera North Bound, M-2 motorway, Punjab",
+    "city": "Bhera",
+    "province": "Punjab",
+    "lat": 32.454583,
+    "lng": 72.88586,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 90.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/479854",
+      "https://evraah.com/stations/bhera-north-interchange-service-area-bhera",
+      "https://propakistani.pk/2022/08/29/pso-inaugurates-ev-charging-stations-on-islamabad-lahore-motorway/"
+    ],
+    "notes": "OCM usage cost: 150. EVraah lists max 180 kW, 2 bays (CCS2). EVraah last verified 2026-10-08."
+  },
+  {
+    "name": "Dewan A-Charge - Bhera Service Area South (M-2)",
+    "operator": "Dewan (A-Charge)",
+    "address": "M2 Bhera Rest Area, Bhera, Pakistan",
+    "city": "Bhera",
+    "province": "Punjab",
+    "lat": 32.45513,
+    "lng": 72.8883,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 240.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://evraah.com/stations/dewan-a-charge-bhera-south-bhera"
+    ],
+    "notes": "May overlap with the PSO Bhera South record (same service area). EVraah last verified 2026-10-08. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Dewan A-Charge - Bhera Service Area North (M-2)",
+    "operator": "Dewan (A-Charge)",
+    "address": "M2 Bhera Service Area, Bhera, Pakistan",
+    "city": "Bhera",
+    "province": "Punjab",
+    "lat": 32.45363,
+    "lng": 72.8861,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://evraah.com/stations/dewan-a-ev-charge-bhera-north-bhera"
+    ],
+    "notes": "May overlap with the PSO Bhera North record (same service area). EVraah last verified 2026-10-08. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Aramco / GO EV Charger - Embassy Road, G-6/4 (Elite Charging Station)",
+    "operator": "Aramco / GO",
+    "address": "Aramco, Embassy Rd, G-6/4, Islamabad, Federal",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.714874,
+    "lng": 73.097111,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/479895",
+      "https://evraah.com/stations/aramco-go-ev-charger-embassy-road-islamabad"
+    ],
+    "notes": "OCM usage cost: 125. EVraah last verified 2026-09-28."
+  },
+  {
+    "name": "Attock Petroleum EV Charging - Jinnah Avenue, Blue Area",
+    "operator": "Attock Petroleum",
+    "address": "Attock, Jinnah Ave, G-7/3 Blue Area, Islamabad, Federal",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.716725,
+    "lng": 73.067821,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 180.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/479896",
+      "https://evraah.com/stations/attock-apl-ev-charging-blue-area-islamabad"
+    ],
+    "notes": "OCM usage cost: 110. EVraah lists max 150 kW, 3 bays (CCS2, CHAdeMO, Type 2 AC). EVraah last verified 2026-09-11."
+  },
+  {
+    "name": "Shell Recharge - SPL Defence Service Station, Khayaban-e-Bahria",
+    "operator": "Shell",
+    "address": "Khayaban-e-Bahria, DHA Phase 5, Karachi, Sindh",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.817788,
+    "lng": 67.065564,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 180.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/479897",
+      "https://evraah.com/stations/hp-spl-defence-service-station-karachi",
+      "https://www.electromaps.com/en/charging-stations/pakistan/karachi-city/75500/spl-defence-service-station-khayaban-e-bahria",
+      "https://www.shell.com.pk/media/news-and-media-releases-2022/destination-concept-of-fuel-retailing-at-dha-karachi.html"
+    ],
+    "notes": "OCM usage cost: 105. EVraah lists max 50 kW, 2 bays (CCS2). EVraah last verified 2026-10-08."
+  },
+  {
+    "name": "Hascol / Petropak CNG EV Charging, GT Road Kharian",
+    "operator": "Hascol",
+    "address": "GT Rd, Kharian, Kharian, Punjab",
+    "city": "Kharian",
+    "province": "Punjab",
+    "lat": 32.812335,
+    "lng": 73.862463,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 160.0,
+        "count": 1
+      },
+      {
+        "type": "Type 2",
+        "power_kw": 11.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/479898",
+      "https://evraah.com/stations/petropak-cng-hascol-ev-charging-kharian"
+    ],
+    "notes": "OCM usage cost: 110. EVraah last verified 2026-09-27."
+  },
+  {
+    "name": "Inverex Charging Station, Shahrah-e-Faisal",
+    "operator": "Inverex",
+    "address": "Plot No. 14, Main Shahra-e-Faisal, Karachi Administration Employees Housing Society Bangalore Town, Karachi, Sindh",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.867997,
+    "lng": 67.0853,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "10am-7pm",
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/479900",
+      "https://evraah.com/stations/inverex-charging-station-karachi"
+    ],
+    "notes": "OCM usage cost: 115. EVraah last verified 2026-10-08."
+  },
+  {
+    "name": "EV Charger - Centaurus Mall Basement 1",
+    "operator": "Unknown",
+    "address": "Basement 1, Centaurus Mall, Islamabad, Federal",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.708107,
+    "lng": 73.05017,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/479901"
+    ],
+    "notes": "Separate from the Go Green Avenue Basement 2 charger per OCM. OCM usage cost: 125."
+  },
+  {
+    "name": "Go Green Avenue - Centaurus Mall Basement 2",
+    "operator": "Go Green Avenue",
+    "address": "Basement 2 Centaurus mall, F-8/4, Islamabad, Federal",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.707577,
+    "lng": 73.049353,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "10am-9pm",
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/497495",
+      "https://evraah.com/stations/go-green-avenue-centaurus-mall-b2-islamabad-capital-territory",
+      "https://evraah.com/stations/go-green-centaurus-mall-islamabad"
+    ],
+    "notes": "EVraah has a second, unverified \"Go Green - Centaurus Mall\" entry with a point ~800 m off; merged here. OCM usage cost: 110. EVraah lists max 180 kW, 2 bays (CCS2). EVraah entry not marked verified."
+  },
+  {
+    "name": "Attock Petroleum EV Charger - Old Airport Road, Jhanda Chichi",
+    "operator": "Attock Petroleum",
+    "address": "Old Airport Road, Jhanda Chichi, Rawalpindi, Punjab",
+    "city": "Rawalpindi",
+    "province": "Punjab",
+    "lat": 33.58828,
+    "lng": 73.074876,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 50.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/479903",
+      "https://evraah.com/stations/attock-apl-ev-charging-jhanda-chichi-rawalpindi"
+    ],
+    "notes": "OCM usage cost: 110. EVraah last verified 2026-10-08."
+  },
+  {
+    "name": "Attock Petroleum - Garrison Filling Station, Airport Road",
+    "operator": "Attock Petroleum",
+    "address": "Mouza Jhanda Chichi, Airport Road, Rawalpindi",
+    "city": "Rawalpindi",
+    "province": "Punjab",
+    "lat": 33.589549,
+    "lng": 73.077066,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 180.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://evraah.com/stations/attock-apl-garrison-filling-station-rawalpindi"
+    ],
+    "notes": "~250 m from the Jhanda Chichi Attock charger; EVraah lists both separately (180 kW vs 50 kW). EVraah last verified 2026-09-30. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Chan / Chen EV Charging Station - outside Bhera toll plaza",
+    "operator": "Unknown",
+    "address": "M-2 Motorway, Outside Bhera toll plaza, M-2 motorway, Punjab",
+    "city": "Bhera",
+    "province": "Punjab",
+    "lat": 32.463069,
+    "lng": 72.88432,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      },
+      {
+        "type": "CCS2",
+        "power_kw": 90.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/479904",
+      "https://evraah.com/stations/chan-ev-charging-station-bhera-bhera",
+      "https://www.electromaps.com/en/charging-stations/pakistan/sargodha/unknown-city-temporary/chen-electric-bhera-jhawarian-shahpur-road"
+    ],
+    "notes": "OCM usage cost: 120. EVraah last verified 2026-11-21."
+  },
+  {
+    "name": "A-Charge - Metro Cash & Carry Thokar Niaz Baig",
+    "operator": "Dewan (A-Charge)",
+    "address": "Metro Thokar Niaz Baig, Amarkot, Lahore, Punjab",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.467176,
+    "lng": 74.235359,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "9am–10pm",
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/479905",
+      "https://evraah.com/stations/a-charge-metro-thokar-lahore"
+    ],
+    "notes": "OCM usage cost: 90. EVraah last verified 2026-10-08."
+  },
+  {
+    "name": "Shell Recharge - SPL Oasis Service Station, M-9 (near Karachi toll plaza)",
+    "operator": "Shell",
+    "address": "M-9 motorway, near Karachi toll plaza, M-9 motorway, Sindh",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.985529,
+    "lng": 67.215645,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 50.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/479906",
+      "https://evraah.com/stations/hp-spl-oasis-filling-station-karachi",
+      "https://www.electromaps.com/en/charging-stations/pakistan/karachi-city/unknown-city-temporary/spl-oasis-service-station-karachi-hyderabad-motorway"
+    ],
+    "notes": "OCM titles it \"ABB Charging Station\" (charger make). OCM usage cost: 109. EVraah last verified 2026-10-08."
+  },
+  {
+    "name": "PSO Sunshine Petroleum - Girja Chowk, Lahore Cantt",
+    "operator": "PSO",
+    "address": "Girja Chowk, Cantt, Lahore, Punjab",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.522237,
+    "lng": 74.379727,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 180.0,
+        "count": 1
+      },
+      {
+        "type": "CCS2",
+        "power_kw": 50.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/480332",
+      "https://evraah.com/stations/sunshine-petroleum-ev-charger-lahore"
+    ],
+    "notes": "OCM usage cost: 90. EVraah last verified 2026-09-19."
+  },
+  {
+    "name": "Shell Recharge - Shell Askari 4, Rashid Minhas Road",
+    "operator": "Shell",
+    "address": "Shell Askari 4 Gulistan e Johar, Rashid Minhas Rd, next to McDonalds, Karachi, Sindh",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.900387,
+    "lng": 67.11681,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 50.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/480364",
+      "https://evraah.com/stations/shell-askari-ev-charging-station-karachi",
+      "https://www.electromaps.com/en/charging-stations/pakistan/karachi-city/karachi/shell-ev-charging-station-rashid-minhas-road",
+      "https://propakistani.pk/2021/07/10/shell-and-k-electric-inaugurate-their-first-rapid-charger-station"
+    ],
+    "notes": "Shell and K-Electric first rapid charger (July 2021). EVraah last verified 2026-09-19."
+  },
+  {
+    "name": "GO Petroleum - Libra Charging Hub, Saddar (Audi/Siemens ultra-rapid charger)",
+    "operator": "GO Petroleum / Libra Autos",
+    "address": "Civil Lines, Karachi, Sindh",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.853877,
+    "lng": 67.026828,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 160.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/480365",
+      "https://evraah.com/stations/go-petroleum-libra-autos-karachi",
+      "https://propakistani.pk/2022/06/07/karachi-gets-pakistans-first-fast-charging-station-for-electric-cars/"
+    ],
+    "notes": "Audi Pakistan and Siemens opened this 160 kW ultra-rapid DC charger at the Libra CNG station / Charging Hub, Saddar in June 2022. OCM usage cost: 110. EVraah last verified 2026-10-08."
+  },
+  {
+    "name": "Chakri Service Area North Bound (M-2) EV Charger",
+    "operator": "Unknown",
+    "address": "M-2 motorway, Chakri service area North Bound",
+    "city": "Chakri",
+    "province": "Punjab",
+    "lat": 33.321712,
+    "lng": 72.783269,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 360.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/480714",
+      "https://evraah.com/stations/cng-station-chakri-north-bound-m-2-chakri"
+    ],
+    "notes": "OCM usage cost: 100. EVraah last verified 2026-11-21."
+  },
+  {
+    "name": "Go Green Avenue - Mall of Lahore",
+    "operator": "Go Green Avenue",
+    "address": "Tufail Rd, Cantt, Lahore, Punjab",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.529295,
+    "lng": 74.378724,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 180.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/480716",
+      "https://evraah.com/stations/ev-charger-mall-of-lahore-lahore"
+    ],
+    "notes": "OCM usage cost: Operational Status. OCM usage type: Public - Membership Required. EVraah last verified 2026-09-12."
+  },
+  {
+    "name": "M-1 Harro Rest Area North EV Charger",
+    "operator": "Unknown",
+    "address": "M1, near Burhan Interchange, Koliya, KPK",
+    "city": "Wah Cantonment",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 33.83365,
+    "lng": 72.625344,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/486772",
+      "https://evraah.com/stations/m1-harro-rest-area-north-ev-charger-wah-cantonment"
+    ],
+    "notes": "OCM usage cost: 110Rs./kWh. EVraah last verified 2026-10-08."
+  },
+  {
+    "name": "M-1 Harro Rest Area South EV Charger",
+    "operator": "Unknown",
+    "address": "M1, near Burhan Interchange, Koliya, KPK",
+    "city": "Wah Cantonment",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 33.835317,
+    "lng": 72.625737,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/486773",
+      "https://evraah.com/stations/m1-harro-rest-area-south-ev-charger-wah-cantonment"
+    ],
+    "notes": "OCM usage cost: 130Rs./kWh. EVraah last verified 2026-10-08."
+  },
+  {
+    "name": "Go Green Avenue - I-9/3 Islamabad",
+    "operator": "Go Green Avenue",
+    "address": "Plot 295 Street 1, I-9/3, Islamabad, Federal",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.663034,
+    "lng": 73.057141,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/497776",
+      "https://evraah.com/stations/go-green-avenue-i-9-3-ev-charger-islamabad",
+      "https://www.arabnews.pk/node/2594940"
+    ],
+    "notes": "Likely the 120 kW GoGreen Avenue station inaugurated by the government in March 2025. OCM usage cost: 110. EVraah last verified 2026-10-07."
+  },
+  {
+    "name": "Dolmen Mall Clifton AC EV Charger",
+    "operator": "Unknown",
+    "address": "Dolmen City, HC-3, Marine Promenade, Block 4 Clifton, Karachi, Sindh",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.80213,
+    "lng": 67.030019,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 22.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/498496",
+      "https://evraah.com/stations/hubco-dollmen-mall-karachi",
+      "https://profit.pakistantoday.com.pk/2017/01/30/dewan-motors-installs-bmw-charging-station-at-dolmen-mall"
+    ],
+    "notes": "22 kW AC. EVraah slug suggests HUBCO; Dewan Motors also installed a BMW ChargeNow unit at Dolmen Mall in 2017. EVraah last verified 2026-09-28."
+  },
+  {
+    "name": "Aramco / GO EV Charger - Sher Ali Rd, Johar Town (opp. Expo Centre)",
+    "operator": "Aramco / GO",
+    "address": "Sher Ali Rd, opposite Expo Center Road, Trade Centre Johar Town, Lahore, Punjab",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.46006,
+    "lng": 74.261068,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/498497",
+      "https://evraah.com/stations/aramco-go-liberty-gulberg-iii-lahore"
+    ],
+    "notes": "EVraah last verified 2026-09-28."
+  },
+  {
+    "name": "HUBCO Green / Attock - Painsra Service Area North Bound (M-4)",
+    "operator": "HUBCO Green",
+    "address": "Painsra Service Area M-4 North Bound, Painsra",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.34965,
+    "lng": 72.7977,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://evraah.com/stations/ev-charger-attock-station-painsra-m4-north-faisalabad",
+      "https://evraah.com/stations/ev-charger-painsra-service-area-m-4-north-bound"
+    ],
+    "notes": "EVraah lists both \"Attock Station Painsra M4 North\" and \"Hubco Green Limited - Painsra Service Area (North Bound)\" at the same point; merged. EVraah last verified 2026-10-08. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Attock Station - Painsra Service Area South Bound (M-4)",
+    "operator": "Attock Petroleum",
+    "address": "M-4 Motorway (North Side), near Painsra & Jhang Interchange, Punjab,",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.3481,
+    "lng": 72.7981,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://evraah.com/stations/ev-charger-attock-station-painsra-m4-south-faisalabad"
+    ],
+    "notes": "EVraah last verified 2026-10-08. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Kallar Kahar Service Area South Bound (M-2) EV Charger",
+    "operator": "Unknown",
+    "address": "M-2 motorway, Kallar Kahar service area south bound",
+    "city": "Kallar Kahar",
+    "province": "Punjab",
+    "lat": 32.780788,
+    "lng": 72.716739,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 360.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/480713",
+      "https://openchargemap.org/site/poi/details/515556"
+    ],
+    "notes": "OCM has a duplicate entry (OCM-515556) whose point (33.0598,72.7457) is ~31 km north of Kallar Kahar; OCM-480713 coordinate used. OCM usage cost: 100."
+  },
+  {
+    "name": "Dongfeng Gulberg Dealership EV Charger (Chawla Green Motors)",
+    "operator": "Dongfeng dealership (Chawla Green Motors)",
+    "address": "Main Boulevard, Block E1, Gulberg III, Lahore, Punjab",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.513155,
+    "lng": 74.341665,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": "9am-7pm",
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/480717",
+      "https://evraah.com/stations/chawla-green-motors-gulberg-lahore"
+    ],
+    "notes": "EVraah entry \"Chawla Green Motors - Gulberg\" (same E-1 Main Boulevard address, 60 kW, unverified) has an erroneous coordinate in Kashmir; OCM coordinate used. OCM usage cost: 110. EVraah lists max 60 kW, 2 bays (CCS2). EVraah entry not marked verified."
+  },
+  {
+    "name": "Al-Madina CNG Station EV Charger, Nooriabad (M-9)",
+    "operator": "Unknown",
+    "address": "M-9 motorway, Nooriabad, M-9 motorway, Sindh",
+    "city": "Nooriabad",
+    "province": "Sindh",
+    "lat": 25.178508,
+    "lng": 67.807349,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/479907",
+      "https://evraah.com/stations/al-madina-cng-station-karachi"
+    ],
+    "notes": "EVraah point ~1.7 km south of the OCM point; OCM used. EVraah lists max 120 kW, 2 bays (CCS2). EVraah last verified 2026-09-27."
+  },
+  {
+    "name": "Shell / GMSA EV Charger - East Canal Expressway near Lyallpur Galleria",
+    "operator": "Shell",
+    "address": "East Canal Expressway, near Lyallpur Galleria Mall, Faisalabad, Punjab",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.439872,
+    "lng": 73.134405,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/498577",
+      "https://evraah.com/stations/shell-ev-charger-faisalabad"
+    ],
+    "notes": "EVraah point is ~3 km from the OCM point; OCM used. OCM usage cost: 160. EVraah last verified 2026-09-11."
+  },
+  {
+    "name": "Hyundai Gujrat dealership EV Charger",
+    "operator": "Hyundai Nishat dealership (Hyundai Gujrat)",
+    "address": "Gujrat Bypass, opposite murarian shareef, Gujrat, Punjab",
+    "city": "Gujrat",
+    "province": "Punjab",
+    "lat": 32.574139,
+    "lng": 74.042454,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/486055"
+    ],
+    "notes": "OCM usage cost: 120."
+  },
+  {
+    "name": "Tesla Industries EV Charger, I-10/3",
+    "operator": "Tesla Industries (Pakistan)",
+    "address": "Tesla Industries, Street 6, I-10/3, Islamabad, Federal",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.654371,
+    "lng": 73.036221,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/479876"
+    ],
+    "notes": "Tesla Industries is a Pakistani charger manufacturer (not Tesla Inc.). OCM usage cost: 125."
+  },
+  {
+    "name": "EV Charger - Musiari Link Road, Murree",
+    "operator": "Unknown",
+    "address": "Musiari Link Rd, Murree, Punjab",
+    "city": "Murree",
+    "province": "Punjab",
+    "lat": 33.891923,
+    "lng": 73.403307,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 80.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/478136"
+    ],
+    "notes": "EVraah lists \"EVX EV Charger\" on the same road ~1.8 km away (50 kW); possibly the same site. OCM usage cost: 150."
+  },
+  {
+    "name": "EVX EV Charger - Musiari Link Road, Murree",
+    "operator": "Unknown",
+    "address": "Murree, Musiari Link Rd",
+    "city": "Murree",
+    "province": "Punjab",
+    "lat": 33.905683,
+    "lng": 73.392674,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 50.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://evraah.com/stations/evx-ev-charger-murree"
+    ],
+    "notes": "Possibly the same as OCM-478136 (~1.8 km away). EVraah last verified 2026-10-08. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Sial Service Area North Bound (M-2) EV Charger",
+    "operator": "Unknown",
+    "address": "M-2, Sial service area (North - towards Islamabad), M-2 motorway, Punjab",
+    "city": "Sial Mor (M-2)",
+    "province": "Punjab",
+    "lat": 31.968325,
+    "lng": 73.111621,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 360.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/478285"
+    ],
+    "notes": "OCM usage cost: 100."
+  },
+  {
+    "name": "Rashakai Service Area South (M-1) EV Charger",
+    "operator": "Unknown",
+    "address": "M-1 motorway, Rashakai service area (South), KPK",
+    "city": "Rashakai (M-1)",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.092225,
+    "lng": 72.069389,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 70.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/479845"
+    ],
+    "notes": "OCM usage cost: 110."
+  },
+  {
+    "name": "Ali Baba EV Charger, Nooriabad (M-9)",
+    "operator": "Unknown",
+    "address": "Nooriabad, M-9 (Karachi - Hyderabad) Motorway, M-9 motorway, Sindh",
+    "city": "Nooriabad",
+    "province": "Sindh",
+    "lat": 25.178754,
+    "lng": 67.801253,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 150.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/478373"
+    ],
+    "notes": null
+  },
+  {
+    "name": "Total EV Charging Station - MM Alam Road, Block B1",
+    "operator": "HUBCO Green",
+    "address": "MM Alam Rd, Block B1, Gulberg III, Lahore, Punjab",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.516963,
+    "lng": 74.352497,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/498562"
+    ],
+    "notes": "OCM lists the network as HUBCO Green; ~1.3 km from the HUBCO Green / TotalEnergies PARCO Jasmine site, so treated as a separate station. OCM usage cost: 120."
+  },
+  {
+    "name": "Mall of Faisalabad (MOF) EV Charging Station",
+    "operator": "Unknown",
+    "address": "Mall of Faisalabad, 208 Chak Road, Kashmir pul near united hospital, Faisalabad, Faisalabad, 38000",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.438115,
+    "lng": 73.138248,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 160.0,
+        "count": 2
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/515287"
+    ],
+    "notes": "OCM usage cost: 80 PKR / KWH. OCM usage type: Public."
+  },
+  {
+    "name": "Electrify EV Charger - Total Al Quraish FS, M-3 Industrial City",
+    "operator": "Electrify",
+    "address": "Province of Punjab, Faisalabad District, Chak Jhumra Tehsil, M3 Industrial City, Phase 1A",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.648456,
+    "lng": 73.228114,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://evraah.com/stations/ev-charger-mall-viii-mumtaz-city-islamabad"
+    ],
+    "notes": "At a TotalEnergies PARCO fuel station. EVraah last verified 2026-10-07. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Shell / HP Battle Axe Filling Station EV Charger, Shami Road",
+    "operator": "Shell",
+    "address": "SHAMI ROAD, LAHORE CANTT, 0000, LAHORE, PK",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.521259,
+    "lng": 74.36825,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 180.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://evraah.com/stations/hp-battle-axe-filling-station-lahore",
+      "https://propakistani.pk/2026/06/20/lahore-gets-first-180kw-ev-fast-charging-station/amp/"
+    ],
+    "notes": "180 kW on Shami Road, Lahore Cantt - likely the \"Lahore's first 180 kW fast-charging station\" on Shami Road inaugurated with LESCO (ProPakistani, June 2026). EVraah last verified 2026-09-28. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "BMW Charging Station (Dewan Motors BMW, Shahrah-e-Faisal)",
+    "operator": "Dewan Motors (BMW)",
+    "address": "Shahrah e Faisal, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.868976,
+    "lng": 67.086966,
+    "coord_source": "osm",
+    "connectors": [],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://www.openstreetmap.org/node/4737212387",
+      "https://propakistani.pk/2017/01/31/first-bmw-charging-station-installed-dewan-motors-karachi/"
+    ],
+    "notes": "OSM node tagged brand=BMW at the Dewan BMW Karachi showroom; Dewan installed its first Karachi BMW public charger in Jan 2017."
+  },
+  {
+    "name": "Shell charging station (OSM), Rizvi Shaheed Street, Saddar",
+    "operator": "Shell",
+    "address": null,
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.868556,
+    "lng": 67.027596,
+    "coord_source": "osm",
+    "connectors": [],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://www.openstreetmap.org/node/12164902850"
+    ],
+    "notes": "OSM node with operator=Shell; no connector data. Not matched to an aggregator record."
+  },
+  {
+    "name": "Charging station at fuel/CNG station, Gul Bahar Road",
+    "operator": "Unknown",
+    "address": null,
+    "city": "Peshawar",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.011109,
+    "lng": 71.591807,
+    "coord_source": "osm",
+    "connectors": [],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://www.openstreetmap.org/node/5257695758"
+    ],
+    "notes": "OSM node, operator tag \"Petrol pump\"; no connector data; unverified."
+  },
+  {
+    "name": "Charging station at Engro Powergen Qadirpur",
+    "operator": "Unknown",
+    "address": null,
+    "city": "Ghotki District",
+    "province": "Sindh",
+    "lat": 28.02335,
+    "lng": 69.372226,
+    "coord_source": "osm",
+    "connectors": [],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://www.openstreetmap.org/node/5909496585"
+    ],
+    "notes": "Unnamed OSM node at a power-plant site; likely private; unverified."
+  },
+  {
+    "name": "Charging point - Shahid Auto Store, Mianwali-Muzaffargarh Road",
+    "operator": "Shahid Auto Store",
+    "address": null,
+    "city": "Mianwali District",
+    "province": "Punjab",
+    "lat": 32.575312,
+    "lng": 71.546964,
+    "coord_source": "osm",
+    "connectors": [],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://www.openstreetmap.org/node/6132375285"
+    ],
+    "notes": "OSM node at a motorcycle spare-parts workshop; may be a battery/e-bike charging point rather than an EV car charger."
+  },
+  {
+    "name": "EV Charger in Hardee's",
+    "operator": "Unknown",
+    "address": "Peshawar Cant, Peshawar, KPK",
+    "city": "Peshawar",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.010019,
+    "lng": 71.5392,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/475601"
+    ],
+    "notes": "OCM usage cost: 140."
+  },
+  {
+    "name": "EV Charging Station - Sunny star filling station",
+    "operator": "Unknown",
+    "address": "Sunny star filling station, Jinnah Rd, near Sialkot Bypass, Gujranwala, Punjab",
+    "city": "Gujranwala",
+    "province": "Punjab",
+    "lat": 32.17998,
+    "lng": 74.225974,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 80.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/478448"
+    ],
+    "notes": "OCM usage cost: 110."
+  },
+  {
+    "name": "OKLA West EVs",
+    "operator": "Unknown",
+    "address": "Building 404-E, PIA Main Boulevard, Block E Pia Housing Scheme, Lahore, Punjab",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.446801,
+    "lng": 74.280724,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/486056"
+    ],
+    "notes": "OCM usage cost: 100."
+  },
+  {
+    "name": "EV Charging Station - North Nazimabad",
+    "operator": "Unknown",
+    "address": "North Nazimabad, Block-A, Office No. 15, KDA Apartment, Shop No. 34, Last Shop, St-08, Karachi, Sindh",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.931918,
+    "lng": 67.036146,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/486057"
+    ],
+    "notes": null
+  },
+  {
+    "name": "EV Charging Station - North Karachi Industrial Area",
+    "operator": "Unknown",
+    "address": "North Karachi Industrial Area, Sector 12-D, Plot No. 11, Karachi, Sindh",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.969863,
+    "lng": 67.088586,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 240.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/486058"
+    ],
+    "notes": null
+  },
+  {
+    "name": "Shangrila Hotels And Resorts Murree",
+    "operator": "Unknown",
+    "address": "Lawrence College Road, Adjacent to Punjab House، Murree Bypass, Murree, Punjab",
+    "city": "Murree",
+    "province": "Punjab",
+    "lat": 33.898372,
+    "lng": 73.379001,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/497433"
+    ],
+    "notes": "OCM usage cost: 150."
+  },
+  {
+    "name": "Premier Inn Grand Gulberg Lahore",
+    "operator": "Unknown",
+    "address": "Oppo Jam-e-Shirin Park, 33/A, Block G Gulberg III, Lahore, Punjab",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.501843,
+    "lng": 74.34508,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/497494"
+    ],
+    "notes": "OCM usage cost: 115."
+  },
+  {
+    "name": "EV Charger in Shalimar CNG",
+    "operator": "Unknown",
+    "address": "E-3 Hafizabad Road, Punjab",
+    "city": "Pindi Bhattian / Hafizabad Road",
+    "province": "Punjab",
+    "lat": 31.934235,
+    "lng": 73.287455,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": 1
+      },
+      {
+        "type": "CHAdeMO",
+        "power_kw": 60.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/498561"
+    ],
+    "notes": "OCM usage cost: 120."
+  },
+  {
+    "name": "Malik Petroleum",
+    "operator": "Unknown",
+    "address": "11 km away from Balkasar Interchange on M-2 motorway, Chakwal Road",
+    "city": "Balkasar (Chakwal Road)",
+    "province": "Punjab",
+    "lat": 32.943836,
+    "lng": 72.566568,
+    "coord_source": "ocm",
+    "connectors": [
+      {
+        "type": "Type 2",
+        "power_kw": 7.0,
+        "count": 1
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://openchargemap.org/site/poi/details/498565"
+    ],
+    "notes": null
+  },
+  {
+    "name": "Bilal EV Charging Station - Caltex",
+    "operator": "Caltex",
+    "address": "Star Mart- Caltex Pump, X6P5+CVR, Karachi - Hyderabad Motorway, Malir Cantonment, Karachi, Pakistan",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.986182,
+    "lng": 67.209193,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 50.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://evraah.com/stations/bilal-ev-charging-station-caltex-karachi"
+    ],
+    "notes": "EVraah last verified 2026-10-07. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Caltex Estate Avenue EV Charger Karachi",
+    "operator": "Caltex",
+    "address": "Caltex · Sindh Industrial Trading Estate, Karachi, Pakistan",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.894285,
+    "lng": 66.988245,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://evraah.com/stations/caltex-estate-avenue-ev-charger-karachi"
+    ],
+    "notes": "EVraah last verified 2026-10-08. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Civic EV Charging Station",
+    "operator": "Unknown",
+    "address": "Faisalabad Rd, Opposite Paradise Valley, Near Gatt Wala Pull, Civic Center Faisalabad",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.472878,
+    "lng": 73.190334,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": "24/7",
+    "source_urls": [
+      "https://evraah.com/stations/civic-ev-charging-station-faisalabad"
+    ],
+    "notes": "EVraah entry not marked verified. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "EV Charger PSO Punjab F/S",
+    "operator": "PSO",
+    "address": "CHAK # 214 RB, P-60 SATIANA ROAD",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.39188,
+    "lng": 73.11918,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://evraah.com/stations/ev-charger-pso-faisalabad"
+    ],
+    "notes": "EVraah last verified 2026-11-04. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Inverex EV - Faisal Town",
+    "operator": "Inverex",
+    "address": "Inverex · Plot 801, Block C, Faisal Town, Lahore, 54000",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.46829,
+    "lng": 74.30712,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "09am-10pm",
+    "source_urls": [
+      "https://evraah.com/stations/inverex-ev-faisal-town-lahore"
+    ],
+    "notes": "EVraah last verified 2026-10-08. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Islamabad Club EV Station",
+    "operator": "Unknown",
+    "address": "Islamabad Club, Murree Road, Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.711077,
+    "lng": 73.103867,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 150.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://evraah.com/stations/aramco-go-srinagar-highway-islamabad"
+    ],
+    "notes": "EVraah last verified 2026-09-11. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Kallar Kahar Service Area – North Bound",
+    "operator": "Unknown",
+    "address": "M-2 Motorway, Kallar Kahar, Punjab, Pakistan",
+    "city": "Kallar Kahar",
+    "province": "Punjab",
+    "lat": 32.769336,
+    "lng": 72.719046,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 360.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://evraah.com/stations/kallar-kahar-service-area-north-bound-kallar-kahar"
+    ],
+    "notes": "EVraah last verified 2026-11-21. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "PSO Apex II station-EV Charger",
+    "operator": "PSO",
+    "address": "Wallayatabad, Vehari Road, Multan",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 30.178659,
+    "lng": 71.444593,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      },
+      {
+        "type": "CHAdeMO",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://evraah.com/stations/pso-apex-ii-station-ev-charger-multan"
+    ],
+    "notes": "EVraah last verified 2026-09-14. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "PSO EV Charger- REHMAT PETROLEUM",
+    "operator": "PSO",
+    "address": "233-B PEOPLE COLONY D GROUND",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.409798,
+    "lng": 73.108278,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://evraah.com/stations/pso-ev-charger-rehmat-petroleum-faisalabad"
+    ],
+    "notes": "EVraah last verified 2026-09-11. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "PSO Gas Centre 2 EV Charge Hub",
+    "operator": "PSO",
+    "address": "Paharipura, Peshawar Ring Rd., Pakha Ghulam, Peshawar,",
+    "city": "Peshawar",
+    "province": "Khyber Pakhtunkhwa",
+    "lat": 34.028,
+    "lng": 71.61559,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      },
+      {
+        "type": "CHAdeMO",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://evraah.com/stations/pso-gas-centre-2-ev-charge-hub-peshawar"
+    ],
+    "notes": "EVraah last verified 2026-11-21. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Shell Creek Vista EV Charging Station",
+    "operator": "Shell",
+    "address": "16th Street / Khayaban-e-Tipu Sultan, DHA Phase 8, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.778379,
+    "lng": 67.087767,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 50.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://evraah.com/stations/creek-vista-service-station-karachi"
+    ],
+    "notes": "EVraah last verified 2026-10-08. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Shell EV charger – Ghazi Road",
+    "operator": "Shell",
+    "address": "Ghazi Rd, Sector S DHA Phase 2, Lahore, Pakistan",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.494657,
+    "lng": 74.418309,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 180.0,
+        "count": null
+      },
+      {
+        "type": "CHAdeMO",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://evraah.com/stations/shell-ev-charger-ghazi-road-lahore"
+    ],
+    "notes": "EVraah last verified 2026-09-12. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Shell Indus Filling Station",
+    "operator": "Shell",
+    "address": "Indus, Main Indus Highway, Dadu, Sindh, Pakistan",
+    "city": "Dadu",
+    "province": "Sindh",
+    "lat": 26.765108,
+    "lng": 67.7632,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://evraah.com/stations/shell-indus-filling-station-dadu"
+    ],
+    "notes": "EVraah last verified 2026-11-21. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Shell Petroleum Service -Khurrianwala",
+    "operator": "Shell",
+    "address": "BI-PASS ROAD CHOWK  JARANAWALA, 0000, FAISALABAD, PK",
+    "city": "Faisalabad",
+    "province": "Punjab",
+    "lat": 31.496915,
+    "lng": 73.274218,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://evraah.com/stations/shell-petroleum-service-khurrianwala-faisalabad"
+    ],
+    "notes": "EVraah last verified 2026-10-08. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Shell Star Filling Station",
+    "operator": "Shell",
+    "address": "PQ62+G96, Dādu, Pakistan (Dadu Highway, near Main Gate Dadu)",
+    "city": "Dadu",
+    "province": "Sindh",
+    "lat": 26.711293,
+    "lng": 67.75109,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://evraah.com/stations/shell-star-filling-station-dadu"
+    ],
+    "notes": "EVraah last verified 2026-11-21. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Smart Solar EV Charger – Lahore.",
+    "operator": "Smart Solar",
+    "address": "Smart Solar, 497-A Block, Revenue Employees Cooperative Housing Society, Johar Town, Near Hockey Stadium and LDA Offices, Lahore, Punjab, Pakistan",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.456541,
+    "lng": 74.280034,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://evraah.com/stations/smart-solar-ev-charger-lahore-lahore"
+    ],
+    "notes": "EVraah last verified 2026-11-25. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Sona Chandi EV Charger",
+    "operator": "Unknown",
+    "address": "Near Azam Chowk, Old Bypass, Bahawalpur",
+    "city": "Bahawalpur",
+    "province": "Punjab",
+    "lat": 29.381492,
+    "lng": 71.628218,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 30.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://evraah.com/stations/sona-chandi-ev-charger-bahawalpur"
+    ],
+    "notes": "EVraah last verified 2026-11-21. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Total PARCO Multan Cantt EV Charger",
+    "operator": "TotalEnergies PARCO",
+    "address": "5CRR+5MW, Adali Colony, Multan, Pakistan",
+    "city": "Multan",
+    "province": "Punjab",
+    "lat": 30.19067,
+    "lng": 71.44179,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 120.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": null,
+    "source_urls": [
+      "https://evraah.com/stations/total-parco-multan-cantt-ev-charger-multan"
+    ],
+    "notes": "EVraah last verified 2026-10-08. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "Vital Petrol Pump EV Charger",
+    "operator": "Unknown",
+    "address": "Vital Petrole Pump · Mohlanwal Road ( Canal Road ) From Thokar Niaz Baig To Bahria Twon ,Lahore",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.4614,
+    "lng": 74.23089,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 60.0,
+        "count": null
+      }
+    ],
+    "status": "operational",
+    "hours": "24/7",
+    "source_urls": [
+      "https://evraah.com/stations/vital-petrol-pump-ev-charger-lahore"
+    ],
+    "notes": "EVraah last verified 2026-10-08. Point coordinate taken from the EVraah aggregator map (evraah.com/map); labelled \"approximate\" because the schema has no aggregator category and it was not cross-checked against OCM/OSM/official data."
+  },
+  {
+    "name": "PSO Punjab, 24 Bagh Ali Road (Electromaps)",
+    "operator": "PSO",
+    "address": "24 Bagh Ali Road, Lahore Cantt",
+    "city": "Lahore",
+    "province": "Punjab",
+    "lat": 31.519892,
+    "lng": 74.387054,
+    "coord_source": "geocoded_address",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": 180.0,
+        "count": 2
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://www.electromaps.com/en/charging-stations/pakistan/lahore/lahore/pso-punjab-bagh-ali-road"
+    ],
+    "notes": "Electromaps listing (created Nov 2023, updated Apr 2025). Coordinate is a Photon geocode of \"Bagh Ali Road, Lahore\" (street-level, not the exact station). ~800 m from the PSO Girja Chowk record; may be a duplicate."
+  },
+  {
+    "name": "BYD / HUBCO Green charger - PSO Station E-11, Islamabad",
+    "operator": "HUBCO Green",
+    "address": "PSO station, E-11, Islamabad",
+    "city": "Islamabad",
+    "province": "Islamabad Capital Territory",
+    "lat": 33.694838,
+    "lng": 72.970143,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://propakistani.pk/2025/05/16/another-byd-ev-charging-station-goes-live-in-islamabad-find-out-the-location/"
+    ],
+    "notes": "Named as a BYD charging location by ProPakistani (May 2025) but absent from the current BYD official locator. Coordinate is E-11/1 Markaz (Photon geocode), not the exact PSO station."
+  },
+  {
+    "name": "BYD charger - DHA Phase 6 (near Sea View), Karachi",
+    "operator": "BYD (Mega Motor Company)",
+    "address": "DHA Phase 6, near Sea View, Karachi",
+    "city": "Karachi",
+    "province": "Sindh",
+    "lat": 24.789006,
+    "lng": 67.049377,
+    "coord_source": "approximate",
+    "connectors": [
+      {
+        "type": "CCS2",
+        "power_kw": null,
+        "count": null
+      }
+    ],
+    "status": "unknown",
+    "hours": null,
+    "source_urls": [
+      "https://propakistani.pk/2025/05/16/another-byd-ev-charging-station-goes-live-in-islamabad-find-out-the-location/"
+    ],
+    "notes": "Named as a BYD charging location by ProPakistani (May 2025) without an exact address; not on the current BYD official locator. Neighbourhood-level coordinate (Sea View area, DHA Phase 6)."
+  },
+  {
+    "name": "Islamabad International Airport EV charging station (planned)",
+    "operator": "Pakistan Airports Authority (lease tender)",
+    "address": "Plot No. F-180 C, Islamabad International Airport",
+    "city": "Islamabad",
+    "province": "Punjab",
+    "lat": 33.556478,
+    "lng": 72.834041,
+    "coord_source": "approximate",
+    "connectors": [],
+    "status": "planned",
+    "hours": null,
+    "source_urls": [
+      "https://propakistani.pk/2026/01/03/islamabad-international-airport-is-getting-a-major-new-upgrade/amp/"
+    ],
+    "notes": "PAA auctioned 30-year lease rights (Jan 2026) for a petrol pump plus EV charging station at the airport; no confirmation of installation found. Coordinate is the airport (Photon geocode), not the plot."
+  }
+]

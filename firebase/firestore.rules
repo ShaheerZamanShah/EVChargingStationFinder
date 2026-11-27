@@ -1,0 +1,29 @@
+rules_version = '2';
+// Volt community chargers. Replace OWNER_EMAIL with the owner account's
+// email (create it in Firebase Console -> Authentication -> Users), then
+// deploy with:  firebase deploy --only firestore:rules
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isOwner() {
+      return request.auth != null && request.auth.token.email == 'OWNER_EMAIL';
+    }
+
+    // Published chargers: everyone can read, only the owner writes.
+    match /chargers/{id} {
+      allow read: if true;
+      allow write: if isOwner();
+    }
+
+    // User submissions: any signed-in (incl. anonymous) user may create a
+    // pending one for themselves; they can read their own; the owner reviews.
+    match /submissions/{id} {
+      allow create: if request.auth != null
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.status == 'pending'
+        && request.resource.data.data is string
+        && request.resource.data.data.size() < 20000;
+      allow read: if isOwner() || (request.auth != null && resource.data.uid == request.auth.uid);
+      allow update, delete: if isOwner();
+    }
+  }
+}

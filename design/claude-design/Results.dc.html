@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chargers in range</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#3CF2A0}a:hover{color:#7DF7C0}
+button{font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #0A0E13; font-family: Inter, system-ui, sans-serif; color: #F3F6F9;">
+
+  <svg width="390" height="844" viewBox="0 0 390 844" style="position: absolute; left: 0; top: 0;" aria-hidden="true">
+    <rect width="390" height="844" fill="#0D1218"></rect>
+    <path d="M-20 600 C 80 570, 140 630, 230 590 S 380 550, 420 580 L420 690 C 330 680, 250 710, 160 690 S 20 680,-20 710 Z" fill="#0B1824"></path>
+    <rect x="250" y="140" width="110" height="90" rx="16" fill="#0F1D17"></rect>
+    <rect x="24" y="360" width="84" height="110" rx="16" fill="#0F1D17"></rect>
+    <g stroke="#161E28" stroke-width="5" fill="none"><path d="M0 110 H390 M0 250 H390 M0 460 H390 M64 0 V844 M196 0 V844 M318 0 V844 M0 180 H390 M0 400 H390"></path></g>
+    <g stroke="#1F2833" stroke-width="9" fill="none" stroke-linecap="round"><path d="M-10 320 C 100 310, 200 350, 400 290"></path><path d="M130 -10 C 140 200, 110 400, 150 860"></path></g>
+    <g stroke="#283443" stroke-width="13" fill="none" stroke-linecap="round"><path d="M-10 530 C 120 510, 260 460, 400 410"></path><path d="M250 -10 C 240 200, 290 400, 260 860"></path></g>
+    <circle cx="182" cy="330" r="150" fill="rgba(60,242,160,0.07)" stroke="#3CF2A0" stroke-width="2" stroke-dasharray="8 8"></circle>
+  </svg>
+
+  <!-- user -->
+  <div style="position: absolute; left: 164px; top: 312px; width: 36px; height: 36px; border-radius: 50%; background: rgba(90,169,255,0.2); display: flex; align-items: center; justify-content: center;">
+    <div style="width: 16px; height: 16px; border-radius: 50%; background: #5AA9FF; border: 3px solid #F3F6F9;"></div>
+  </div>
+
+  <!-- reachable pins -->
+  <div style="position: absolute; left: 240px; top: 222px; display: flex; align-items: center; gap: 4px; padding: 7px 11px 7px 8px; border-radius: 999px; background: #3CF2A0; color: #04130C; font: 700 12px 'Space Grotesk', sans-serif; box-shadow: 0 0 0 6px rgba(60,242,160,0.22), 0 10px 26px rgba(60,242,160,0.4);">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="#04130C" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"></path></svg>1
+  </div>
+  <div style="position: absolute; left: 76px; top: 248px; display: flex; align-items: center; gap: 4px; padding: 6px 10px 6px 7px; border-radius: 999px; background: #121820; border: 1.5px solid #3CF2A0; color: #3CF2A0; font: 700 12px 'Space Grotesk', sans-serif; box-shadow: 0 8px 20px rgba(0,0,0,0.5);">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="#3CF2A0" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"></path></svg>2
+  </div>
+  <div style="position: absolute; left: 210px; top: 392px; display: flex; align-items: center; gap: 4px; padding: 6px 10px 6px 7px; border-radius: 999px; background: #121820; border: 1.5px solid #3CF2A0; color: #3CF2A0; font: 700 12px 'Space Grotesk', sans-serif; box-shadow: 0 8px 20px rgba(0,0,0,0.5);">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="#3CF2A0" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"></path></svg>3
+  </div>
+  <div style="position: absolute; left: 112px; top: 420px; display: flex; align-items: center; gap: 4px; padding: 6px 10px 6px 7px; border-radius: 999px; background: #121820; border: 1.5px solid #3CF2A0; color: #3CF2A0; font: 700 12px 'Space Grotesk', sans-serif; box-shadow: 0 8px 20px rgba(0,0,0,0.5);">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="#3CF2A0" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"></path></svg>4
+  </div>
+  <!-- out of range -->
+  <div style="position: absolute; left: 20px; top: 150px; width: 30px; height: 30px; border-radius: 50%; background: #19212B; border: 1.5px solid #3A4656; display: flex; align-items: center; justify-content: center;"><svg width="12" height="12" viewBox="0 0 24 24" fill="#6B7787" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"></path></svg></div>
+  <div style="position: absolute; left: 344px; top: 120px; width: 30px; height: 30px; border-radius: 50%; background: #19212B; border: 1.5px solid #3A4656; display: flex; align-items: center; justify-content: center;"><svg width="12" height="12" viewBox="0 0 24 24" fill="#6B7787" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"></path></svg></div>
+  <div style="position: absolute; left: 350px; top: 470px; width: 30px; height: 30px; border-radius: 50%; background: #19212B; border: 1.5px solid #3A4656; display: flex; align-items: center; justify-content: center;"><svg width="12" height="12" viewBox="0 0 24 24" fill="#6B7787" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"></path></svg></div>
+
+  <!-- range header -->
+  <div style="position: absolute; left: 16px; right: 16px; top: 54px; display: flex; align-items: center; gap: 12px; padding: 10px 10px 10px 14px; border-radius: 20px; background: rgba(18,24,32,0.92); border: 1px solid rgba(255,255,255,0.08); box-shadow: 0 10px 30px rgba(0,0,0,0.45);">
+    <a href="Main.dc.html" aria-label="Back to map" style="width: 40px; height: 40px; border-radius: 12px; background: #19212B; display: flex; align-items: center; justify-content: center;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F3F6F9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>
+    </a>
+    <div style="flex-grow: 1; display: flex; flex-direction: column; gap: 2px;">
+      <span style="font: 600 15px Inter, sans-serif;">9 chargers in reach</span>
+      <span style="font: 500 12px Inter, sans-serif; color: #A3AEBB;">87 km range · 10% reserve kept</span>
+    </div>
+    <a href="Range.dc.html" style="height: 40px; padding: 0 14px; border-radius: 12px; background: rgba(60,242,160,0.14); color: #3CF2A0; text-decoration: none; display: flex; align-items: center; font: 600 13px Inter, sans-serif;">Edit</a>
+  </div>
+
+  <!-- sheet -->
+  <div style="position: absolute; left: 0; right: 0; top: 486px; bottom: 0; background: #121820; border-radius: 28px 28px 0 0; border-top: 1px solid rgba(255,255,255,0.07); box-shadow: 0 -20px 40px rgba(0,0,0,0.5); padding: 10px 16px 30px; display: flex; flex-direction: column; gap: 10px; box-sizing: border-box;">
+    <div style="width: 40px; height: 5px; border-radius: 3px; background: rgba(255,255,255,0.18); align-self: center;"></div>
+    <div style="display: flex; align-items: center; justify-content: space-between;">
+      <h2 style="margin: 0; font: 600 18px 'Space Grotesk', sans-serif;">Closest first</h2>
+      <div style="display: flex; gap: 6px;">
+        <button aria-pressed="true" style="height: 32px; padding: 0 12px; border-radius: 999px; border: 0; background: #F3F6F9; color: #0A0E13; font: 600 12px Inter, sans-serif;">Distance</button>
+        <button aria-pressed="false" style="height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.1); background: transparent; color: #F3F6F9; font: 500 12px Inter, sans-serif;">Power</button>
+      </div>
+    </div>
+
+    <a href="Charger.dc.html" style="display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 18px; background: rgba(60,242,160,0.08); border: 1.5px solid #3CF2A0; color: #F3F6F9; text-decoration: none;">
+      <span style="width: 36px; height: 36px; border-radius: 12px; background: #3CF2A0; color: #04130C; display: flex; align-items: center; justify-content: center; font: 700 15px 'Space Grotesk', sans-serif; flex-shrink: 0;">1</span>
+      <span style="flex-grow: 1; display: flex; flex-direction: column; gap: 3px; min-width: 0;">
+        <span style="font: 600 15px Inter, sans-serif;">Harbour Hub Supercharge</span>
+        <span style="font: 500 12px Inter, sans-serif; color: #A3AEBB;">12 Quay St · 350 kW CCS</span>
+        <span style="font: 500 12px Inter, sans-serif; color: #3CF2A0;">Arrive with ~83 km left</span>
+      </span>
+      <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 3px;">
+        <span style="font: 700 16px 'Space Grotesk', sans-serif;">4.1 km</span>
+        <span style="font: 500 12px Inter, sans-serif; color: #A3AEBB;">8 min</span>
+      </span>
+    </a>
+
+    <a href="Charger.dc.html" style="display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 18px; background: #19212B; border: 1px solid rgba(255,255,255,0.06); color: #F3F6F9; text-decoration: none;">
+      <span style="width: 36px; height: 36px; border-radius: 12px; background: rgba(60,242,160,0.14); color: #3CF2A0; display: flex; align-items: center; justify-content: center; font: 700 15px 'Space Grotesk', sans-serif; flex-shrink: 0;">2</span>
+      <span style="flex-grow: 1; display: flex; flex-direction: column; gap: 3px; min-width: 0;">
+        <span style="font: 600 15px Inter, sans-serif;">Northgate Library</span>
+        <span style="font: 500 12px Inter, sans-serif; color: #A3AEBB;">Park Rd · 22 kW Type 2</span>
+        <span style="font: 500 12px Inter, sans-serif; color: #3CF2A0;">Arrive with ~80 km left</span>
+      </span>
+      <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 3px;">
+        <span style="font: 700 16px 'Space Grotesk', sans-serif;">6.7 km</span>
+        <span style="font: 500 12px Inter, sans-serif; color: #A3AEBB;">13 min</span>
+      </span>
+    </a>
+
+    <a href="Charger.dc.html" style="display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 18px; background: #19212B; border: 1px solid rgba(255,255,255,0.06); color: #F3F6F9; text-decoration: none;">
+      <span style="width: 36px; height: 36px; border-radius: 12px; background: rgba(60,242,160,0.14); color: #3CF2A0; display: flex; align-items: center; justify-content: center; font: 700 15px 'Space Grotesk', sans-serif; flex-shrink: 0;">3</span>
+      <span style="flex-grow: 1; display: flex; flex-direction: column; gap: 3px; min-width: 0;">
+        <span style="font: 600 15px Inter, sans-serif;">Eastside Retail Park</span>
+        <span style="font: 500 12px Inter, sans-serif; color: #A3AEBB;">Mill Ln · 150 kW CCS</span>
+        <span style="font: 500 12px Inter, sans-serif; color: #3CF2A0;">Arrive with ~74 km left</span>
+      </span>
+      <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 3px;">
+        <span style="font: 700 16px 'Space Grotesk', sans-serif;">12.9 km</span>
+        <span style="font: 500 12px Inter, sans-serif; color: #A3AEBB;">17 min</span>
+      </span>
+    </a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
