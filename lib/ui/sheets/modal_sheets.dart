@@ -504,6 +504,13 @@ class _SavedSheetState extends State<SavedSheet> {
               ),
               const Divider(indent: 16, endIndent: 16),
               SwitchListTile(
+                value: s.filter.showHome,
+                onChanged: s.setShowHome,
+                title: Text('Show home chargers', style: VoltText.body(14.5, weight: FontWeight.w600)),
+                subtitle: Text('Chargers shared from private residences', style: VoltText.body(12.5, color: VoltColors.text2)),
+              ),
+              const Divider(indent: 16, endIndent: 16),
+              SwitchListTile(
                 value: s.reserve,
                 onChanged: s.setReserve,
                 title: Text('Keep 10% range reserve', style: VoltText.body(14.5, weight: FontWeight.w600)),

@@ -175,6 +175,7 @@ class AppState extends ChangeNotifier {
     await prefs.init();
     rangeKm = prefs.rangeKm ?? rangeKm;
     fullRangeKm = prefs.fullRangeKm ?? math.max(rangeKm, fullRangeKm);
+    filter = filter.copyWith(showHome: prefs.showHome);
     useMiles = prefs.useMiles;
     reserve = prefs.reserve;
     saved = prefs.saved;
@@ -427,6 +428,11 @@ class AppState extends ChangeNotifier {
   LatLngBounds _pad(LatLngBounds b, double f) {
     final dLat = (b.north - b.south) * f, dLng = (b.east - b.west) * f;
     return LatLngBounds(LatLng(b.south - dLat, b.west - dLng), LatLng(b.north + dLat, b.east + dLng));
+  }
+
+  void setShowHome(bool v) {
+    prefs.showHome = v;
+    setFilter(filter.copyWith(showHome: v));
   }
 
   void setFilter(ChargerFilter f) {

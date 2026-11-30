@@ -170,7 +170,7 @@ class NavigationPanel extends StatelessWidget {
                 const SizedBox(height: 12),
                 Text(s.tripNav ? 'Trip complete' : 'You\'ve arrived', style: VoltText.display(24, weight: FontWeight.w600)),
                 const SizedBox(height: 4),
-                Text(c.name, textAlign: TextAlign.center, style: VoltText.body(14, color: VoltColors.text2)),
+                Text(c.displayName, textAlign: TextAlign.center, style: VoltText.body(14, color: VoltColors.text2)),
                 const SizedBox(height: 18),
                 PrimaryButton(label: 'Done', icon: Icons.check_rounded, onTap: s.finishNavigation),
               ])
@@ -227,7 +227,7 @@ class NavigationPanel extends StatelessWidget {
                     const SizedBox(width: 12),
                     Expanded(
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        Text(c.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: VoltText.body(14, weight: FontWeight.w600)),
+                        Text(c.displayName, maxLines: 1, overflow: TextOverflow.ellipsis, style: VoltText.body(14, weight: FontWeight.w600)),
                         const SizedBox(height: 2),
                         Text(
                           nextStopM != null
@@ -295,14 +295,14 @@ class _StopArrival extends StatelessWidget {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text('Charging stop ${i + 1} of ${t.stops.length}', style: VoltText.body(12.5, weight: FontWeight.w600, color: VoltColors.volt)),
             const SizedBox(height: 2),
-            Text(st.charger.name, maxLines: 2, overflow: TextOverflow.ellipsis, style: VoltText.display(19, weight: FontWeight.w600)),
+            Text(st.charger.displayName, maxLines: 2, overflow: TextOverflow.ellipsis, style: VoltText.display(19, weight: FontWeight.w600)),
           ]),
         ),
       ]),
       const SizedBox(height: 12),
       Text(
         'Charge for about ${Fmt.duration(st.chargeMinutes * 60)} to reach ~${Fmt.rangeKm(st.departRangeKm, miles: s.useMiles)}, '
-        'then continue to ${last ? t.request.destinationName : t.stops[i + 1].charger.name}.',
+        'then continue to ${last ? t.request.destinationName : t.stops[i + 1].charger.displayName}.',
         style: VoltText.body(14, color: VoltColors.text2, weight: FontWeight.w400),
       ),
       const SizedBox(height: 16),

@@ -198,7 +198,7 @@ class _Timeline extends StatelessWidget {
       rows.add(_Node(
         number: i + 1,
         color: st.arriveRangeKm < 0 ? VoltColors.red : VoltColors.volt,
-        title: st.charger.name,
+        title: st.charger.displayName,
         subtitle: chargerSummary(st.charger),
         detail:
             'Arrive with ~${Fmt.rangeKm(st.arriveRangeKm.clamp(0, 9999), miles: miles)} · charge ~${Fmt.duration(st.chargeMinutes * 60)} to ${Fmt.rangeKm(st.departRangeKm, miles: miles)}'

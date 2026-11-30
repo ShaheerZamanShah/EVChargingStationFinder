@@ -96,6 +96,7 @@ class Charger {
     this.notes,
     this.sourceUrl,
     this.approximate = false,
+    this.home = false,
   });
 
   final String id;
@@ -117,6 +118,30 @@ class Charger {
   /// Location known only roughly (e.g. city-level from a press release).
   final bool approximate;
 
+  /// A charger at a private residence that the host shares with other
+  /// drivers. Shown discreetly: house icon, no house number in the address,
+  /// and never picked automatically as a trip stop.
+  final bool home;
+
+  /// Name safe to display. Home chargers are often listed under the host's
+  /// own name, so they're shown as "Home charger · <area>" instead.
+  String get displayName {
+    if (!home) return name;
+    final where = displayAddress!.replaceFirst('Residential area', '').replaceFirst(RegExp(r'^,\s*'), '');
+    return where.isEmpty ? 'Home charger' : 'Home charger · $where';
+  }
+
+  /// Address safe to display. For home chargers only the area is shown
+  /// ("Residential area, Vehari"): no house number, street or host name.
+  String? get displayAddress {
+    if (!home) return address;
+    var area = city;
+    if (area == null || area.trim().isEmpty) {
+      final parts = (address ?? '').split(',').map((p) => p.trim()).where((p) => p.isNotEmpty).toList();
+      area = parts.isEmpty ? null : parts.last;
+    }
+    return area == null ? 'Residential area' : 'Residential area, $area';
+  }
   double? get maxPowerKw {
     double? best;
     for (final c in connectors) {
@@ -143,7 +168,7 @@ class Charger {
     return h == '24/7' || h == '24 hours' || h == 'mo-su 00:00-24:00';
   }
 
-  Charger copyWith({String? id, ChargerOrigin? origin, ChargerStatus? status}) => Charger(
+  Charger copyWith({String? id, ChargerOrigin? origin, ChargerStatus? status, bool? home}) => Charger(
         id: id ?? this.id,
         name: name,
         position: position,
@@ -160,6 +185,7 @@ class Charger {
         notes: notes,
         sourceUrl: sourceUrl,
         approximate: approximate,
+        home: home ?? this.home,
       );
 
   Map<String, dynamic> toJson() => {
@@ -180,6 +206,7 @@ class Charger {
         'notes': notes,
         'url': sourceUrl,
         'approx': approximate,
+        if (home) 'home': true,
       };
 
   factory Charger.fromJson(Map<String, dynamic> j) => Charger(
@@ -201,6 +228,7 @@ class Charger {
         notes: j['notes'] as String?,
         sourceUrl: j['url'] as String?,
         approximate: j['approx'] as bool? ?? false,
+        home: j['home'] as bool? ?? false,
       );
 }
 
@@ -225,23 +253,34 @@ class RangeResult {
 }
 
 class ChargerFilter {
-  const ChargerFilter({this.fastOnly = false, this.plugs = const {}, this.open247 = false});
+  const ChargerFilter({this.fastOnly = false, this.plugs = const {}, this.open247 = false, this.showHome = true});
 
   final bool fastOnly;
   final Set<PlugType> plugs;
   final bool open247;
 
+  /// Whether home chargers appear at all (a preference, not a chip).
+  final bool showHome;
+
   bool get isEmpty => !fastOnly && plugs.isEmpty && !open247;
 
   bool matches(Charger c) {
+    if (!showHome && c.home) return false;
     if (fastOnly && !c.isFast) return false;
     if (open247 && !c.open247) return false;
     if (plugs.isNotEmpty && c.plugTypes.intersection(plugs).isEmpty) return false;
     return true;
   }
 
-  ChargerFilter copyWith({bool? fastOnly, Set<PlugType>? plugs, bool? open247}) =>
-      ChargerFilter(fastOnly: fastOnly ?? this.fastOnly, plugs: plugs ?? this.plugs, open247: open247 ?? this.open247);
+  ChargerFilter copyWith({bool? fastOnly, Set<PlugType>? plugs, bool? open247, bool? showHome}) => ChargerFilter(
+        fastOnly: fastOnly ?? this.fastOnly,
+        plugs: plugs ?? this.plugs,
+        open247: open247 ?? this.open247,
+        showHome: showHome ?? this.showHome,
+      );
+
+  /// Clears the quick-filter chips but keeps preferences.
+  ChargerFilter cleared() => ChargerFilter(showHome: showHome);
 }
 
 /// A user's charger submission awaiting (or after) owner review.

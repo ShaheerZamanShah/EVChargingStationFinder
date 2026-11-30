@@ -225,7 +225,8 @@ class TripPlanner {
     List<_Cand> within(double maxKm) {
       final out = <_Cand>[];
       for (final c in all) {
-        if (c.isPending || c.status == ChargerStatus.offline) continue;
+        // Home chargers need the host's say-so, so they're never auto-picked.
+        if (c.isPending || c.home || c.status == ChargerStatus.offline) continue;
         final p = c.position;
         if (p.latitude < south - pad || p.latitude > north + pad || p.longitude < west - pad || p.longitude > east + pad) continue;
         final snap = snapToPolyline(pts, cum, p);

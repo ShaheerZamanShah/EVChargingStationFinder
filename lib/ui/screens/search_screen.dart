@@ -99,10 +99,14 @@ class _SearchScreenState extends State<SearchScreen> {
     final chargerMatches = q.length < 2
         ? <Charger>[]
         : (s.allChargers
-                .where((c) =>
-                    c.name.toLowerCase().contains(q) ||
-                    (c.operator?.toLowerCase().contains(q) ?? false) ||
-                    (c.address?.toLowerCase().contains(q) ?? false))
+                .where((c) => s.filter.showHome || !c.home)
+                // Home chargers match only on what's shown (area), never on
+                // the host's name or street address.
+                .where((c) => c.home
+                    ? c.displayName.toLowerCase().contains(q)
+                    : c.name.toLowerCase().contains(q) ||
+                        (c.operator?.toLowerCase().contains(q) ?? false) ||
+                        (c.address?.toLowerCase().contains(q) ?? false))
                 .toList()
               ..sort((a, b) => s.user == null ? 0 : haversine(a.position, s.user!).compareTo(haversine(b.position, s.user!))))
             .take(5)

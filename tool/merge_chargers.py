@@ -125,6 +125,16 @@ NEGATIVE = re.compile(r"permanently closed|fake|no charger|not installed|not bee
 def load():
     recs = []
     for f in sorted(SRC.glob("*.json")):
+        if f.name == "home_chargers.json":
+            # Home-charger classification: "home" verdicts become (or tag)
+            # stations; other verdicts don't add anything.
+            for r in json.loads(f.read_text(encoding="utf-8")):
+                if (r.get("verdict") or "").lower() == "home":
+                    r.update({"_file": "gmaps_home", "_home": True, "status": "operational",
+                              "coord_source": "google_maps_link", "operator": None})
+                    r.setdefault("notes", r.get("evidence"))
+                    recs.append(r)
+            continue
         try:
             data = json.loads(f.read_text(encoding="utf-8"))
         except Exception as e:  # noqa: BLE001
@@ -207,6 +217,10 @@ def merge_group(g):
                     cur["p"] = p
                 if n and n > (cur["q"] or 0):
                     cur["q"] = n
+    # A generic 'Other' entry adds nothing once a source names the plug.
+    if any(k != "Other" for k in connectors):
+        connectors.pop("Other", None)
+    home = any(r.get("_home") or r.get("home") for r in g)
     ops = [norm_operator(r.get("operator")) for r in g]
     operator = next((o for o in ops if o), None)
     statuses = [(r.get("status") or "unknown").lower() for r in g]
@@ -237,6 +251,7 @@ def merge_group(g):
         "origin": "curated",
         "url": urls[0] if urls else None,
         "approx": not is_precise(best),
+        **({"home": True} if home else {}),
         "notes": notes,
         "_sources": len(g),
         "_files": sorted({r["_file"] for r in g}),
@@ -276,6 +291,7 @@ def main():
         "multi_source": sum(m["_sources"] > 1 for m in merged),
         "google_verified": sum(any(fn.startswith("gmaps") for fn in m["_files"]) for m in merged),
         "dropped_by_google": len(dropped),
+        "home_chargers": sum(1 for m in merged if m.get("home")),
     }
     by_op = {}
     for m in merged:

@@ -333,7 +333,7 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
       origin: u,
       originName: 'Your location',
       destination: c.position,
-      destinationName: c.name,
+      destinationName: c.displayName,
       startRangeKm: _s.rangeKm,
       fullRangeKm: _s.fullRangeKm,
       reserve: _s.reserve,
@@ -845,7 +845,7 @@ class _BrowseTopBar extends StatelessWidget {
             scrollDirection: Axis.horizontal,
             clipBehavior: Clip.none,
             children: [
-              _FilterChip(label: 'All', selected: f.isEmpty, onTap: () => s.setFilter(const ChargerFilter())),
+              _FilterChip(label: 'All', selected: f.isEmpty, onTap: () => s.setFilter(f.cleared())),
               _FilterChip(
                 label: 'Fast DC',
                 icon: Icons.bolt_rounded,

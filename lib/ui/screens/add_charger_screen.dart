@@ -66,6 +66,7 @@ class _AddChargerScreenState extends State<AddChargerScreen> {
   final Set<String> _plugs = {};
   int _points = 1;
   bool _open247 = false;
+  bool _home = false;
   bool _addressTouched = false;
   bool _locating = false;
   bool _saving = false;
@@ -149,7 +150,8 @@ class _AddChargerScreenState extends State<AddChargerScreen> {
       position: _center,
       address: _address.text.trim().isEmpty ? null : _address.text.trim(),
       city: _city,
-      operator: (op == null || op.isEmpty) ? null : op,
+      operator: _home ? null : ((op == null || op.isEmpty) ? null : op),
+      home: _home,
       connectors: connectors,
       capacity: _points,
       openingHours: _open247 ? '24/7' : null,
@@ -275,13 +277,27 @@ class _AddChargerScreenState extends State<AddChargerScreen> {
                   _Field(controller: _name, label: 'Station name', hint: 'e.g. PSO Kalma Chowk', required: true),
                   const SizedBox(height: 12),
                   _Field(controller: _address, label: 'Address', hint: 'Filled in from the pin', onChanged: (_) => _addressTouched = true),
+                  const SizedBox(height: 12),
+                  Container(
+                    decoration: BoxDecoration(color: VoltColors.surface2, borderRadius: BorderRadius.circular(14)),
+                    child: SwitchListTile(
+                      value: _home,
+                      onChanged: (v) => setState(() => _home = v),
+                      secondary: Icon(Icons.home_outlined, color: _home ? VoltColors.volt : VoltColors.text2),
+                      title: Text('Home charger', style: VoltText.body(14.5, weight: FontWeight.w600)),
+                      subtitle: Text(
+                        'A charger at a private residence. Shown discreetly, without the house number.',
+                        style: VoltText.body(12.5, color: VoltColors.text2, weight: FontWeight.w400),
+                      ),
+                    ),
+                  ),
                   const SizedBox(height: 18),
-                  const _Label('Operator'),
-                  Wrap(spacing: 8, runSpacing: 8, children: [
+                  if (!_home) const _Label('Operator'),
+                  if (!_home) Wrap(spacing: 8, runSpacing: 8, children: [
                     for (final op in [...kPkOperators, 'Other'])
                       _Chip(label: op, selected: _operator == op, onTap: () => setState(() => _operator = _operator == op ? null : op)),
                   ]),
-                  if (_operator == 'Other') ...[
+                  if (!_home && _operator == 'Other') ...[
                     const SizedBox(height: 10),
                     _Field(controller: _otherOperator, label: 'Operator name', hint: 'Company running the charger'),
                   ],

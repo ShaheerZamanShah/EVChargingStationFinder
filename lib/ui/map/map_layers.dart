@@ -291,7 +291,7 @@ class ChargerPin extends StatelessWidget {
           boxShadow: filled ? [BoxShadow(color: color.withValues(alpha: 0.28), spreadRadius: 4)] : null,
         ),
         child: Row(mainAxisSize: MainAxisSize.min, children: [
-          Icon(Icons.bolt_rounded, size: 17, color: fg),
+          Icon(charger.home ? Icons.home_rounded : Icons.bolt_rounded, size: charger.home ? 15 : 17, color: fg),
           if (text != null) Text(text, style: VoltText.display(13, color: fg)),
         ]),
       ),
@@ -302,7 +302,7 @@ class ChargerPin extends StatelessWidget {
       alignment: Alignment.bottomCenter,
       child: Semantics(
         button: true,
-        label: '${charger.name}${power != null ? ', ${Fmt.power(power)}' : ''}',
+        label: '${charger.displayName}${power != null ? ', ${Fmt.power(power)}' : ''}',
         excludeSemantics: true,
         child: GestureDetector(behavior: HitTestBehavior.opaque, onTap: onTap, child: pin),
       ),
@@ -366,7 +366,7 @@ class RangeMarkersLayer extends StatelessWidget {
             height: 28,
             child: Semantics(
               button: true,
-              label: '${c.name}, number ${i + 1} in reach',
+              label: '${c.displayName}, number ${i + 1} in reach',
               excludeSemantics: true,
               child: GestureDetector(
                 behavior: HitTestBehavior.opaque,

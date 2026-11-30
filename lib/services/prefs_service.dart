@@ -18,6 +18,9 @@ class PrefsService {
   bool get useMiles => _p?.getBool('useMiles') ?? false;
   set useMiles(bool v) => _p?.setBool('useMiles', v);
 
+  bool get showHome => _p?.getBool('showHome') ?? true;
+  set showHome(bool v) => _p?.setBool('showHome', v);
+
   bool get reserve => _p?.getBool('reserve') ?? true;
   set reserve(bool v) => _p?.setBool('reserve', v);
 

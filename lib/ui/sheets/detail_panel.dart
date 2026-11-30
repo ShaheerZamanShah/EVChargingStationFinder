@@ -49,10 +49,23 @@ class ChargerDetailPanel extends StatelessWidget {
                 ),
             ]),
             const SizedBox(height: 10),
-            Text(c.name, style: VoltText.display(24, weight: FontWeight.w600)),
+            Text(c.displayName, style: VoltText.display(24, weight: FontWeight.w600)),
+            if (c.home) ...[
+              const SizedBox(height: 6),
+              Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                const Padding(padding: EdgeInsets.only(top: 1), child: Icon(Icons.home_outlined, size: 16, color: VoltColors.text2)),
+                const SizedBox(width: 6),
+                Expanded(
+                  child: Text(
+                    'Hosted at a private residence. Please be considerate and arrange access with the host.',
+                    style: VoltText.body(12.5, color: VoltColors.text2, weight: FontWeight.w400),
+                  ),
+                ),
+              ]),
+            ],
             if (c.address != null) ...[
               const SizedBox(height: 4),
-              Text(c.address!, style: VoltText.body(14, color: VoltColors.text2, weight: FontWeight.w400)),
+              Text(c.displayAddress!, style: VoltText.body(14, color: VoltColors.text2, weight: FontWeight.w400)),
             ],
             const SizedBox(height: 16),
             Row(children: [

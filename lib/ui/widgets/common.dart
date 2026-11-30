@@ -239,7 +239,7 @@ class ChargerAvatar extends StatelessWidget {
       alignment: Alignment.center,
       child: label != null
           ? Text(label!, style: VoltText.display(size * 0.38, color: color))
-          : Icon(Icons.bolt_rounded, color: color, size: size * 0.52),
+          : Icon(charger.home ? Icons.home_rounded : Icons.bolt_rounded, color: color, size: size * (charger.home ? 0.46 : 0.52)),
     );
   }
 }

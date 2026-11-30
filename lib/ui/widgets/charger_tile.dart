@@ -44,7 +44,7 @@ class ChargerTile extends StatelessWidget {
   Widget build(BuildContext context) {
     return Semantics(
       button: true,
-      label: [charger.name, chargerSummary(charger), ?distance, ?duration, ?footnote].join(', '),
+      label: [charger.displayName, chargerSummary(charger), ?distance, ?duration, ?footnote].join(', '),
       excludeSemantics: true,
       child: Pressable(
         onTap: onTap,
@@ -73,10 +73,10 @@ class ChargerTile extends StatelessWidget {
             const SizedBox(width: 12),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(charger.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: VoltText.body(15, weight: FontWeight.w600)),
+                Text(charger.displayName, maxLines: 1, overflow: TextOverflow.ellipsis, style: VoltText.body(15, weight: FontWeight.w600)),
                 const SizedBox(height: 3),
                 Text(
-                  [if (charger.address != null) charger.address!, chargerSummary(charger)].join(' · '),
+                  (charger.home ? ['Private residence', chargerSummary(charger)] : [if (charger.address != null) charger.address!, chargerSummary(charger)]).join(' · '),
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: VoltText.body(12.5, color: VoltColors.text2),

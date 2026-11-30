@@ -100,6 +100,12 @@ void main() {
     expect(plan.arrivalRangeKm, greaterThanOrEqualTo(300 * 0.1));
   });
 
+  test('never picks a home charger as a trip stop', () async {
+    final home = dc('home-onroute', along(0.5), kw: 120).copyWith(home: true);
+    final plan = await planner.plan(req(200, 300), [home, dc('public', along(0.45))]);
+    expect(plan.stops.map((s) => s.charger.id), ['public']);
+  });
+
   test('warns when no charger is reachable', () async {
     final plan = await planner.plan(req(40, 300), [dc('far', along(0.8))]);
     expect(plan.warning, isNotNull);

@@ -1,0 +1,199 @@
+[
+ {
+  "name": "Din Mahar EV Charger",
+  "lat": 27.89377,
+  "lng": 69.75515,
+  "verdict": "home",
+  "source_urls": [
+   "https://saraicharge.com/chargers/daharki/din-mahar-ev-charger-04cd30/"
+  ],
+  "evidence": "Village location ~18 km outside Daharki; the Google listing at this pin is named after a person (no business name) and categorised as an EV charging station; Sarai lists a 7 kW Type 2 AC point with a per-kWh price and daytime hours. No driver reviews yet (Sarai: not yet confirmed). Low-moderate confidence.",
+  "connectors": [
+   {
+    "type": "Type 2",
+    "power_kw": 7,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "name": "Allah Nawaz EV Charger (BYD home wallbox, Khanpur)",
+  "lat": 28.6611433,
+  "lng": 70.6526495,
+  "verdict": "home",
+  "source_urls": [
+   "https://zvolta.com/ev-charging-stations/khanpur/allah-nawaz",
+   "https://www.google.com/maps/place/EV+Charging+station+BYD/@28.6611433,70.6526495,17z/data=!4m6!3m5!1s0x3939f7da9a3e78e3:0x1c8240360ac4b575!8m2!3d28.6611433!4d70.6526495"
+  ],
+  "evidence": "zVolta's 'Allah Nawaz' listing and Google's 'EV Charging station BYD' listing are the same spot (~25 m apart) in a residential colony (Taimoor Colony Phase 3). Owner photos show a BYD wall charger and the owner posted a per-kWh rate (Jun 2026); zVolta (checked Oct 2026) lists it as open to the public, 7 kW. No driver reviews.",
+  "connectors": [
+   {
+    "type": "Type 2",
+    "power_kw": 7,
+    "count": 1
+   }
+  ],
+  "city": "Khanpur"
+ },
+ {
+  "name": "DOHS Phase 1 EV Charger",
+  "lat": 24.9570582,
+  "lng": 67.1867401,
+  "verdict": "home",
+  "source_urls": [
+   "https://zvolta.com/ev-charging-stations/karachi/dohs-phase-1-ev-charger"
+  ],
+  "evidence": "zVolta lists the address as a numbered house on a residential street in DOHS Phase 1, Malir Cantt; 7 kW Type 2 at a listed per-kWh price; access marked 'guests or members only'; checked by zVolta Oct 2026.",
+  "connectors": [
+   {
+    "type": "Type 2",
+    "power_kw": 7,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "name": "Moon Charging Station",
+  "lat": 30.4312392,
+  "lng": 73.2879033,
+  "verdict": "public",
+  "source_urls": [
+   "https://zvolta.com/ev-charging-stations/pakpattan/moon-charging-station"
+  ],
+  "evidence": "Branded station run by a named operator ('Moon Charging Station'), near a chowk outside Malka Hans; zVolta marks it open to the public. No sign of a private residence. Not found on Google Maps.",
+  "connectors": [
+   {
+    "type": "Type 2",
+    "power_kw": 7,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "name": "Landmark III EV Charging",
+  "lat": 33.63886,
+  "lng": 72.98396,
+  "verdict": "public",
+  "source_urls": [
+   "https://saraicharge.com/chargers/islamabad/landmark-iii-ev-charging-fe9b38/"
+  ],
+  "evidence": "Located at a building (Sarai driver note: ask building reception) on NUST Service Road, H-13, with set opening hours and a per-kWh price — a building/commercial site, not a private house.",
+  "connectors": [
+   {
+    "type": "Type 2",
+    "power_kw": 22,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "name": "Sun Power Solar EV Charger",
+  "lat": 30.683863,
+  "lng": 73.0716554,
+  "verdict": "public",
+  "source_urls": [
+   "https://zvolta.com/ev-charging-stations/sahiwal/sun-power-solar-ev-charger"
+  ],
+  "evidence": "Run by a solar business (Sun Power Solar), open 24/7 to the public per zVolta. Note: same colony (Ganj Shakar Colony, Sahiwal) as the verified IQRA EV station — may be worth a duplicate check.",
+  "connectors": [
+   {
+    "type": "Type 2",
+    "power_kw": 22,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "name": "Urban Energy EV Charger",
+  "lat": 24.9304309,
+  "lng": 67.2036988,
+  "verdict": "public",
+  "source_urls": [
+   "https://zvolta.com/ev-charging-stations/karachi/urban-energy"
+  ],
+  "evidence": "Address is a shopping complex in Malir Cantt; zVolta marks it open to the public.",
+  "connectors": [
+   {
+    "type": "Type 2",
+    "power_kw": 7,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "name": "Brix EV Charging Station",
+  "lat": 31.420167,
+  "lng": 73.034749,
+  "verdict": "public",
+  "source_urls": [
+   "https://zvolta.com/ev-charging-stations/faisalabad/brix-ev-charging-station"
+  ],
+  "evidence": "Branded DC station (CCS2, 22 kW) with a waiting area, open 24/7 per zVolta — commercial, not residential.",
+  "connectors": [
+   {
+    "type": "CCS2",
+    "power_kw": 22,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "name": "BYD Khanpur (EV Charging station BYD)",
+  "lat": 28.6611433,
+  "lng": 70.6526495,
+  "verdict": "home",
+  "source_urls": [
+   "https://www.google.com/maps/place/EV+Charging+station+BYD/@28.6611433,70.6526495,17z/data=!4m6!3m5!1s0x3939f7da9a3e78e3:0x1c8240360ac4b575!8m2!3d28.6611433!4d70.6526495"
+  ],
+  "evidence": "Same site as 'Allah Nawaz EV Charger' above (duplicate — merge into one record). Residential colony; owner photos of a BYD wall charger and an owner post with a per-kWh rate.",
+  "connectors": [
+   {
+    "type": "Type 2",
+    "power_kw": 7,
+    "count": 1
+   }
+  ],
+  "city": "Khanpur"
+ },
+ {
+  "name": "EV charging station (House 761, Defence VIP Block, Vehari)",
+  "lat": 30.0554127,
+  "lng": 72.3727639,
+  "verdict": "home",
+  "source_urls": [
+   "https://www.google.com/maps/place/Ev+charging+station/@30.0554127,72.3727639,17z/data=!4m6!3m5!1s0x393cc170293ba5c1:0xa71046df8e483add!8m2!3d30.0554127!4d72.3727639"
+  ],
+  "evidence": "Listing at a house address in a residential block, listed as open 24 hours with a contact number; one review (2 months ago, with 3 photos) records a successful charge and praises the host. Moderate confidence (single review).",
+  "connectors": [],
+  "city": "Vehari",
+  "address": "Defence VIP Block, Vehari"
+ },
+ {
+  "name": "EV Charger 7 KW (Bahria Town Phase 8, Rawalpindi)",
+  "lat": 33.4833859,
+  "lng": 73.0758731,
+  "verdict": "insufficient",
+  "source_urls": [
+   "https://www.google.com/maps/place/EV+Charger+7+KW/@33.4833859,73.0758731,17z/data=!4m6!3m5!1s0x38df8d069696dedf:0x2bd8faa648c73193!8m2!3d33.4833859!4d73.0758731"
+  ],
+  "evidence": "Owner-created listing on a residential street in Sector M, Phase 8; its photo shows an installed wall-mounted 7 kW charger with breakers. No reviews yet, so low confidence that it is used by other drivers. [Not imported: low confidence - owner photo only, no driver reviews.]",
+  "connectors": [
+   {
+    "type": "Type 2",
+    "power_kw": 7,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "name": "NAFI baba Home (Multan)",
+  "lat": 30.2034434,
+  "lng": 71.4940154,
+  "verdict": "insufficient",
+  "source_urls": [
+   "https://www.google.com/maps/place/NAFI+baba+Home/@30.2034434,71.4940154,17z/data=!4m6!3m5!1s0x393b35fc174015ad:0x8cebf2c9dc00c2d2!8m2!3d30.2034434!4d71.4940154"
+  ],
+  "evidence": "A home in a residential colony tagged as an EV charging station, but only two ratings with no text, no photos, no phone or hours — no evidence a usable charger exists.",
+  "connectors": []
+ }
+]

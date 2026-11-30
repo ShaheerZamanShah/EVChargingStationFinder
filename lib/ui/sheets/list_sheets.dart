@@ -72,7 +72,7 @@ class NearbySheetContent extends StatelessWidget {
                     : 'Try removing a filter to see more stations.',
                 action: s.filter.isEmpty
                     ? null
-                    : SecondaryButton(label: 'Clear filters', onTap: () => s.setFilter(const ChargerFilter())),
+                    : SecondaryButton(label: 'Clear filters', onTap: () => s.setFilter(s.filter.cleared())),
               ),
             )
           else

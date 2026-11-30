@@ -337,9 +337,17 @@ class _SubmissionCardState extends State<_SubmissionCard> {
         ]),
         const SizedBox(height: 4),
         Text([if (c.operator != null) c.operator!, chargerSummary(c)].join(' · '), style: VoltText.body(13, color: VoltColors.text2)),
+        if (c.home) ...[
+          const SizedBox(height: 4),
+          Row(children: [
+            const Icon(Icons.home_outlined, size: 15, color: VoltColors.text2),
+            const SizedBox(width: 5),
+            Text('Home charger — address shown without house number', style: VoltText.body(12.5, color: VoltColors.text2)),
+          ]),
+        ],
         if (c.address != null) ...[
           const SizedBox(height: 2),
-          Text(c.address!, style: VoltText.body(13, color: VoltColors.text2)),
+          Text(c.displayAddress!, style: VoltText.body(13, color: VoltColors.text2)),
         ],
         Text('${c.position.latitude.toStringAsFixed(5)}, ${c.position.longitude.toStringAsFixed(5)}',
             style: VoltText.body(12, color: VoltColors.text3)),
