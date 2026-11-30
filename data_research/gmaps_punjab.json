@@ -273,6 +273,355 @@
    "gmaps_rating": 4.0,
    "gmaps_reviews": 11,
    "evidence": "reviews"
+  },
+  {
+   "name": "BMW Destination Charging Station (Kabirwala, Khanewal–Kabirwala Rd)",
+   "operator": "BMW Destination",
+   "address": "Khanewal-Kabirwala Rd, Kabirwala",
+   "city": "Kabirwala (Khanewal)",
+   "province": "Punjab",
+   "lat": 30.396,
+   "lng": 71.86771,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Type 2",
+     "power_kw": null,
+     "count": 1
+    }
+   ],
+   "status": "operational",
+   "hours": "24 hours",
+   "source_urls": [
+    "https://maps.google.com/?cid=5233084221127885286"
+   ],
+   "notes": "4.2★, 5 reviews; two recent reviews (2 weeks, 2 months) report a successful charge and the charger being easy to find (one with video); one older review a year ago said no station. Moderate confidence; AC Type 2 assumed (BMW Destination).",
+   "gmaps_rating": 4.2,
+   "gmaps_reviews": 5,
+   "evidence": "reviews"
+  },
+  {
+   "name": "EV Charging Station, Puma Petrol Pump (Muzaffargarh)",
+   "operator": "Puma",
+   "address": "Puma Petrol Pump, near Hashir Mills, Muzaffargarh",
+   "city": "Muzaffargarh",
+   "province": "Punjab",
+   "lat": 30.0948335,
+   "lng": 71.1953369,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Other",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": "24 hours",
+   "source_urls": [
+    "https://maps.google.com/?cid=1625707968320849849"
+   ],
+   "notes": "No reviews yet, but 6 photos (Aug 2026) from two contributors show a wall-mounted charger and an EV plugged in at the Puma forecourt. Moderate confidence; power/connector unknown.",
+   "gmaps_rating": null,
+   "gmaps_reviews": 0,
+   "evidence": "photos"
+  },
+  {
+   "name": "EV Charging Station, Sunny Star Filling Station (Jinnah Rd, Gujranwala)",
+   "operator": "Sunny Star (Attock dealer)",
+   "address": "Sunny Star Filling Station, Jinnah Rd, near Sialkot Bypass, Allah Rakha Town, Gujranwala",
+   "city": "Gujranwala",
+   "province": "Punjab",
+   "lat": 32.1796639,
+   "lng": 74.2260219,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CCS2",
+     "power_kw": 80,
+     "count": 1
+    },
+    {
+     "type": "GB/T DC",
+     "power_kw": 80,
+     "count": 1
+    }
+   ],
+   "status": "operational",
+   "hours": "24 hours",
+   "source_urls": [
+    "https://maps.google.com/?cid=5672007784340145834",
+    "https://maps.google.com/?cid=5231433893309592882"
+   ],
+   "notes": "Two listings for the same site (4.4★/19 reviews, 21 photos; 4.7★/14 reviews, 8 photos). Many reviews describe successful DC charging: 80 kW charger with CCS2 and GB/T, ~73 kW peak, Rs 120-125/unit, 24/7; one working nozzle so queues happen.",
+   "gmaps_rating": 4.4,
+   "gmaps_reviews": 33,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "BMW Destination Charging Station (Hascol, GT Road Kamoke)",
+   "operator": "BMW Destination",
+   "address": "Hascol Petrol Pump, Main Grand Trunk Rd, Pak Town, Kamoke",
+   "city": "Kamoke",
+   "province": "Punjab",
+   "lat": 31.99009,
+   "lng": 74.22022,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Type 2",
+     "power_kw": null,
+     "count": 1
+    }
+   ],
+   "status": "operational",
+   "hours": "24 hours",
+   "source_urls": [
+    "https://maps.google.com/?cid=8688813540708691818"
+   ],
+   "notes": "2.8★, 6 reviews; recent reviews (3 weeks, 3 months) report a successful charge and the charger easy to find; a review a year ago reported unable to charge. Moderate confidence; AC Type 2 assumed.",
+   "gmaps_rating": 2.8,
+   "gmaps_reviews": 6,
+   "evidence": "reviews"
+  },
+  {
+   "name": "BMW Destination Charging Station (Wazirabad Rd, Sialkot)",
+   "operator": "BMW Destination",
+   "address": "Wazirabad Rd, Mundair Kothe, Sialkot",
+   "city": "Sialkot",
+   "province": "Punjab",
+   "lat": 32.47827,
+   "lng": 74.39992,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Type 2",
+     "power_kw": 7,
+     "count": 1
+    }
+   ],
+   "status": "operational",
+   "hours": "24 hours",
+   "source_urls": [
+    "https://maps.google.com/?cid=15705070486684393936"
+   ],
+   "notes": "3.1★, 9 reviews, 2 photos; reviews (2 weeks, 10 months ago) describe a slow ~7 kW AC charger that works (successful charge) but is expensive — emergency use only.",
+   "gmaps_rating": 3.1,
+   "gmaps_reviews": 9,
+   "evidence": "reviews"
+  },
+  {
+   "name": "PSO Fuel Pump and EV Station (Khursheed Akbar), Sambrial",
+   "operator": "PSO",
+   "address": "Sialkot - Wazirabad Dual Carriageway, Sambrial",
+   "city": "Sambrial (Sialkot)",
+   "province": "Punjab",
+   "lat": 32.4750935,
+   "lng": 74.3221583,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CCS2",
+     "power_kw": 160,
+     "count": 2
+    },
+    {
+     "type": "Type 2",
+     "power_kw": null,
+     "count": 2
+    }
+   ],
+   "status": "operational",
+   "hours": "24 hours",
+   "source_urls": [
+    "https://maps.google.com/?cid=9759235489750867032"
+   ],
+   "notes": "3.7★, 101 reviews, 65 photos; recent reviews describe a 160 kW DC unit with two CCS2 and two AC ports, Rs 125/kWh, ~20 min top-ups; owner post (Sep 2026) confirms 24/7 DC fast charging.",
+   "gmaps_rating": 3.7,
+   "gmaps_reviews": 101,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "EV Charging Station, Hyundai Gujrat (Gujrat Bypass)",
+   "operator": "Hyundai Nishat dealership",
+   "address": "Hyundai Gujrat, Gujrat Bypass, opposite Murarian Shareef, Gujrat",
+   "city": "Gujrat",
+   "province": "Punjab",
+   "lat": 32.5740719,
+   "lng": 74.0425464,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CCS2",
+     "power_kw": null,
+     "count": 1
+    }
+   ],
+   "status": "operational",
+   "hours": "Dealership hours (opens 9 AM; closed Sundays per reviews)",
+   "source_urls": [
+    "https://maps.google.com/?cid=6082857012974884451"
+   ],
+   "notes": "5.0★, 12 reviews, 10 photos; reviews (3 weeks to 7 months ago) describe quick fast-charging sessions at Rs 120/unit with a family waiting area. CCS2 assumed; not 24/7.",
+   "gmaps_rating": 5.0,
+   "gmaps_reviews": 12,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "EV Charging Station, Chak Pirana (Kharian)",
+   "operator": null,
+   "address": "Chak Pirana, Kharian",
+   "city": "Kharian",
+   "province": "Punjab",
+   "lat": 32.7500659,
+   "lng": 73.9142343,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CCS2",
+     "power_kw": 50,
+     "count": 1
+    }
+   ],
+   "status": "operational",
+   "hours": "Opens 9 AM (not 24/7)",
+   "source_urls": [
+    "https://maps.google.com/?cid=5837771705872744154"
+   ],
+   "notes": "5.0★, 2 reviews, 3 photos; a review describes 50 kW fast charging and an Aug 2026 photo shows an EV plugged into a pedestal charger under a canopy. Moderate confidence; CCS2 assumed.",
+   "gmaps_rating": 5.0,
+   "gmaps_reviews": 2,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "Khan G EV Station (Khan G Filling Station, GT Road, Attock)",
+   "operator": "Khan G Filling Station",
+   "address": "Khan G Filling Station, near Kanta, GT Road, Mullan Mansoor, Attock",
+   "city": "Attock",
+   "province": "Punjab",
+   "lat": 33.8974294,
+   "lng": 72.2735318,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Other",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://maps.google.com/?cid=7688158826750655735"
+   ],
+   "notes": "5.0★ from 1 review (no text); 7 photos (Aug 2026) show an EV parked in a green EV bay with wall-mounted charger units. Moderate confidence; power/connector unknown.",
+   "gmaps_rating": 5.0,
+   "gmaps_reviews": 1,
+   "evidence": "photos"
+  },
+  {
+   "name": "Skyline EV Charging Station (Skyline Tower, Sargodha)",
+   "operator": "Skyline",
+   "address": "Skyline Tower / Skyline Hotel, Faisalabad Rd, Ghani Park, Sargodha",
+   "city": "Sargodha",
+   "province": "Punjab",
+   "lat": 32.0525289,
+   "lng": 72.7039927,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Other",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": "24 hours",
+   "source_urls": [
+    "https://maps.google.com/?cid=17162687239561655485"
+   ],
+   "notes": "5.0★, 2 reviews, 3 photos; both reviews (3 weeks and 1 month ago) record a successful charge. Moderate confidence; connector/power unknown.",
+   "gmaps_rating": 5.0,
+   "gmaps_reviews": 2,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "IQRA EV Charge Service Station (Ganj Shakar Colony, Sahiwal)",
+   "operator": "IQRA EV",
+   "address": "Main Market Ganj Shakar Colony 89/6R, Mohammad Pur Rd, Sahiwal",
+   "city": "Sahiwal",
+   "province": "Punjab",
+   "lat": 30.6840238,
+   "lng": 73.083974,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Type 2",
+     "power_kw": 22,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": "24 hours",
+   "source_urls": [
+    "https://maps.google.com/?cid=13199214021221539858"
+   ],
+   "notes": "4.2★, 5 reviews, 11 photos; two reviews 2 weeks ago record a successful charge (one tags Type 2); photos show wall-mounted AC chargers and an EV charging; signage says 22 kW. One review a week ago says the pin is wrong, so the exact spot may be off. Moderate confidence.",
+   "gmaps_rating": 4.2,
+   "gmaps_reviews": 5,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "Flash Charging Station (New Model Town, Dera Ghazi Khan)",
+   "operator": "Flash Charging Network",
+   "address": "Block 61, New Model Town, Dera Ghazi Khan",
+   "city": "Dera Ghazi Khan",
+   "province": "Punjab",
+   "lat": 30.0616283,
+   "lng": 70.6487706,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CCS2",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": "24 hours",
+   "source_urls": [
+    "https://maps.google.com/?cid=14356885355158375463"
+   ],
+   "notes": "4.4★, 5 reviews; two Local Guide reviews 5 months ago record a successful charge (CCS and Tesla tags, no wait, very easy to find, cooperative staff); one rating 10 months ago reported a broken connector. Listing links flashchargingnetwork.com. No charger photos; moderate confidence.",
+   "gmaps_rating": 4.4,
+   "gmaps_reviews": 5,
+   "evidence": "reviews"
+  },
+  {
+   "name": "Thal Electric Charging Station (Chowk Azam, Layyah)",
+   "operator": "Thal Electric",
+   "address": "Chak 341 Road, 4 km Fatehpur Road, Chowk Azam",
+   "city": "Chowk Azam (Layyah)",
+   "province": "Punjab",
+   "lat": 30.9878304,
+   "lng": 71.2165218,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Other",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": "24 hours",
+   "source_urls": [
+    "https://maps.google.com/?cid=18026628947596248828"
+   ],
+   "notes": "3.4★, 5 reviews, 9 photos; four reviews from 2 weeks to 2 months ago record a successful charge (short or no wait) and one describes it as a useful stop on the Mianwali–Multan route. Connector/power unknown.",
+   "gmaps_rating": 3.4,
+   "gmaps_reviews": 5,
+   "evidence": "reviews"
   }
  ],
  "rejected": [
@@ -408,6 +757,339 @@
    "lng": 69.345116,
    "source_urls": [],
    "reason": "Pin falls in Balochistan, far from any Indigost site; appears to be a misplaced duplicate of Indigost Sial (M-2)."
+  },
+  {
+   "name": "Electric Vehicle Charging Station (Motorway)",
+   "lat": 30.5614522,
+   "lng": 72.0808679,
+   "source_urls": [
+    "https://maps.google.com/?cid=912228170883448834"
+   ],
+   "reason": "Duplicate of the Abdul Hakeem M-4 exit charger (4.4★, 21 reviews; already verified in gmaps_sindh_motorways.json)"
+  },
+  {
+   "name": "EV charging, Adda Wijhainwala",
+   "lat": 30.1804737,
+   "lng": 72.2186049,
+   "source_urls": [
+    "https://maps.google.com/?cid=7262692961616319403"
+   ],
+   "reason": "Reviews say no charger (a village adda mis-tagged as an EV station; a month-old review says there is no charger of any type)"
+  },
+  {
+   "name": "House 761 (EV charging)",
+   "lat": 30.0554127,
+   "lng": 72.3727639,
+   "source_urls": [
+    "https://maps.google.com/?cid=12038199729940085469"
+   ],
+   "reason": "Private house listing (House 761, Defence VIP Block, Vehari) with a single review; not a confirmed public charger"
+  },
+  {
+   "name": "BMW Destination (GT Road)",
+   "lat": 32.1037503,
+   "lng": 74.1866334,
+   "source_urls": [
+    "https://maps.google.com/?cid=1036818218252473307"
+   ],
+   "reason": "Reviews say no charger at this spot (2.3★, 15 reviews; reviews 2 weeks and 4 months ago report no such place / unable to charge)"
+  },
+  {
+   "name": "Sunny Star EV",
+   "lat": 32.1799822,
+   "lng": 74.2259745,
+   "source_urls": [
+    "https://maps.google.com/?cid=5231433893309592882"
+   ],
+   "reason": "Duplicate of the Jinnah Rd / Sunny Star EV charging listing ~35 m away (same 80 kW site; merged into that record)"
+  },
+  {
+   "name": "BMW Destination",
+   "lat": 32.2911806,
+   "lng": 74.3043904,
+   "source_urls": [
+    "https://maps.google.com/?cid=752783768045450158"
+   ],
+   "reason": "Reviews say it doesn't exist (7-month-old review from a Local Guide); other reviews are one-line or video-only — insufficient evidence"
+  },
+  {
+   "name": "BMW Destination (Mudassar)",
+   "lat": 32.53658,
+   "lng": 74.53579,
+   "source_urls": [
+    "https://maps.google.com/?cid=1322206529897706601"
+   ],
+   "reason": "Reviews say fake / no charger (9-month-old review: no charging station, empty plot); other reviews have no text"
+  },
+  {
+   "name": "BMW Destination",
+   "lat": 32.52052,
+   "lng": 74.07532,
+   "source_urls": [
+    "https://maps.google.com/?cid=9496550442114487891"
+   ],
+   "reason": "No reviews or photos showing a charger: only 2 ratings (one just tagging 'CCS', one with no text) — insufficient evidence"
+  },
+  {
+   "name": "BMW Destination (Lalamusa)",
+   "lat": 32.71619,
+   "lng": 73.94151,
+   "source_urls": [
+    "https://maps.google.com/?cid=15736744090456631543"
+   ],
+   "reason": "Reviews say no working charger / not in service (1.0★, 10 reviews; latest 2 weeks ago)"
+  },
+  {
+   "name": "BMW Destination (Kharian)",
+   "lat": 32.81253,
+   "lng": 73.86245,
+   "source_urls": [
+    "https://maps.google.com/?cid=14756880157326755775"
+   ],
+   "reason": "Reviews say no charging machine / not in service (2.8★, 9 reviews, 3-5 months ago)"
+  },
+  {
+   "name": "EV charging Adda (10 kW x10)",
+   "lat": 32.4400304,
+   "lng": 73.6813797,
+   "source_urls": [
+    "https://maps.google.com/?cid=3007992359407902500"
+   ],
+   "reason": "No reviews and no photos: only 3 ratings without text (the '10 kW x10' came from the search card only)"
+  },
+  {
+   "name": "EV charging, Bhera south",
+   "lat": 32.454522,
+   "lng": 72.8881295,
+   "source_urls": [
+    "https://maps.google.com/?cid=3228862755224668008"
+   ],
+   "reason": "Duplicate of 'Electric Vehicle Charging Station (Bhera South Bound)' already verified in gmaps_sindh_motorways.json (same pin; 2×90 kW)"
+  },
+  {
+   "name": "A-Charge Bhera south",
+   "lat": 32.4553234,
+   "lng": 72.888051,
+   "source_urls": [
+    "https://maps.google.com/?cid=11894333158981225121"
+   ],
+   "reason": "Duplicate of 'A-Charge Charging Station (Bhera South Bound)' already verified in gmaps_sindh_motorways.json (same pin)"
+  },
+  {
+   "name": "Go Green Sukheki",
+   "lat": 32.8698329,
+   "lng": 72.6522358,
+   "source_urls": [
+    "https://maps.google.com/?cid=8500322852383011213"
+   ],
+   "reason": "Already checked in gmaps_sindh_motorways.json: insufficient evidence (one rating, no text, no photos; pin near Kallar Kahar, not Sukheki)"
+  },
+  {
+   "name": "EVCS Sukheki Rest Area",
+   "lat": 31.909674,
+   "lng": 73.5696203,
+   "source_urls": [
+    "https://maps.google.com/?cid=11406797396512420576"
+   ],
+   "reason": "Already checked in gmaps_sindh_motorways.json: insufficient evidence (2 ratings, no text describing charging, no charger photos)"
+  },
+  {
+   "name": "Indigost Sial",
+   "lat": 31.9684194,
+   "lng": 73.1117887,
+   "source_urls": [
+    "https://maps.google.com/?cid=5158866383606146636"
+   ],
+   "reason": "Duplicate of 'Indigost EV Charger – Sial Service Area North' already verified in gmaps_sindh_motorways.json (same pin)"
+  },
+  {
+   "name": "Plug Point Sial South",
+   "lat": 31.9705851,
+   "lng": 73.1145984,
+   "source_urls": [
+    "https://maps.google.com/?cid=583064623429673074"
+   ],
+   "reason": "Duplicate of 'Plug Point (Sial South Bound)' already verified in gmaps_sindh_motorways.json (same pin)"
+  },
+  {
+   "name": "BMW Destination (Pindi Bhattian)",
+   "lat": 31.9268,
+   "lng": 73.28204,
+   "source_urls": [
+    "https://maps.google.com/?cid=6267059616043752121"
+   ],
+   "reason": "Already checked in gmaps_sindh_motorways.json: review says the charger does not exist (fake listing)"
+  },
+  {
+   "name": "BMW Destination (Taxila)",
+   "lat": 33.75032,
+   "lng": 72.76381,
+   "source_urls": [
+    "https://maps.google.com/?cid=15983281330079628376"
+   ],
+   "reason": "Already checked in gmaps_sindh_motorways.json: insufficient evidence (4 ratings, no charging text, no charger photos)"
+  },
+  {
+   "name": "BMW Destination (Harappa toll)",
+   "lat": 30.5754328,
+   "lng": 72.8257745,
+   "source_urls": [
+    "https://maps.google.com/?cid=17615654139478076237"
+   ],
+   "reason": "Already checked in gmaps_sindh_motorways.json: review says the charging station doesn't exist (fake location)"
+  },
+  {
+   "name": "BMW Destination (N-5)",
+   "lat": 28.48633,
+   "lng": 70.23306,
+   "source_urls": [
+    "https://maps.google.com/?cid=4023747600620640110"
+   ],
+   "reason": "Already checked in gmaps_sindh_motorways.json: review says there is no charging point (no charger)"
+  },
+  {
+   "name": "BMW Destination (Sadiqabad)",
+   "lat": 28.29735,
+   "lng": 70.08956,
+   "source_urls": [
+    "https://maps.google.com/?cid=17994409647675507510"
+   ],
+   "reason": "Already checked in gmaps_sindh_motorways.json: insufficient evidence (one rating, no text, no photos)"
+  },
+  {
+   "name": "ACharge (Bhera)",
+   "lat": 32.4537296,
+   "lng": 72.8858765,
+   "source_urls": [
+    "https://maps.google.com/?cid=16732256178742547720"
+   ],
+   "reason": "Duplicate of 'A-Charge by Dewan Motors – Bhera Service Area (M-2)' verified in gmaps_islamabad.json (~95 m); reviews also report it often unattended/closed"
+  },
+  {
+   "name": "BMW Destination",
+   "lat": 31.5913614,
+   "lng": 73.6852199,
+   "source_urls": [
+    "https://maps.google.com/?cid=5389373563646924411"
+   ],
+   "reason": "Review says fake / no charger at this point"
+  },
+  {
+   "name": "BMW Destination",
+   "lat": 31.7202876,
+   "lng": 72.9771969,
+   "source_urls": [
+    "https://maps.google.com/?cid=17748213234284949996"
+   ],
+   "reason": "Insufficient evidence: 2 structured ratings 8+ months old, no text, no photos"
+  },
+  {
+   "name": "BMW Destination (Attock)",
+   "lat": 33.8663096,
+   "lng": 72.4379791,
+   "source_urls": [
+    "https://maps.google.com/?cid=7596225039700322640"
+   ],
+   "reason": "Reviews say fake / no charging station (Kamra Kalan, GT Rd; 3.4★, 8 reviews)"
+  },
+  {
+   "name": "EVCS Fatima Commercial",
+   "lat": 29.3601549,
+   "lng": 71.6928272,
+   "source_urls": [
+    "https://maps.google.com/?cid=17823254640253681923"
+   ],
+   "reason": "Reviews say no charger found / no one there, calls unanswered (3.2★, 9 reviews, 5 months ago)"
+  },
+  {
+   "name": "Sona Chandi EV",
+   "lat": 29.3807674,
+   "lng": 71.6280681,
+   "source_urls": [
+    "https://maps.google.com/?cid=5155912977265311554"
+   ],
+   "reason": "No reviews and no photos"
+  },
+  {
+   "name": "Zvolta",
+   "lat": 29.400196,
+   "lng": 71.668036,
+   "source_urls": [
+    "https://maps.google.com/?cid=8366470181428344558"
+   ],
+   "reason": "No reviews, no rating and no photos (listing only names Zvolta / Megatron BIOSOL Energy, Karbala Rd); insufficient evidence"
+  },
+  {
+   "name": "Ev car charging",
+   "lat": 30.6621809,
+   "lng": 73.1091307,
+   "source_urls": [
+    "https://maps.google.com/?cid=13264200820565422809"
+   ],
+   "reason": "Conflicting evidence: a Local Guide review 2 weeks ago says it does not exist; only one 'successful charge' rating and no charger photos (3.7★, 3 reviews)"
+  },
+  {
+   "name": "BMW Destination (Okara)",
+   "lat": 30.7673941,
+   "lng": 73.3684808,
+   "source_urls": [
+    "https://maps.google.com/?cid=622913196434137008"
+   ],
+   "reason": "Reviews say fake: no charger of any kind, just a Hascol fuel pump (2.0★, 8 reviews; several 'unable to charge')"
+  },
+  {
+   "name": "Green Electro Bus",
+   "lat": 30.7884317,
+   "lng": 73.4509475,
+   "source_urls": [
+    "https://maps.google.com/?cid=14309794880737990396"
+   ],
+   "reason": "Electric-bus service terminal (depot); no evidence of public car charging"
+  },
+  {
+   "name": "BMW Destination",
+   "lat": 31.00426,
+   "lng": 73.82728,
+   "source_urls": [
+    "https://maps.google.com/?cid=8633554225912639805"
+   ],
+   "reason": "Fake BMW Destination listing (Gallan, Pattoki): reviews 2 and 7 months ago say there is no EV charger (1.5★, 8 reviews)"
+  },
+  {
+   "name": "BMW Destination",
+   "lat": 31.17184,
+   "lng": 73.92215,
+   "source_urls": [
+    "https://maps.google.com/?cid=11589126776781896445"
+   ],
+   "reason": "Fake BMW Destination listing (Phool Nagar): review says no charging station; 'unable to charge' ratings (3.0★, 5 reviews)"
+  },
+  {
+   "name": "BMW Destination (Harappa)",
+   "lat": 30.5767534,
+   "lng": 72.8252221,
+   "source_urls": [
+    "https://maps.google.com/?cid=16967816478296527901"
+   ],
+   "reason": "Insufficient evidence: only structured ratings (successful charge 1 and 10 months ago, Type 2/J1772 tags) with no text or charger photos; the neighbouring BMW listing ~150 m away near Harappa toll is reported fake and the pin sits in an open field"
+  },
+  {
+   "name": "EV Charging Station (Raiwind-Kasur)",
+   "lat": 31.247355,
+   "lng": 74.0455754,
+   "source_urls": [
+    "https://maps.google.com/?cid=15215195788992945141"
+   ],
+   "reason": "Already rejected in gmaps_lahore.json: listing and reviews describe the Packages Mall (Lahore) charger, but the pin is ~30 km away near Raiwind (duplicate with a wrong pin)"
+  },
+  {
+   "name": "BYD Khanpur",
+   "lat": 28.6611433,
+   "lng": 70.6526495,
+   "source_urls": [
+    "https://maps.google.com/?cid=2054274980887442805"
+   ],
+   "reason": "No reviews; only owner photos of a BYD home wallbox in a residential colony (owner post: Rs 150/kWh); not confirmed as a public charger"
   }
  ],
  "out_of_scope": [
@@ -489,507 +1171,6 @@
    "reason": "Covered by gmaps_lahore.json and gmaps_islamabad.json."
   }
  ],
- "unchecked_note": "Not opened: Google Maps started returning an unusual-traffic CAPTCHA page for this network partway through. Do not import these without checking.",
- "unchecked": [
-  {
-   "name": "Electric Vehicle Charging Station (Motorway)",
-   "city": "Khanewal (M-4)",
-   "lat": 30.5614522,
-   "lng": 72.0808679,
-   "source_urls": [
-    "https://maps.google.com/?cid=912228170883448834"
-   ],
-   "list_info": "4.4, 21 reviews"
-  },
-  {
-   "name": "BMW Destination (Khanewal)",
-   "city": "Khanewal",
-   "lat": 30.396,
-   "lng": 71.86771,
-   "source_urls": [
-    "https://maps.google.com/?cid=5233084221127885286"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "EV charging, Adda Wijhainwala",
-   "city": "Multan region",
-   "lat": 30.1804737,
-   "lng": 72.2186049,
-   "source_urls": [
-    "https://maps.google.com/?cid=7262692961616319403"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "House 761 (EV charging)",
-   "city": "Multan region",
-   "lat": 30.0554127,
-   "lng": 72.3727639,
-   "source_urls": [
-    "https://maps.google.com/?cid=12038199729940085469"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "EVCS Puma",
-   "city": "Multan region",
-   "lat": 30.0948335,
-   "lng": 71.1953369,
-   "source_urls": [
-    "https://maps.google.com/?cid=1625707968320849849"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "BMW Destination (GT Road)",
-   "city": "Gujranwala",
-   "lat": 32.1037503,
-   "lng": 74.1866334,
-   "source_urls": [
-    "https://maps.google.com/?cid=1036818218252473307"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "Sunny Star EV",
-   "city": "Gujranwala",
-   "lat": 32.1799822,
-   "lng": 74.2259745,
-   "source_urls": [
-    "https://maps.google.com/?cid=5231433893309592882"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "EV charging, Jinnah Rd",
-   "city": "Gujranwala",
-   "lat": 32.1796639,
-   "lng": 74.2260219,
-   "source_urls": [
-    "https://maps.google.com/?cid=5672007784340145834"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "BMW Destination",
-   "city": "Gujranwala",
-   "lat": 32.2911806,
-   "lng": 74.3043904,
-   "source_urls": [
-    "https://maps.google.com/?cid=752783768045450158"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "BMW Destination (Kamoke)",
-   "city": "Kamoke",
-   "lat": 31.99009,
-   "lng": 74.22022,
-   "source_urls": [
-    "https://maps.google.com/?cid=8688813540708691818"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "BMW Destination (Mudassar)",
-   "city": "Sialkot",
-   "lat": 32.53658,
-   "lng": 74.53579,
-   "source_urls": [
-    "https://maps.google.com/?cid=1322206529897706601"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "BMW Destination (Wazirabad Rd)",
-   "city": "Sialkot",
-   "lat": 32.47827,
-   "lng": 74.39992,
-   "source_urls": [
-    "https://maps.google.com/?cid=15705070486684393936"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "PSO Khursheed Akbar",
-   "city": "Sialkot/Sambrial",
-   "lat": 32.4750935,
-   "lng": 74.3221583,
-   "source_urls": [
-    "https://maps.google.com/?cid=9759235489750867032"
-   ],
-   "list_info": "3.7, 101 reviews"
-  },
-  {
-   "name": "BMW Destination",
-   "city": "Gujrat",
-   "lat": 32.52052,
-   "lng": 74.07532,
-   "source_urls": [
-    "https://maps.google.com/?cid=9496550442114487891"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "Hyundai Gujrat EV charging",
-   "city": "Gujrat",
-   "lat": 32.5740719,
-   "lng": 74.0425464,
-   "source_urls": [
-    "https://maps.google.com/?cid=6082857012974884451"
-   ],
-   "list_info": "5.0, 12 reviews"
-  },
-  {
-   "name": "BMW Destination (Lalamusa)",
-   "city": "Lalamusa",
-   "lat": 32.71619,
-   "lng": 73.94151,
-   "source_urls": [
-    "https://maps.google.com/?cid=15736744090456631543"
-   ],
-   "list_info": "Islamabad worker found BMW Lalamusa reported fake"
-  },
-  {
-   "name": "BMW Destination (Kharian)",
-   "city": "Kharian",
-   "lat": 32.81253,
-   "lng": 73.86245,
-   "source_urls": [
-    "https://maps.google.com/?cid=14756880157326755775"
-   ],
-   "list_info": "Islamabad worker found BMW Kharian reported fake"
-  },
-  {
-   "name": "EV charging Adda (10 kW x10)",
-   "city": "Mandi Bahauddin area",
-   "lat": 32.4400304,
-   "lng": 73.6813797,
-   "source_urls": [
-    "https://maps.google.com/?cid=3007992359407902500"
-   ],
-   "list_info": "list: 10 kW x10"
-  },
-  {
-   "name": "EV charging Chak Pirana (50 kW)",
-   "city": "Gujrat area",
-   "lat": 32.7500659,
-   "lng": 73.9142343,
-   "source_urls": [
-    "https://maps.google.com/?cid=5837771705872744154"
-   ],
-   "list_info": "list: 50 kW"
-  },
-  {
-   "name": "EV charging, Bhera south",
-   "city": "Bhera (M-2)",
-   "lat": 32.454522,
-   "lng": 72.8881295,
-   "source_urls": [
-    "https://maps.google.com/?cid=3228862755224668008"
-   ],
-   "list_info": "likely duplicate of A-Charge Bhera"
-  },
-  {
-   "name": "A-Charge Bhera south",
-   "city": "Bhera (M-2)",
-   "lat": 32.4553234,
-   "lng": 72.888051,
-   "source_urls": [
-    "https://maps.google.com/?cid=11894333158981225121"
-   ],
-   "list_info": "likely duplicate of A-Charge Bhera"
-  },
-  {
-   "name": "ACharge (Bhera)",
-   "city": "Bhera (M-2)",
-   "lat": 32.4537296,
-   "lng": 72.8858765,
-   "source_urls": [
-    "https://maps.google.com/?cid=16732256178742547720"
-   ],
-   "list_info": "likely duplicate of A-Charge Bhera (already verified)"
-  },
-  {
-   "name": "Go Green Sukheki",
-   "city": "M-2",
-   "lat": 32.8698329,
-   "lng": 72.6522358,
-   "source_urls": [
-    "https://maps.google.com/?cid=8500322852383011213"
-   ],
-   "list_info": "pin far from Sukheki; mismatch"
-  },
-  {
-   "name": "EVCS Sukheki Rest Area",
-   "city": "M-2 Sukheki",
-   "lat": 31.909674,
-   "lng": 73.5696203,
-   "source_urls": [
-    "https://maps.google.com/?cid=11406797396512420576"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "Indigost Sial",
-   "city": "M-2 Sial",
-   "lat": 31.9684194,
-   "lng": 73.1117887,
-   "source_urls": [
-    "https://maps.google.com/?cid=5158866383606146636"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "Plug Point Sial South",
-   "city": "M-2 Sial",
-   "lat": 31.9705851,
-   "lng": 73.1145984,
-   "source_urls": [
-    "https://maps.google.com/?cid=583064623429673074"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "BMW Destination (Pindi Bhattian)",
-   "city": "Pindi Bhattian",
-   "lat": 31.9268,
-   "lng": 73.28204,
-   "source_urls": [
-    "https://maps.google.com/?cid=6267059616043752121"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "BMW Destination",
-   "city": "Sheikhupura/M-3 area",
-   "lat": 31.5913614,
-   "lng": 73.6852199,
-   "source_urls": [
-    "https://maps.google.com/?cid=5389373563646924411"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "BMW Destination",
-   "city": "M-3 area",
-   "lat": 31.7202876,
-   "lng": 72.9771969,
-   "source_urls": [
-    "https://maps.google.com/?cid=17748213234284949996"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "Khan G EV",
-   "city": "Attock",
-   "lat": 33.8974294,
-   "lng": 72.2735318,
-   "source_urls": [
-    "https://maps.google.com/?cid=7688158826750655735"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "BMW Destination (Attock)",
-   "city": "Attock",
-   "lat": 33.8663096,
-   "lng": 72.4379791,
-   "source_urls": [
-    "https://maps.google.com/?cid=7596225039700322640"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "BMW Destination (Taxila)",
-   "city": "Taxila",
-   "lat": 33.75032,
-   "lng": 72.76381,
-   "source_urls": [
-    "https://maps.google.com/?cid=15983281330079628376"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "Skyline EV Charging Station",
-   "city": "Sargodha",
-   "lat": 32.0525289,
-   "lng": 72.7039927,
-   "source_urls": [
-    "https://maps.google.com/?cid=17162687239561655485"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "EVCS Fatima Commercial",
-   "city": "Bahawalpur",
-   "lat": 29.3601549,
-   "lng": 71.6928272,
-   "source_urls": [
-    "https://maps.google.com/?cid=17823254640253681923"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "Sona Chandi EV",
-   "city": "Bahawalpur",
-   "lat": 29.3807674,
-   "lng": 71.6280681,
-   "source_urls": [
-    "https://maps.google.com/?cid=5155912977265311554"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "Zvolta",
-   "city": "Bahawalpur",
-   "lat": 29.400196,
-   "lng": 71.668036,
-   "source_urls": [
-    "https://maps.google.com/?cid=8366470181428344558"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "Ev car charging",
-   "city": "Sahiwal",
-   "lat": 30.6621809,
-   "lng": 73.1091307,
-   "source_urls": [
-    "https://maps.google.com/?cid=13264200820565422809"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "IQRA EV",
-   "city": "Sahiwal",
-   "lat": 30.6840238,
-   "lng": 73.083974,
-   "source_urls": [
-    "https://maps.google.com/?cid=13199214021221539858"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "BMW Destination (Okara)",
-   "city": "Okara",
-   "lat": 30.7673941,
-   "lng": 73.3684808,
-   "source_urls": [
-    "https://maps.google.com/?cid=622913196434137008"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "Green Electro Bus",
-   "city": "Okara",
-   "lat": 30.7884317,
-   "lng": 73.4509475,
-   "source_urls": [
-    "https://maps.google.com/?cid=14309794880737990396"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "BMW Destination",
-   "city": "Renala/Okara",
-   "lat": 31.00426,
-   "lng": 73.82728,
-   "source_urls": [
-    "https://maps.google.com/?cid=8633554225912639805"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "BMW Destination",
-   "city": "Pattoki",
-   "lat": 31.17184,
-   "lng": 73.92215,
-   "source_urls": [
-    "https://maps.google.com/?cid=11589126776781896445"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "BMW Destination (Harappa)",
-   "city": "Harappa (M-4)",
-   "lat": 30.5767534,
-   "lng": 72.8252221,
-   "source_urls": [
-    "https://maps.google.com/?cid=16967816478296527901"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "BMW Destination (Harappa toll)",
-   "city": "Harappa (M-4)",
-   "lat": 30.5754328,
-   "lng": 72.8257745,
-   "source_urls": [
-    "https://maps.google.com/?cid=17615654139478076237"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "EV Charging Station (Raiwind-Kasur)",
-   "city": "Kasur",
-   "lat": 31.247355,
-   "lng": 74.0455754,
-   "source_urls": [
-    "https://maps.google.com/?cid=15215195788992945141"
-   ],
-   "list_info": "3.7, 25 reviews; list: 50 kW x2"
-  },
-  {
-   "name": "BMW Destination (N-5)",
-   "city": "Rahim Yar Khan",
-   "lat": 28.48633,
-   "lng": 70.23306,
-   "source_urls": [
-    "https://maps.google.com/?cid=4023747600620640110"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "BMW Destination (Sadiqabad)",
-   "city": "Sadiqabad",
-   "lat": 28.29735,
-   "lng": 70.08956,
-   "source_urls": [
-    "https://maps.google.com/?cid=17994409647675507510"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "BYD Khanpur",
-   "city": "Khanpur",
-   "lat": 28.6611433,
-   "lng": 70.6526495,
-   "source_urls": [
-    "https://maps.google.com/?cid=2054274980887442805"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "Flash EV",
-   "city": "Dera Ghazi Khan",
-   "lat": 30.0616283,
-   "lng": 70.6487706,
-   "source_urls": [
-    "https://maps.google.com/?cid=14356885355158375463"
-   ],
-   "list_info": ""
-  },
-  {
-   "name": "Thal Electric, Chowk Azam",
-   "city": "Layyah",
-   "lat": 30.9878304,
-   "lng": 71.2165218,
-   "source_urls": [
-    "https://maps.google.com/?cid=18026628947596248828"
-   ],
-   "list_info": ""
-  }
- ]
+ "unchecked_note": "All listings previously left unchecked (Google rate limit) were opened and decided on 2026-11-30; none remain.",
+ "unchecked": []
 }

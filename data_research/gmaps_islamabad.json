@@ -460,32 +460,6 @@
    "evidence": "photos+reviews"
   },
   {
-   "name": "GT Road EV Charging Station (Hardee's), Gujrat",
-   "operator": null,
-   "address": "AH2 / GT Road (at Hardee's), near Gujrat",
-   "city": "Gujrat",
-   "province": "Punjab",
-   "lat": 32.6172442,
-   "lng": 74.0241338,
-   "coord_source": "google_maps_link",
-   "connectors": [
-    {
-     "type": "Other",
-     "power_kw": null,
-     "count": null
-    }
-   ],
-   "status": "operational",
-   "hours": null,
-   "source_urls": [
-    "https://www.google.com/maps/place/Electric+Vehicle+Charging+Station/data=!4m7!3m6!1s0x391f0f993aa66875:0x9c1ed10fe6e8ae54!8m2!3d32.6172442!4d74.0241338!16s%2Fg%2F11q956lznl!19sChIJdWimOpkPHzkRVK7o5g_RHpw"
-   ],
-   "notes": "3.0★, 19 reviews, 34 photos; reviewers describe charging here (high rate ~Rs 200/kWh; one complaint about the attendant arriving late)",
-   "gmaps_rating": 3.0,
-   "gmaps_reviews": 19,
-   "evidence": "photos+reviews"
-  },
-  {
    "name": "Elites EV Charging Station, Nathia Gali",
    "operator": "Hotel Elites",
    "address": "Hotel Elites, adjacent MCB Bank, Nathia Gali",
@@ -1344,6 +1318,15 @@
     "https://www.google.com/maps/place/?q=place_id:ChIJNZZtegCX3zgRRN3xXeIhuEE"
    ],
    "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "GT Road EV Charging Station (Hardee's), Gujrat",
+   "lat": 32.6172442,
+   "lng": 74.0241338,
+   "source_urls": [
+    "https://www.google.com/maps/place/Electric+Vehicle+Charging+Station/data=!4m7!3m6!1s0x391f0f993aa66875:0x9c1ed10fe6e8ae54!8m2!3d32.6172442!4d74.0241338!16s%2Fg%2F11q956lznl!19sChIJdWimOpkPHzkRVK7o5g_RHpw"
+   ],
+   "reason": "Conflicting evidence: reviews on nearby listings report this charger closed since May 2026; needs re-check"
   }
  ]
 }

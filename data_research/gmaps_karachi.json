@@ -1173,6 +1173,42 @@
     "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3331edbcf6f9f:0x494d5f285fb8602"
    ],
    "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "EV Electric Car Chargers",
+   "lat": 24.860402,
+   "lng": 67.064689,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33ea59a2fffff:0x261eacfe1a3ddeea"
+   ],
+   "reason": "EV charger retailer/installer office (category 'EV charging station contractor'; reviews are about buying imported chargers), not a public charging station"
+  },
+  {
+   "name": "PSO Petrol Pump (Q Star, Main Korangi Rd, opp. CSD)",
+   "lat": 24.852994,
+   "lng": 67.052726,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33c29fbc0242f:0xd0c9827f8da6c6f2"
+   ],
+   "reason": "Fuel-station listing for the same site as 'HUBCO Green Charging Station (Karachi Cantonment)' already verified in this file (~30 m); a review describing 2×60 kW DC and the owner's 'charger installed' reply match that record — duplicate"
+  },
+  {
+   "name": "BMW Destination Charging Station (Karachi–Hyderabad Motorway)",
+   "lat": 25.17708,
+   "lng": 67.79653,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x394c96432597cfd5:0x4fe38d9752b7a21"
+   ],
+   "reason": "Already checked in gmaps_sindh_motorways.json: reviews say no charger here / not working, wrong phone number"
+  },
+  {
+   "name": "Electric Vehicle Charging Station (Bilal Caltex, M-9)",
+   "lat": 25.1641114,
+   "lng": 67.6859715,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x394cbd2aba7c455d:0xe74666bdd39f33c"
+   ],
+   "reason": "Already checked in gmaps_sindh_motorways.json: no reviews and no photos"
   }
  ],
  "out_of_scope": [
@@ -1191,38 +1227,5 @@
    "note": "Google interpreted 'Saddar' as Rawalpindi; not checked (covered by the Islamabad/Rawalpindi research)"
   }
  ],
- "unchecked": [
-  {
-   "name": "EV Electric Car Chargers",
-   "lat": 24.860402,
-   "lng": 67.064689,
-   "url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33ea59a2fffff:0x261eacfe1a3ddeea",
-   "reviews": 28,
-   "note": "4.9★ (28); category 'Electric vehicle charging station contractor' — likely an installer, needs checking"
-  },
-  {
-   "name": "PSO Petrol Pump (Q Star, Main Korangi Rd, opp. CSD)",
-   "lat": 24.852994,
-   "lng": 67.052726,
-   "url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33c29fbc0242f:0xd0c9827f8da6c6f2",
-   "reviews": 426,
-   "note": "4.1★ (426) gas station from the 'PSO EV charging Karachi' search; EV charger not yet confirmed"
-  },
-  {
-   "name": "BMW Destination Charging Station (Karachi–Hyderabad Motorway)",
-   "lat": 25.17708,
-   "lng": 67.79653,
-   "url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x394c96432597cfd5:0x4fe38d9752b7a21",
-   "reviews": 12,
-   "note": "3.3★ (12) on the M-9; reviews not read"
-  },
-  {
-   "name": "Electric Vehicle Charging Station (Bilal Caltex, M-9)",
-   "lat": 25.1641114,
-   "lng": 67.6859715,
-   "url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x394cbd2aba7c455d:0xe74666bdd39f33c",
-   "reviews": 0,
-   "note": "No reviews per search card"
-  }
- ]
+ "unchecked": []
 }
