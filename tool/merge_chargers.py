@@ -106,10 +106,20 @@ def is_precise(r):
 
 
 def rank(r):
+    # Pins confirmed on Google Maps (reviews/photos checked) win: the user
+    # wants stations exactly where Google Maps shows them.
+    if r.get("_file", "").startswith("gmaps"):
+        return -1
     cs = (r.get("coord_source") or "approximate").lower()
     if cs == "approximate" and is_precise(r):
         return 2
     return COORD_RANK.get(cs, 6)
+
+
+REJECTED = []
+
+# Google Maps rejections that mean "there is no working charger here".
+NEGATIVE = re.compile(r"permanently closed|fake|no charger|not installed|not been installed|not in service|no machine|no working|nothing is at|removed", re.I)
 
 
 def load():
@@ -120,10 +130,32 @@ def load():
         except Exception as e:  # noqa: BLE001
             print(f"skip {f.name}: {e}", file=sys.stderr)
             continue
+        if isinstance(data, dict):  # Google Maps verification files
+            for r in data.get("rejected") or []:
+                r["_file"] = f.stem
+                REJECTED.append(r)
+            data = data.get("verified") or []
         for r in data:
             r["_file"] = f.stem
             recs.append(r)
     return recs
+
+
+def contradicted(m):
+    """True when Google Maps reviews say this spot has no working charger.
+    Stations that were themselves verified on Google Maps are never dropped."""
+    if any(fn.startswith("gmaps") for fn in m["_files"]):
+        return None
+    for r in REJECTED:
+        if not NEGATIVE.search(r.get("reason") or ""):
+            continue
+        try:
+            d = dist_m((m["lat"], m["lng"]), (float(r["lat"]), float(r["lng"])))
+        except (KeyError, TypeError, ValueError):
+            continue
+        if d < 150:
+            return r
+    return None
 
 
 def valid(r):
@@ -201,7 +233,7 @@ def merge_group(g):
         "capacity": capacity,
         "status": status,
         "hours": hours,
-        "source": "Volt research",
+        "source": "Google Maps (verified)" if best.get("_file", "").startswith("gmaps") else "Volt research",
         "origin": "curated",
         "url": urls[0] if urls else None,
         "approx": not is_precise(best),
@@ -223,6 +255,17 @@ def main():
         else:
             groups.append([r])
     merged = [merge_group(g) for g in groups]
+    dropped = []
+    kept = []
+    for m in merged:
+        r = contradicted(m)
+        if r is None:
+            kept.append(m)
+        else:
+            dropped.append(f'{m["name"]} ({m["city"]}): {r["reason"][:70]}')
+    merged = kept
+    for line in dropped:
+        print("dropped:", line, file=sys.stderr)
     merged.sort(key=lambda m: (m["city"] or "~", m["name"]))
     for i, m in enumerate(merged):
         m["id"] = f"pk-{i + 1:04d}"
@@ -231,6 +274,8 @@ def main():
         "stations": len(merged),
         "approximate": sum(m["approx"] for m in merged),
         "multi_source": sum(m["_sources"] > 1 for m in merged),
+        "google_verified": sum(any(fn.startswith("gmaps") for fn in m["_files"]) for m in merged),
+        "dropped_by_google": len(dropped),
     }
     by_op = {}
     for m in merged:

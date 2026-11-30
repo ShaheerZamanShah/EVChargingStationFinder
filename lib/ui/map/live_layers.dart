@@ -82,7 +82,7 @@ class RouteLayer extends StatelessWidget {
   Widget build(BuildContext context) {
     final (route, progress, mode) = context.select((AppState s) => (s.route, s.progress, s.mode));
     final nav = mode == AppMode.navigating;
-    if (route == null || route.points.length < 2 || !(mode == AppMode.detail || nav)) return const SizedBox.shrink();
+    if (route == null || route.points.length < 2 || !(mode == AppMode.detail || nav || mode == AppMode.trip)) return const SizedBox.shrink();
     return PolylineLayer(polylines: [
       Polyline(
         points: _remaining(route, nav ? progress : null),
@@ -114,6 +114,15 @@ class ChargersLayer extends StatelessWidget {
     final (range, version, selected, results) =
         context.select((AppState s) => (_rangeMode(s), s.chargersVersion, s.selected, s.rangeResults));
     if (range) return RangeMarkersLayer(results: results, selectedId: selected?.id, onTap: onTap);
+    if (context.select((AppState s) => s.mode == AppMode.trip || (s.mode == AppMode.navigating && s.tripNav))) {
+      // Keep the planned route and its stops readable: other chargers become
+      // small dots.
+      final s = context.read<AppState>();
+      return CircleLayer(circles: [
+        for (final c in s.visibleChargers.take(1500))
+          CircleMarker(point: c.position, radius: 3.5, color: VoltColors.volt.withValues(alpha: 0.45), borderColor: VoltColors.bg, borderStrokeWidth: 1),
+      ]);
+    }
     final s = context.read<AppState>();
     final list = s.visibleChargers;
     final chargers = selected != null && !s.filter.matches(selected) ? [...list, selected] : list;

@@ -14,15 +14,23 @@ class DriveLeg {
 class RoutingService {
   String _c(LatLng p) => '${p.longitude.toStringAsFixed(6)},${p.latitude.toStringAsFixed(6)}';
 
-  Future<RoutePlan> route(LatLng from, LatLng to, {double? heading}) async {
-    final bearings = heading != null && heading >= 0 ? '&bearings=${heading.round()},60;' : '';
+  Future<RoutePlan> route(LatLng from, LatLng to, {double? heading}) => routeVia([from, to], heading: heading);
+
+  /// Driving route through every point in order (origin, stops…, destination).
+  /// The result's [RoutePlan.legs] has one entry per pair of points.
+  Future<RoutePlan> routeVia(List<LatLng> points, {double? heading}) async {
+    assert(points.length >= 2);
+    final bearings = heading != null && heading >= 0
+        ? '&bearings=${heading.round()},60${';' * (points.length - 1)}'
+        : '';
+    final coords0 = points.map(_c).join(';');
     final uris = AppConfig.osrmEndpoints
         .map((b) => Uri.parse(
-            '$b/route/v1/driving/${_c(from)};${_c(to)}?overview=full&geometries=geojson&steps=true&alternatives=false$bearings'))
+            '$b/route/v1/driving/$coords0?overview=full&geometries=geojson&steps=true&alternatives=false$bearings'))
         .toList();
-    final json = await getJsonWithFallback(uris);
+    final json = await getJsonWithFallback(uris, timeout: const Duration(seconds: 25));
     if (json['code'] != 'Ok' || (json['routes'] as List).isEmpty) {
-      throw NetworkException('No driving route found to this charger.');
+      throw NetworkException('No driving route found to this destination.');
     }
     final r = (json['routes'] as List).first as Map<String, dynamic>;
     final coords = ((r['geometry'] as Map)['coordinates'] as List)
@@ -56,6 +64,10 @@ class RoutingService {
       distanceMeters: (r['distance'] as num).toDouble(),
       durationSeconds: (r['duration'] as num).toDouble(),
       steps: steps,
+      legs: [
+        for (final leg in (r['legs'] as List))
+          RouteLeg((((leg as Map)['distance']) as num).toDouble(), ((leg['duration']) as num).toDouble()),
+      ],
     );
   }
 

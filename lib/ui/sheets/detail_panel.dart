@@ -10,9 +10,12 @@ import '../widgets/common.dart';
 import 'list_sheets.dart';
 
 class ChargerDetailPanel extends StatelessWidget {
-  const ChargerDetailPanel({super.key, required this.onStart, required this.maxHeight});
+  const ChargerDetailPanel({super.key, required this.onStart, required this.maxHeight, this.onPlanTrip});
 
   final VoidCallback onStart;
+
+  /// Called when the charger is beyond the current range.
+  final ValueChanged<Charger>? onPlanTrip;
   final double maxHeight;
 
   @override
@@ -89,6 +92,39 @@ class ChargerDetailPanel extends StatelessWidget {
                       style: VoltText.body(12.5, color: VoltColors.amber)),
                 ),
               ]),
+            ],
+            if (distM != null && onPlanTrip != null && distM / 1000 > s.usableRangeKm && s.mode == AppMode.detail) ...[
+              const SizedBox(height: 12),
+              Semantics(
+                button: true,
+                label: 'Beyond your range. Plan a trip with charging stops',
+                excludeSemantics: true,
+                child: Pressable(
+                  onTap: () => onPlanTrip!(c),
+                  child: Container(
+                    padding: const EdgeInsets.fromLTRB(14, 12, 10, 12),
+                    decoration: BoxDecoration(
+                      color: VoltColors.amber.withValues(alpha: 0.1),
+                      borderRadius: BorderRadius.circular(VoltRadii.md),
+                      border: Border.all(color: VoltColors.amber.withValues(alpha: 0.45)),
+                    ),
+                    child: Row(children: [
+                      const Icon(Icons.battery_alert_rounded, color: VoltColors.amber, size: 22),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                          Text('Beyond your ${Fmt.rangeKm(s.rangeKm, miles: s.useMiles)} range',
+                              style: VoltText.body(13.5, weight: FontWeight.w700)),
+                          Text('Plan this trip with charging stops', style: VoltText.body(12.5, color: VoltColors.text2)),
+                        ]),
+                      ),
+                      const Icon(Icons.alt_route_rounded, color: VoltColors.volt),
+                      const SizedBox(width: 4),
+                      const Icon(Icons.chevron_right_rounded, color: VoltColors.text2),
+                    ]),
+                  ),
+                ),
+              ),
             ],
             if (s.routeError != null) ...[
               const SizedBox(height: 12),

@@ -28,7 +28,13 @@ class NearbySheetContent extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final s = context.watch<AppState>();
-    final list = s.nearest(limit: 40);
+    final user0 = s.user;
+    // Closest by road once driving distances are known (else ~straight line).
+    final list = [...s.nearest(limit: 40)];
+    if (user0 != null) {
+      double key(Charger c) => s.driveInfo[c.id]?.meters ?? haversine(user0, c.position) * 1.35;
+      list.sort((a, b) => key(a).compareTo(key(b)));
+    }
     final user = s.user;
 
     return Container(

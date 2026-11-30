@@ -137,8 +137,17 @@ class NavigationPanel extends StatelessWidget {
     final r = s.route;
     if (c == null || r == null) return const SizedBox.shrink();
     final remM = p?.remainingMeters ?? r.distanceMeters;
-    final remS = p?.remainingSeconds ?? r.durationSeconds;
+    final driveS = p?.remainingSeconds ?? r.durationSeconds;
+    // On a planned trip, remaining time includes the charging still to do.
+    final trip = s.tripNav ? s.trip : null;
+    final chargeLeftS = trip == null ? 0.0 : trip.stops.skip(s.tripStopIndex).fold<double>(0, (a, x) => a + x.chargeMinutes * 60);
+    final remS = driveS + chargeLeftS;
     final eta = DateTime.now().add(Duration(seconds: remS.round()));
+    // Distance to the next charging stop = remaining minus the later legs.
+    double? nextStopM;
+    if (trip != null && s.tripStopIndex < trip.stops.length && r.legs.length > 1) {
+      nextStopM = (remM - r.legs.skip(1).fold<double>(0, (a, l) => a + l.distanceMeters)).clamp(0, double.infinity);
+    }
     final arrivalKm = s.rangeResults.isNotEmpty ? s.rangeKm - remM / 1000 : null;
 
     return Container(
@@ -146,7 +155,9 @@ class NavigationPanel extends StatelessWidget {
       padding: EdgeInsets.fromLTRB(20, 0, 20, 16 + MediaQuery.paddingOf(context).bottom),
       child: AnimatedSwitcher(
         duration: const Duration(milliseconds: 300),
-        child: s.arrived
+        child: s.tripNav && s.arrivedAtStop && s.trip != null
+            ? _StopArrival(key: const ValueKey('stop'), s: s)
+            : s.arrived
             ? Column(key: const ValueKey('arrived'), mainAxisSize: MainAxisSize.min, children: [
                 const SheetHandle(),
                 const SizedBox(height: 8),
@@ -157,11 +168,11 @@ class NavigationPanel extends StatelessWidget {
                   child: const Icon(Icons.ev_station_rounded, color: VoltColors.volt, size: 32),
                 ),
                 const SizedBox(height: 12),
-                Text('You\'ve arrived', style: VoltText.display(24, weight: FontWeight.w600)),
+                Text(s.tripNav ? 'Trip complete' : 'You\'ve arrived', style: VoltText.display(24, weight: FontWeight.w600)),
                 const SizedBox(height: 4),
                 Text(c.name, textAlign: TextAlign.center, style: VoltText.body(14, color: VoltColors.text2)),
                 const SizedBox(height: 18),
-                PrimaryButton(label: 'Done', icon: Icons.check_rounded, onTap: s.finishTrip),
+                PrimaryButton(label: 'Done', icon: Icons.check_rounded, onTap: s.finishNavigation),
               ])
             : Column(key: const ValueKey('nav'), mainAxisSize: MainAxisSize.min, children: [
                 const SheetHandle(),
@@ -181,6 +192,7 @@ class NavigationPanel extends StatelessWidget {
                         Text(
                           [
                             'Arrive ${Fmt.clock(eta)}',
+                            if (chargeLeftS > 0) 'incl. ${Fmt.duration(chargeLeftS)} charging',
                             if (arrivalKm != null) '~${Fmt.rangeKm(arrivalKm.clamp(0, 9999), miles: s.useMiles)} left',
                           ].join(' · '),
                           style: VoltText.body(13.5, color: VoltColors.text2),
@@ -217,7 +229,14 @@ class NavigationPanel extends StatelessWidget {
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                         Text(c.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: VoltText.body(14, weight: FontWeight.w600)),
                         const SizedBox(height: 2),
-                        Text(chargerSummary(c), maxLines: 1, overflow: TextOverflow.ellipsis, style: VoltText.body(12.5, color: VoltColors.text2)),
+                        Text(
+                          nextStopM != null
+                              ? 'Charging stop ${s.tripStopIndex + 1} in ${Fmt.distance(nextStopM, miles: s.useMiles)} · ${chargerSummary(c)}'
+                              : (s.tripNav ? 'Destination' : chargerSummary(c)),
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: VoltText.body(12.5, color: VoltColors.text2),
+                        ),
                       ]),
                     ),
                     const SizedBox(width: 8),
@@ -246,4 +265,52 @@ class ChargerAvatarSmall extends StatelessWidget {
         decoration: BoxDecoration(color: color.withValues(alpha: 0.14), borderRadius: BorderRadius.circular(12)),
         child: Icon(Icons.bolt_rounded, color: color, size: 20),
       );
+}
+
+/// Shown when the driver reaches a planned charging stop during a trip.
+class _StopArrival extends StatelessWidget {
+  const _StopArrival({super.key, required this.s});
+
+  final AppState s;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = s.trip!;
+    final i = s.tripStopIndex.clamp(0, t.stops.length - 1);
+    final st = t.stops[i];
+    final last = i == t.stops.length - 1;
+    return Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      const SheetHandle(),
+      const SizedBox(height: 6),
+      Row(children: [
+        Container(
+          width: 52,
+          height: 52,
+          decoration: BoxDecoration(color: VoltColors.volt, borderRadius: BorderRadius.circular(16)),
+          alignment: Alignment.center,
+          child: Text('${i + 1}', style: VoltText.display(22, color: VoltColors.onVolt)),
+        ),
+        const SizedBox(width: 14),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text('Charging stop ${i + 1} of ${t.stops.length}', style: VoltText.body(12.5, weight: FontWeight.w600, color: VoltColors.volt)),
+            const SizedBox(height: 2),
+            Text(st.charger.name, maxLines: 2, overflow: TextOverflow.ellipsis, style: VoltText.display(19, weight: FontWeight.w600)),
+          ]),
+        ),
+      ]),
+      const SizedBox(height: 12),
+      Text(
+        'Charge for about ${Fmt.duration(st.chargeMinutes * 60)} to reach ~${Fmt.rangeKm(st.departRangeKm, miles: s.useMiles)}, '
+        'then continue to ${last ? t.request.destinationName : t.stops[i + 1].charger.name}.',
+        style: VoltText.body(14, color: VoltColors.text2, weight: FontWeight.w400),
+      ),
+      const SizedBox(height: 16),
+      Row(children: [
+        Expanded(child: PrimaryButton(label: 'Continue trip', icon: Icons.navigation_rounded, onTap: s.continueTrip)),
+        const SizedBox(width: 10),
+        SecondaryButton(label: 'End', onTap: s.finishNavigation, height: 58),
+      ]),
+    ]);
+  }
 }

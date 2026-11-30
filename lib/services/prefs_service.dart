@@ -12,6 +12,9 @@ class PrefsService {
   double? get rangeKm => _p?.getDouble('rangeKm');
   set rangeKm(double? v) => v == null ? _p?.remove('rangeKm') : _p?.setDouble('rangeKm', v);
 
+  double? get fullRangeKm => _p?.getDouble('fullRangeKm');
+  set fullRangeKm(double? v) => v == null ? _p?.remove('fullRangeKm') : _p?.setDouble('fullRangeKm', v);
+
   bool get useMiles => _p?.getBool('useMiles') ?? false;
   set useMiles(bool v) => _p?.setBool('useMiles', v);
 

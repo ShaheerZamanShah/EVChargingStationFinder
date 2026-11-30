@@ -11,6 +11,7 @@ import '../core/config.dart';
 import '../core/geo.dart';
 import '../models/charger.dart';
 import '../models/route_plan.dart';
+import '../models/trip.dart';
 import '../services/charger_service.dart';
 import '../services/community_repository.dart';
 import '../services/local_store.dart';
@@ -18,10 +19,11 @@ import '../services/http_util.dart';
 import '../services/location_service.dart';
 import '../services/prefs_service.dart';
 import '../services/routing_service.dart';
+import '../services/trip_planner.dart';
 
 enum MapStyle { dark, streets, satellite }
 
-enum AppMode { browse, range, detail, navigating }
+enum AppMode { browse, range, detail, navigating, trip }
 
 class AppState extends ChangeNotifier {
   AppState({
@@ -79,6 +81,20 @@ class AppState extends ChangeNotifier {
 
   // range
   double rangeKm = 120;
+  double fullRangeKm = 300;
+
+  // trip planning
+  TripPlan? trip;
+  bool tripLoading = false;
+  String? tripError;
+  TripRequest? lastTripRequest;
+
+  /// While navigating a trip: index of the next charging stop (== stops.length
+  /// once all stops are done and the destination is next).
+  int tripStopIndex = 0;
+  bool tripNav = false;
+  bool arrivedAtStop = false;
+  late final TripPlanner _planner = TripPlanner(_routing);
   bool useMiles = false;
   bool reserve = true;
   bool rangeLoading = false;
@@ -158,6 +174,7 @@ class AppState extends ChangeNotifier {
   Future<void> init() async {
     await prefs.init();
     rangeKm = prefs.rangeKm ?? rangeKm;
+    fullRangeKm = prefs.fullRangeKm ?? math.max(rangeKm, fullRangeKm);
     useMiles = prefs.useMiles;
     reserve = prefs.reserve;
     saved = prefs.saved;
@@ -601,9 +618,15 @@ class AppState extends ChangeNotifier {
     route = null;
     progress = null;
     routeError = null;
-    mode = _modeBeforeDetail == AppMode.range && (rangeResults.isNotEmpty || rangeError != null)
-        ? AppMode.range
-        : AppMode.browse;
+    if (_modeBeforeDetail == AppMode.trip && trip != null) {
+      // Back to the trip overview the user came from.
+      mode = AppMode.trip;
+      route = trip!.route;
+    } else {
+      mode = _modeBeforeDetail == AppMode.range && (rangeResults.isNotEmpty || rangeError != null)
+          ? AppMode.range
+          : AppMode.browse;
+    }
     chargersVersion++;
     notifyListeners();
   }
@@ -623,8 +646,15 @@ class AppState extends ChangeNotifier {
     if (!silent) routeError = null;
     notifyListeners();
     try {
-      final plan = await _routing.route(from, target.position,
-          heading: mode == AppMode.navigating && speed > 2 ? heading : null);
+      final h = mode == AppMode.navigating && speed > 2 ? heading : null;
+      final t = trip;
+      final plan = tripNav && t != null
+          ? await _routing.routeVia([
+              from,
+              ...t.stops.skip(tripStopIndex).map((s) => s.charger.position),
+              t.request.destination,
+            ], heading: h)
+          : await _routing.route(from, target.position, heading: h);
       if (selected?.id != target.id) return;
       route = plan;
       _routeOrigin = from;
@@ -660,6 +690,13 @@ class AppState extends ChangeNotifier {
     final since = DateTime.now().difference(_lastRouteAt);
 
     if (mode == AppMode.navigating) {
+      final t = trip;
+      if (tripNav && t != null && tripStopIndex < t.stops.length && !arrivedAtStop && user != null) {
+        if (haversine(user!, t.stops[tripStopIndex].charger.position) < 70) {
+          arrivedAtStop = true;
+          return;
+        }
+      }
       if (p.remainingMeters < 30 && !arrived) {
         arrived = true;
         return;
@@ -740,16 +777,113 @@ class AppState extends ChangeNotifier {
   }
 
   void stopNavigation() {
-    mode = AppMode.detail;
     arrived = false;
     if (access == LocationAccess.granted) _startStream();
     WakelockPlus.disable().catchError((_) {});
+    if (tripNav) {
+      // Back to the trip overview.
+      tripNav = false;
+      arrivedAtStop = false;
+      mode = AppMode.trip;
+      selected = null;
+      route = trip?.route;
+      progress = null;
+      chargersVersion++;
+    } else {
+      mode = AppMode.detail;
+    }
     notifyListeners();
   }
 
-  void finishTrip() {
+  void finishNavigation() {
+    final wasTrip = tripNav;
     stopNavigation();
-    closeDetail();
+    wasTrip ? exitTrip() : closeDetail();
+  }
+
+  // ------------------------------------------------------------------ trips
+  void setFullRange(double km) {
+    fullRangeKm = km.clamp(AppConfig.minRangeKm, AppConfig.maxRangeKm).toDouble();
+    prefs.fullRangeKm = fullRangeKm;
+    notifyListeners();
+  }
+
+  /// Plans a route from A to B with charging stops as needed.
+  Future<void> planTrip(TripRequest req) async {
+    lastTripRequest = req;
+    setRange(req.startRangeKm);
+    setFullRange(req.fullRangeKm);
+    setReserve(req.reserve);
+    mode = AppMode.trip;
+    selected = null;
+    rangeResults = const [];
+    trip = null;
+    route = null;
+    progress = null;
+    tripError = null;
+    tripLoading = true;
+    chargersVersion++;
+    notifyListeners();
+    try {
+      trip = await _planner.plan(req, _chargers.values);
+      route = trip!.route;
+    } on NetworkException catch (_) {
+      tripError = 'Couldn\'t plan the route. Check your connection and try again.';
+    } catch (e) {
+      debugPrint('Trip planning failed: $e');
+      tripError = 'Couldn\'t plan this trip. Try a different destination.';
+    } finally {
+      tripLoading = false;
+      notifyListeners();
+    }
+  }
+
+  void exitTrip() {
+    trip = null;
+    tripError = null;
+    tripNav = false;
+    arrivedAtStop = false;
+    route = null;
+    progress = null;
+    selected = null;
+    mode = AppMode.browse;
+    chargersVersion++;
+    notifyListeners();
+  }
+
+  Charger _tripTarget(TripPlan t) => tripStopIndex < t.stops.length
+      ? t.stops[tripStopIndex].charger
+      : Charger(id: 'trip-destination', name: t.request.destinationName, position: t.request.destination, source: 'Trip');
+
+  void startTripNavigation() {
+    final t = trip;
+    if (t == null) return;
+    tripNav = true;
+    tripStopIndex = 0;
+    arrivedAtStop = false;
+    selected = _tripTarget(t);
+    route = t.route;
+    mode = AppMode.navigating;
+    arrived = false;
+    _offRouteHits = 0;
+    _startStream(navigation: true);
+    WakelockPlus.enable().catchError((_) {});
+    _updateProgress();
+    // If the user isn't at the planned origin, route from where they are.
+    final p = progress;
+    if (p != null && p.offRouteMeters > 150) _computeRoute(silent: true);
+    notifyListeners();
+  }
+
+  /// After charging at a stop, head for the next one (or the destination).
+  void continueTrip() {
+    final t = trip;
+    if (t == null) return;
+    tripStopIndex = math.min(tripStopIndex + 1, t.stops.length);
+    arrivedAtStop = false;
+    selected = _tripTarget(t);
+    _computeRoute(silent: true);
+    notifyListeners();
   }
 
   // ----------------------------------------------------------------- misc

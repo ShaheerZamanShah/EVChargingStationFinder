@@ -14,13 +14,23 @@ import '../widgets/charger_tile.dart';
 import '../widgets/common.dart';
 
 /// Result popped from [SearchScreen]: either a [Place] or a [Charger].
-class SearchScreen extends StatefulWidget {
-  const SearchScreen({super.key});
+/// Popped when the user taps "Plan a trip" from search.
+class PlanTripIntent {
+  const PlanTripIntent();
+}
 
-  static Route<Object?> route() => PageRouteBuilder<Object?>(
+class SearchScreen extends StatefulWidget {
+  const SearchScreen({super.key, this.title, this.placesFirst = false});
+
+  /// When set, the screen is picking a trip endpoint (hint text + no
+  /// "Plan a trip" shortcut).
+  final String? title;
+  final bool placesFirst;
+
+  static Route<Object?> route({String? title, bool placesFirst = false}) => PageRouteBuilder<Object?>(
         transitionDuration: const Duration(milliseconds: 260),
         reverseTransitionDuration: const Duration(milliseconds: 200),
-        pageBuilder: (_, _, _) => const SearchScreen(),
+        pageBuilder: (_, _, _) => SearchScreen(title: title, placesFirst: placesFirst),
         transitionsBuilder: (_, a, _, child) => FadeTransition(
           opacity: CurvedAnimation(parent: a, curve: Curves.easeOut),
           child: SlideTransition(
@@ -129,7 +139,7 @@ class _SearchScreenState extends State<SearchScreen> {
                         onSubmitted: _search,
                         style: VoltText.body(16),
                         decoration: InputDecoration(
-                          hintText: 'Search places or chargers',
+                          hintText: widget.title ?? 'Search places or chargers',
                           hintStyle: VoltText.body(16, color: VoltColors.text3),
                           border: InputBorder.none,
                           isCollapsed: true,
@@ -157,6 +167,46 @@ class _SearchScreenState extends State<SearchScreen> {
               padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
               keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
               children: [
+                if (widget.title == null && q.length < 2)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 8),
+                    child: Semantics(
+                      button: true,
+                      label: 'Plan a trip with charging stops',
+                      excludeSemantics: true,
+                      child: Pressable(
+                        onTap: () => Navigator.of(context).pop(const PlanTripIntent()),
+                        child: Container(
+                          padding: const EdgeInsets.all(14),
+                          decoration: BoxDecoration(
+                            color: VoltColors.volt.withValues(alpha: 0.10),
+                            borderRadius: BorderRadius.circular(18),
+                            border: Border.all(color: VoltColors.volt.withValues(alpha: 0.45)),
+                          ),
+                          child: Row(children: [
+                            const Icon(Icons.alt_route_rounded, color: VoltColors.volt),
+                            const SizedBox(width: 12),
+                            Expanded(
+                              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                                Text('Plan a trip', style: VoltText.body(15, weight: FontWeight.w700)),
+                                Text('Route with charging stops for your range', style: VoltText.body(12.5, color: VoltColors.text2)),
+                              ]),
+                            ),
+                            const Icon(Icons.chevron_right_rounded, color: VoltColors.text2),
+                          ]),
+                        ),
+                      ),
+                    ),
+                  ),
+                if (widget.placesFirst && _places.isNotEmpty) ...[
+                  _Header('Places'),
+                  for (final p in _places)
+                    _PlaceRow(
+                      place: p,
+                      distance: s.user == null ? null : Fmt.distance(haversine(s.user!, p.position), miles: s.useMiles),
+                      onTap: () => Navigator.of(context).pop(p),
+                    ),
+                ],
                 if (suggestions.isNotEmpty) ...[
                   _Header('Saved'),
                   for (final c in suggestions) ...[
@@ -175,7 +225,7 @@ class _SearchScreenState extends State<SearchScreen> {
                     const SizedBox(height: 10),
                   ],
                 ],
-                if (_places.isNotEmpty) ...[
+                if (!widget.placesFirst && _places.isNotEmpty) ...[
                   _Header('Places'),
                   for (final p in _places)
                     _PlaceRow(

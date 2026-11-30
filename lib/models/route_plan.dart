@@ -24,8 +24,20 @@ class RouteStep {
   final int? exit;
 }
 
+class RouteLeg {
+  const RouteLeg(this.distanceMeters, this.durationSeconds);
+  final double distanceMeters;
+  final double durationSeconds;
+}
+
 class RoutePlan {
-  RoutePlan({required this.points, required this.distanceMeters, required this.durationSeconds, required this.steps})
+  RoutePlan({
+    required this.points,
+    required this.distanceMeters,
+    required this.durationSeconds,
+    required this.steps,
+    this.legs = const [],
+  })
       : cumulative = cumulativeDistances(points) {
     // Distance along the route where each maneuver happens.
     final at = <double>[];
@@ -42,6 +54,7 @@ class RoutePlan {
   final double distanceMeters;
   final double durationSeconds;
   final List<RouteStep> steps;
+  final List<RouteLeg> legs;
   final List<double> cumulative;
   late final List<double> stepStarts;
 

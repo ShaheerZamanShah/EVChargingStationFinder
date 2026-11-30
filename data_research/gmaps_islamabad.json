@@ -1,0 +1,1349 @@
+{
+ "verified": [
+  {
+   "name": "Attock Blue Area EV Charging Station",
+   "operator": "Attock (APL)",
+   "address": "104 Jinnah Ave, G-7/3 Blue Area, Islamabad (Attock Petrol Pump, company operated)",
+   "city": "Islamabad",
+   "province": "Islamabad Capital Territory",
+   "lat": 33.716732,
+   "lng": 73.0678793,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CCS2",
+     "power_kw": 180,
+     "count": 2
+    },
+    {
+     "type": "Type 2",
+     "power_kw": 22,
+     "count": 1
+    }
+   ],
+   "status": "operational",
+   "hours": "Open 24 hours",
+   "source_urls": [
+    "https://www.google.com/maps/place/Electric+Vehicle+Charging+Station/data=!4m7!3m6!1s0x38dfbf9fc810c125:0xe59c3e7f02f86829!8m2!3d33.716732!4d73.0678793!16s%2Fg%2F11sq5lpprx!19sChIJJcEQyJ-_3zgRKWj4An8-nOU"
+   ],
+   "notes": "4.2★, 43 reviews, 48 photos; recent reviews describe a 180 kW (Siemens) DC unit with two ports plus a 22 kW AC charger; frequent queues, one port reported faulty a year ago",
+   "gmaps_rating": 4.2,
+   "gmaps_reviews": 43,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "BMW Destination Charging – Centaurus Mall",
+   "operator": "BMW (Dewan Motors)",
+   "address": "Centaurus Mall, F-8/4, Islamabad",
+   "city": "Islamabad",
+   "province": "Islamabad Capital Territory",
+   "lat": 33.7077601,
+   "lng": 73.049781,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Type 2",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": "Open 24 hours",
+   "source_urls": [
+    "https://www.google.com/maps/place/BMW+Destination+Charging+Station/data=!4m7!3m6!1s0x38dfbfb0fb85b9cd:0x9d12251e02c92bce!8m2!3d33.7077601!4d73.049781!16s%2Fg%2F11xd0289y8!19sChIJzbmF-7C_3zgRzivJAh4lEp0"
+   ],
+   "notes": "5.0★, 4 reviews, 6 photos; main photo shows a BMW EV plugged into the branded charging bay; AC destination charging (a Centaurus review mentions slow 5–7 kW AC alongside the DC unit)",
+   "gmaps_rating": 5.0,
+   "gmaps_reviews": 4,
+   "evidence": "photos"
+  },
+  {
+   "name": "Go Green Avenue I-9/3 EV Charging Station",
+   "operator": "Go Green Avenue",
+   "address": "Plot 295, Street 1/3, I-9/3, Islamabad (inside the GWM/Haval dealership)",
+   "city": "Islamabad",
+   "province": "Islamabad Capital Territory",
+   "lat": 33.6630357,
+   "lng": 73.0571414,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CCS2",
+     "power_kw": 120,
+     "count": 2
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/Go+Green+Avenue+I-9%2F3+EV+Charging+Station/data=!4m7!3m6!1s0x38df95e3f4cd3621:0xd7551f9a3215124c!8m2!3d33.6630357!4d73.0571414!16s%2Fg%2F11x8j1l4ml!19sChIJITbN9OOV3zgRTBIVMpofVdc"
+   ],
+   "notes": "4.9★, 76 reviews, 129 photos; reviews describe a 120 kW DC fast charger with two simultaneous points inside the Haval I-9 dealership, ~Rs 110/kWh",
+   "gmaps_rating": 4.9,
+   "gmaps_reviews": 76,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "Go Green Avenue Giga Mall EV Charging Station",
+   "operator": "Go Green Avenue",
+   "address": "Giga Mall parking, Sector F, DHA Phase II, Islamabad",
+   "city": "Islamabad",
+   "province": "Islamabad Capital Territory",
+   "lat": 33.5215397,
+   "lng": 73.1582169,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Other",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/Go+Green+Avenue+Giga+Mall+Ev+Charging+Station/data=!4m7!3m6!1s0x38dfed206dceca79:0x10d179f3dbe61e7f!8m2!3d33.5215397!4d73.1582169!16s%2Fg%2F11z64wy945!19sChIJecrObSDt3zgRfx7m2_N50RA"
+   ],
+   "notes": "4.9★, 18 reviews, 41 photos; reviewers report charging here repeatedly with helpful staff",
+   "gmaps_rating": 4.9,
+   "gmaps_reviews": 18,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "HUBCO Green EV Charging – Zeta Mall",
+   "operator": "HUBCO Green",
+   "address": "Zeta Mall, B1 parking, Sector A, Zaraj Housing Society, Islamabad",
+   "city": "Islamabad",
+   "province": "Islamabad Capital Territory",
+   "lat": 33.519577,
+   "lng": 73.1588368,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CCS2",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/HUBCO+GREEN+EV+CHARGING+STATION/data=!4m7!3m6!1s0x38dff3bbb0c4e011:0xd849dcc7f30242e8!8m2!3d33.519577!4d73.1588368!16s%2Fg%2F11zx326zfw!19sChIJEeDEsLvz3zgR6EIC88fcSdg"
+   ],
+   "notes": "4.7★, 3 reviews, 6 photos; a recent review confirms it is open and working (observed ~25 kW); Zeta Mall is on HUBCO Green's own station list",
+   "gmaps_rating": 4.7,
+   "gmaps_reviews": 3,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "Hakla Service Area North EV Charger (M-1)",
+   "operator": "HUBCO Green",
+   "address": "Hakla Rest Area North, M-1 Motorway",
+   "city": "Islamabad",
+   "province": "Punjab",
+   "lat": 33.6325077,
+   "lng": 72.8414982,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CCS2",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": "Open 24 hours",
+   "source_urls": [
+    "https://www.google.com/maps/place/Electric+Vehicle+Charging+Station/data=!4m7!3m6!1s0x38df99004146f879:0x1aeda8f178dd868d!8m2!3d33.6325077!4d72.8414982!16s%2Fg%2F11nv9nzgsj!19sChIJefhGQQCZ3zgRjYbdePGo7Ro",
+    "https://www.google.com/maps/place/Hakla+Service+Area+North/data=!4m7!3m6!1s0x38df99d7da7e0a65:0xc36123608f2121f0!8m2!3d33.6314519!4d72.8422117!16s%2Fg%2F11h1m939gc!19sChIJZQp-2teZ3zgR8CEhj2AjYcM"
+   ],
+   "notes": "Charger listing 4.5★ (2 reviews, 6 photos) with a review about charging under the sun; the Hakla North service-area listing (4,221 reviews) has a recent review of successful CCS charging; Hakla is on APL/HUBCO Green's official lists",
+   "gmaps_rating": 4.5,
+   "gmaps_reviews": 2,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "KURNT EV Charging Station – Sehgal Motorsports",
+   "operator": "KURNT",
+   "address": "Al Raas Mall, opposite DHA Phase 2 Gate 1, GT Road, Islamabad",
+   "city": "Islamabad",
+   "province": "Islamabad Capital Territory",
+   "lat": 33.5287074,
+   "lng": 73.1347379,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Other",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": "Open 24 hours",
+   "source_urls": [
+    "https://www.google.com/maps/place/KURNT+charging+station%E2%80%93+Sehgal+Motorsports/data=!4m7!3m6!1s0x38dfede7b9407ff9:0x3a808f87dc4fb413!8m2!3d33.5287074!4d73.1347379!16s%2Fg%2F11p2z_v52p!19sChIJ-X9Aueft3zgRE7RP3IePgDo"
+   ],
+   "notes": "No reviews yet, but Nov 2026 photos show KURNT 'EV charging station' signage on the Sehgal Motorsports building and a dual-cable DC charging unit out front; website kurnt.pk",
+   "gmaps_rating": null,
+   "gmaps_reviews": 0,
+   "evidence": "photos"
+  },
+  {
+   "name": "Islamabad Club EV Charging Station",
+   "operator": "Attock (APL)",
+   "address": "Murree Road, Islamabad Club, Islamabad",
+   "city": "Islamabad",
+   "province": "Islamabad Capital Territory",
+   "lat": 33.7061609,
+   "lng": 73.1056983,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Other",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/Electric+Vehicle+Charging+Station/data=!4m7!3m6!1s0x38dfc1004b41bb67:0xb8d7469f86d560d4!8m2!3d33.7061609!4d73.1056983!16s%2Fg%2F11y3720vcx!19sChIJZ7tBSwDB3zgR1GDVhp9G17g"
+   ],
+   "notes": "3.0★, 2 reviews, 8 photos; photos show the charging units; APL lists an Islamabad Club charger officially; one review a year ago said the charger was not working",
+   "gmaps_rating": 3.0,
+   "gmaps_reviews": 2,
+   "evidence": "photos"
+  },
+  {
+   "name": "Elite Charging Station (Aramco G-6)",
+   "operator": "GO / Aramco",
+   "address": "Embassy Road, G-6/4, Islamabad",
+   "city": "Islamabad",
+   "province": "Islamabad Capital Territory",
+   "lat": 33.7148761,
+   "lng": 73.0971117,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CCS2",
+     "power_kw": 120,
+     "count": 1
+    },
+    {
+     "type": "CHAdeMO",
+     "power_kw": 62.5,
+     "count": 1
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/Elite+Charging+Station/data=!4m7!3m6!1s0x38dfc100428063c9:0x7f2762f309e9c3e6!8m2!3d33.7148761!4d73.0971117!16s%2Fg%2F11y8kpp7fg!19sChIJyWOAQgDB3zgR5sPpCfNiJ38"
+   ],
+   "notes": "3.6★, 16 reviews, 9 photos; reviewers describe CCS2 up to 120 kW and CHAdeMO up to 62.5 kW at ~Rs 110/kWh; a review a month ago reported it out of order",
+   "gmaps_rating": 3.6,
+   "gmaps_reviews": 16,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "Go Green Avenue Centaurus Mall EV Charging Station",
+   "operator": "Go Green Avenue",
+   "address": "Basement 2, Centaurus Mall, Jinnah Avenue, F-8/4, Islamabad",
+   "city": "Islamabad",
+   "province": "Islamabad Capital Territory",
+   "lat": 33.7075784,
+   "lng": 73.0493537,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Other",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/Go+Green+avenue+Centaurus+mall+EV+charging+station/data=!4m7!3m6!1s0x38dfbf076374243d:0x9446604cee9faeb2!8m2!3d33.7075784!4d73.0493537!16s%2Fg%2F11zbmtj8yh!19sChIJPSR0Ywe_3zgRsq6f7kxgRpQ",
+    "https://www.google.com/maps/place/Electric+Vehicle+Charging+Station/data=!4m7!3m6!1s0x38dfbf4d28e2aaeb:0x430c7aac56bfe329!8m2!3d33.7081082!4d73.0501711!16s%2Fg%2F11nxr88gv1!19sChIJ66riKE2_3zgRKeO_Vqx6DEM"
+   ],
+   "notes": "4.3★, 12 reviews, 60 photos; a second Centaurus 'EV charging station' listing (3.5★, 8 reviews) describes one DC fast charger plus slower AC — merged here",
+   "gmaps_rating": 4.3,
+   "gmaps_reviews": 12,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "Indigost Ultra Fast EV Charging – Chakri Service Area (M-2)",
+   "operator": "Indigost",
+   "address": "Chakri Service Area, Lahore–Islamabad Motorway (southbound side, Lahore→Islamabad)",
+   "city": "Chakri",
+   "province": "Punjab",
+   "lat": 33.3217438,
+   "lng": 72.7832953,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CCS2",
+     "power_kw": 360,
+     "count": 2
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/Indigost+Ultra+fast+EV+charging+station/data=!4m7!3m6!1s0x38df8100543a3f65:0x4d2b976ceb4c89ff!8m2!3d33.3217438!4d72.7832953!16s%2Fg%2F11z3_g9dl1!19sChIJZT86VACB3zgR_4lM62yXK00"
+   ],
+   "notes": "4.9★, 17 reviews, 37 photos; reviews describe two Huawei 360 kW chargers at ~Rs 120/kWh, available only on the Lahore→Islamabad side",
+   "gmaps_rating": 4.9,
+   "gmaps_reviews": 17,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "A-Charge by Dewan Motors – Bhera Service Area (M-2)",
+   "operator": "Dewan A-Charge",
+   "address": "M-2 Service Area, Bhera",
+   "city": "Bhera",
+   "province": "Punjab",
+   "lat": 32.4545843,
+   "lng": 72.8858609,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Other",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/Electric+Vehicle+Charging+Station/data=!4m7!3m6!1s0x3921af8711839053:0x4fd1a8f449d468b3!8m2!3d32.4545843!4d72.8858609!16s%2Fg%2F11rxybpb9t!19sChIJU5CDEYevITkRs2jUSfSo0U8"
+   ],
+   "notes": "4.3★, 33 reviews, 79 photos; reviewers describe charging sessions (one praising it, one reporting interruptions)",
+   "gmaps_rating": 4.3,
+   "gmaps_reviews": 33,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "EVX EV Charger Murree",
+   "operator": "EVX",
+   "address": "Musiari Link Road, Murree",
+   "city": "Murree",
+   "province": "Punjab",
+   "lat": 33.891947,
+   "lng": 73.4031555,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Other",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/EVX+EV+Charger/data=!4m7!3m6!1s0x38dfd96acc0cdff5:0xf08e9934f4b91004!8m2!3d33.891947!4d73.4031555!16s%2Fg%2F11z8tpdkn0!19sChIJ9d8MzGrZ3zgRBBC59DSZjvA"
+   ],
+   "notes": "4.9★, 15 reviews, 14 photos; reviewers describe fast, reliable charging that started immediately",
+   "gmaps_rating": 4.9,
+   "gmaps_reviews": 15,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "HUBCO Green Charging Station – PSO I-8 Markaz",
+   "operator": "HUBCO Green",
+   "address": "Rehman Baba Road, I-8 Markaz, Islamabad (PSO filling station)",
+   "city": "Islamabad",
+   "province": "Islamabad Capital Territory",
+   "lat": 33.6681755,
+   "lng": 73.0773705,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CCS2",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/HUBCO+Green+Charging+Station/data=!4m7!3m6!1s0x38df950030a5c9c7:0xf9834902041d85d4!8m2!3d33.6681755!4d73.0773705!16s%2Fg%2F11lzhkxq_s!19sChIJx8mlMACV3zgR1IUdBAJJg_k"
+   ],
+   "notes": "3.0★, 44 reviews (mostly about the PSO pump), 12 photos; a review lists the EV charging station among the site's services; PSO I-8 is on HUBCO Green's official list",
+   "gmaps_rating": 3.0,
+   "gmaps_reviews": 44,
+   "evidence": "reviews"
+  },
+  {
+   "name": "Balakot EV Hub",
+   "operator": "Balakot EV Hub",
+   "address": "Bank Alfalah Building, near Shell Petrol Pump, Balakot",
+   "city": "Balakot",
+   "province": "Khyber Pakhtunkhwa",
+   "lat": 34.5447104,
+   "lng": 73.3487589,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CCS2",
+     "power_kw": null,
+     "count": null
+    },
+    {
+     "type": "Type 2",
+     "power_kw": 7,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/BALAKOT+EV+HUB/data=!4m7!3m6!1s0x38de1b385d82affd:0xbc0f6300265f3fcd!8m2!3d34.5447104!4d73.3487589!16s%2Fg%2F11npt0rk1g!19sChIJ_a-CXTgb3jgRzT9fJgBjD7w"
+   ],
+   "notes": "4.9★, 22 reviews, 51 photos; reviews mention a CCS2 charger and a 7 kW unit, with BYD Atto 3 owners charging there",
+   "gmaps_rating": 4.9,
+   "gmaps_reviews": 22,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "Plug Point Ultra Fast EV Charging – Kallar Kahar North (M-2)",
+   "operator": "Plug Point",
+   "address": "North Bound Service Area, M-2 Lahore–Islamabad Motorway, Kallar Kahar",
+   "city": "Kallar Kahar",
+   "province": "Punjab",
+   "lat": 32.7699214,
+   "lng": 72.7169687,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Other",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/Plug+Point+-+Ultra+Fast+EV+Charging+Stations/data=!4m7!3m6!1s0x392059c3adaf5103:0x3ce0b6989fd9a73d!8m2!3d32.7699214!4d72.7169687!16s%2Fg%2F11nqwsbbf0!19sChIJA1GvrcNZIDkRPafZn5i24Dw"
+   ],
+   "notes": "4.8★, 16 reviews, 19 photos; reviewers report satisfied charging stops on the M-2",
+   "gmaps_rating": 4.8,
+   "gmaps_reviews": 16,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "PSO Cantt Filling Station EV Charger, Peshawar",
+   "operator": "PSO",
+   "address": "AH1 (GT Road), Defence Colony, Peshawar",
+   "city": "Peshawar",
+   "province": "Khyber Pakhtunkhwa",
+   "lat": 34.0100206,
+   "lng": 71.5392008,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Other",
+     "power_kw": 60,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/Electric+Vehicle+Charging+Station/data=!4m7!3m6!1s0x38d91703bee392d5:0xe3ffb0e163d91b84!8m2!3d34.0100206!4d71.5392008!16s%2Fg%2F11n_yp5y0m!19sChIJ1ZLjvgMX2TgRhBvZY-Gw_-M"
+   ],
+   "notes": "3.8★, 34 reviews, 9 photos; reviews describe a working 60 kW charger at ~Rs 140/kWh",
+   "gmaps_rating": 3.8,
+   "gmaps_reviews": 34,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "GT Road EV Charging Station (Hardee's), Gujrat",
+   "operator": null,
+   "address": "AH2 / GT Road (at Hardee's), near Gujrat",
+   "city": "Gujrat",
+   "province": "Punjab",
+   "lat": 32.6172442,
+   "lng": 74.0241338,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Other",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/Electric+Vehicle+Charging+Station/data=!4m7!3m6!1s0x391f0f993aa66875:0x9c1ed10fe6e8ae54!8m2!3d32.6172442!4d74.0241338!16s%2Fg%2F11q956lznl!19sChIJdWimOpkPHzkRVK7o5g_RHpw"
+   ],
+   "notes": "3.0★, 19 reviews, 34 photos; reviewers describe charging here (high rate ~Rs 200/kWh; one complaint about the attendant arriving late)",
+   "gmaps_rating": 3.0,
+   "gmaps_reviews": 19,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "Elites EV Charging Station, Nathia Gali",
+   "operator": "Hotel Elites",
+   "address": "Hotel Elites, adjacent MCB Bank, Nathia Gali",
+   "city": "Nathia Gali",
+   "province": "Khyber Pakhtunkhwa",
+   "lat": 34.0710528,
+   "lng": 73.3835208,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Other",
+     "power_kw": 30,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/Elites+EV+Charging+Station/data=!4m7!3m6!1s0x38dfd54078d275a3:0xf9a726e5c6a31dd9!8m2!3d34.0710528!4d73.3835208!16s%2Fg%2F11z8gqcds9!19sChIJo3XSeEDV3zgR2R2jxuUmp_k"
+   ],
+   "notes": "4.0★, 5 reviews, 3 photos; reviews describe a 30 kW charger at ~Rs 130/kWh with helpful staff",
+   "gmaps_rating": 4.0,
+   "gmaps_reviews": 5,
+   "evidence": "reviews"
+  },
+  {
+   "name": "Chan EVX Charging Station – Bhera Interchange",
+   "operator": "EVX",
+   "address": "Bhera Interchange (PSO Chan Filling Station), Bhera",
+   "city": "Bhera",
+   "province": "Punjab",
+   "lat": 32.4631151,
+   "lng": 72.8839425,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CCS2",
+     "power_kw": 120,
+     "count": null
+    },
+    {
+     "type": "CHAdeMO",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": "Open 24 hours",
+   "source_urls": [
+    "https://www.google.com/maps/place/Chan+Evx+charging+station+bhera+interchange/data=!4m7!3m6!1s0x3921af00682095e5:0xac77231f02f317bb!8m2!3d32.4631151!4d72.8839425!16s%2Fg%2F11ymlzq8d7!19sChIJ5ZUgaACvITkRuxfzAh8jd6w"
+   ],
+   "notes": "4.4★, 18 reviews; reviews describe a 120 kW machine with CCS and CHAdeMO and a family waiting area",
+   "gmaps_rating": 4.4,
+   "gmaps_reviews": 18,
+   "evidence": "reviews"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Electric Vehicle Charging Station",
+   "lat": 33.708108,
+   "lng": 73.050171,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ66riKE2_3zgRKeO_Vqx6DEM"
+   ],
+   "reason": "Duplicate of Go Green Avenue Centaurus Mall (same mall, ~90 m); its review describes the same DC + AC chargers"
+  },
+  {
+   "name": "BMW Destination Charging Station",
+   "lat": 33.66265,
+   "lng": 72.89935,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJjwhLVlO93zgRT42hh6ksgc0"
+   ],
+   "reason": "Review says nothing is at the location and the number is unanswered; no photos"
+  },
+  {
+   "name": "Electric Vehicle Charging Station",
+   "lat": 33.735143,
+   "lng": 73.078345,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJT3C73wa_3zgRuAu84TBPaMs"
+   ],
+   "reason": "No photos; the only review describing a visit says it was not operational; not enough evidence"
+  },
+  {
+   "name": "Go EV Charging Station",
+   "lat": 33.725791,
+   "lng": 73.057764,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ4T9TMMq_3zgROCfhp19HmFM"
+   ],
+   "reason": "No reviews and no photos"
+  },
+  {
+   "name": "EV Wheels (Private) Limited",
+   "lat": 33.658992,
+   "lng": 72.965557,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ-8wU_4uX3zgRO-2hAO8qDEk"
+   ],
+   "reason": "Company office, not a charging location"
+  },
+  {
+   "name": "Go Green Avenue Chatta Bakhtawar EV Charging Station",
+   "lat": 33.668486,
+   "lng": 73.153813,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ9UTA59jr3zgRqKDmlUww1vk"
+   ],
+   "reason": "Review reports a fake location with no charger"
+  },
+  {
+   "name": "Go Green Avenue | EV Charging Station | Bahria Town Rawalpindi",
+   "lat": 33.540188,
+   "lng": 73.117437,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJB0PO0z_t3zgR1eBanUl7Rp0"
+   ],
+   "reason": "Reviews say the charger has not been installed yet (not operational)"
+  },
+  {
+   "name": "Kashaf Batery center",
+   "lat": 33.670515,
+   "lng": 72.949324,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJu7HvHgC93zgRKQtX0FoyiY0"
+   ],
+   "reason": "Battery shop; photos show batteries, no charger"
+  },
+  {
+   "name": "ev charging station fun ev",
+   "lat": 33.707911,
+   "lng": 73.149013,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJa7ciBrfB3zgRvZKjOJVMuT8"
+   ],
+   "reason": "No reviews and no photos"
+  },
+  {
+   "name": "Solar installation Services and trade",
+   "lat": 33.65379,
+   "lng": 72.973684,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ9VeEXnOX3zgRIALpSKeQHQY"
+   ],
+   "reason": "Not an EV charging station (solar/electrical/other business returned by the search)"
+  },
+  {
+   "name": "Dhariwal Enterprises Warehouse",
+   "lat": 33.657664,
+   "lng": 73.054157,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ938UOPaV3zgRQqFbyu1Kngs"
+   ],
+   "reason": "Not an EV charging station (solar/electrical/other business returned by the search)"
+  },
+  {
+   "name": "Evee Bike showroom",
+   "lat": 33.631125,
+   "lng": 73.07161,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJf3sJsR-V3zgRo4kQv_KJIek"
+   ],
+   "reason": "Electric bike/scooter shop, not a car charger"
+  },
+  {
+   "name": "ARS SOLAR COMPANY",
+   "lat": 33.607622,
+   "lng": 73.05426,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJk88Kh-6V3zgRYKy-WysYWiI"
+   ],
+   "reason": "Review reports no charger / fake location"
+  },
+  {
+   "name": "Irfan auto workshop electric scooter & spots bike all molde electric bike",
+   "lat": 33.619963,
+   "lng": 73.064346,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJI7p_e7yV3zgRJ345Krzo3aY"
+   ],
+   "reason": "Electric scooter/bike workshop, not a car charger"
+  },
+  {
+   "name": "Sabeel Electrician and Maintenance",
+   "lat": 33.718401,
+   "lng": 73.085261,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ45t_pGe_3zgRCwu55ysGteQ"
+   ],
+   "reason": "Not an EV charging station (solar/electrical/other business returned by the search)"
+  },
+  {
+   "name": "SOLUR Energy Private Limited",
+   "lat": 33.534844,
+   "lng": 73.128075,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJVb8uF6rt3zgRkugci1nDQCc"
+   ],
+   "reason": "Not an EV charging station (solar/electrical/other business returned by the search)"
+  },
+  {
+   "name": "Ali Colling Ac frg electric repair shop",
+   "lat": 33.697705,
+   "lng": 72.969957,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ1xwIlKG93zgR1ZojyVICe2U"
+   ],
+   "reason": "AC/fridge repair shop mis-categorised as a charger; photos show the shop, reviews are new and contentless"
+  },
+  {
+   "name": "Zvolta EV Charging",
+   "lat": 33.692114,
+   "lng": 72.983995,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJdZqWxZ693zgRqfW9B_5n2D4"
+   ],
+   "reason": "zVolta listing with no reviews or photos on Google Maps; cannot confirm"
+  },
+  {
+   "name": "Sardar's House",
+   "lat": 33.569891,
+   "lng": 73.104516,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJc8YCuHPt3zgRdIU0iViRs_Q"
+   ],
+   "reason": "Private house; single 1-star review, no evidence"
+  },
+  {
+   "name": "BMW Destination Charging Station",
+   "lat": 33.75032,
+   "lng": 72.76381,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJi8WGx-am3zgRWHyHyK8F0N0"
+   ],
+   "reason": "No photos; reviews contain no charging details"
+  },
+  {
+   "name": "Afaq electrician",
+   "lat": 33.549247,
+   "lng": 73.079773,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ04n0aWKT3zgR3eOX0_PakU4"
+   ],
+   "reason": "Not an EV charging station (solar/electrical/other business returned by the search)"
+  },
+  {
+   "name": "Electric Vehicle Charging Station",
+   "lat": 33.616926,
+   "lng": 73.065652,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJeyuDz7GV3zgRnQNbzqBxRxA"
+   ],
+   "reason": "Single review without text, no photos"
+  },
+  {
+   "name": "Electric Vehicle Charging Station",
+   "lat": 33.626051,
+   "lng": 72.847884,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJRfVUPACZ3zgRLsr-f1FF8E4"
+   ],
+   "reason": "Pin near Hakla service area with no reviews or photos (may be the Hakla South charger; not confirmable from Maps)"
+  },
+  {
+   "name": "Pak Ev scooty care center",
+   "lat": 33.627772,
+   "lng": 73.060175,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJx16Jf7WV3zgRZwCy_8nUIjA"
+   ],
+   "reason": "Electric scooter shop, not a car charger"
+  },
+  {
+   "name": "New Ali corporation",
+   "lat": 33.670356,
+   "lng": 72.985839,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJkUdqvoK93zgR3D4a9aeRE9E"
+   ],
+   "reason": "Not an EV charging station (solar/electrical/other business returned by the search)"
+  },
+  {
+   "name": "Ramza aima company outlet (JAVED AND SONS TRADERS",
+   "lat": 33.631435,
+   "lng": 73.062331,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ4YnDvRmV3zgREbRtoh_KOzM"
+   ],
+   "reason": "Not an EV charging station (solar/electrical/other business returned by the search)"
+  },
+  {
+   "name": "King Elktronx",
+   "lat": 33.609829,
+   "lng": 72.865207,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJhYrZIvmZ3zgR4YlH2_u27g4"
+   ],
+   "reason": "Not an EV charging station (solar/electrical/other business returned by the search)"
+  },
+  {
+   "name": "EV Charger 7 KW",
+   "lat": 33.483386,
+   "lng": 73.075873,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ396WlgaN3zgRkzHHSKb62Cs"
+   ],
+   "reason": "Home 7 kW listing in Bahria Phase 8 with no reviews/photos (likely private)"
+  },
+  {
+   "name": "EV Charge 7kw",
+   "lat": 33.483405,
+   "lng": 73.075892,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJixWYrfGN3zgRGnJSzcz-2GI"
+   ],
+   "reason": "Duplicate of the Bahria Phase 8 7 kW listing; no reviews/photos"
+  },
+  {
+   "name": "Hm power tech Pvt Ltd Solar company",
+   "lat": 33.653832,
+   "lng": 72.973553,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJd8IETIKX3zgR_-yiKs1L8xY"
+   ],
+   "reason": "Not an EV charging station (solar/electrical/other business returned by the search)"
+  },
+  {
+   "name": "A I EXPERT LAB ICT",
+   "lat": 33.628982,
+   "lng": 72.976415,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ_bWac7GX3zgRt7vd_rHQJKc"
+   ],
+   "reason": "Not an EV charging station (solar/electrical/other business returned by the search)"
+  },
+  {
+   "name": "M B CCTV CAMERA Service",
+   "lat": 33.495103,
+   "lng": 73.196911,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJkySoW83x3zgR-3Bej6LwkKo"
+   ],
+   "reason": "Not an EV charging station (solar/electrical/other business returned by the search)"
+  },
+  {
+   "name": "All Tech Virtual",
+   "lat": 33.728955,
+   "lng": 73.111797,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJzSc33F_A3zgRuaPu-KAZMkc"
+   ],
+   "reason": "Not an EV charging station (solar/electrical/other business returned by the search)"
+  },
+  {
+   "name": "BMW Destination Charging Station",
+   "lat": 33.86631,
+   "lng": 72.437979,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJmzme9Rkc3zgRUOlDVW02a2k"
+   ],
+   "reason": "Reviews say it is fake: no charger at the spot"
+  },
+  {
+   "name": "Go Green Avenue Head Office",
+   "lat": 33.659899,
+   "lng": 73.058589,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJG1HtTEGV3zgR4Kvy8e_GEDQ"
+   ],
+   "reason": "Corporate head office; the charger is listed separately at I-9/3"
+  },
+  {
+   "name": "Car Bumper Repair shop Chah Sultan(Zafar ustad)",
+   "lat": 33.620025,
+   "lng": 73.081463,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJm4zixDSV3zgRyDMLzgZ9HsE"
+   ],
+   "reason": "Not an EV charging station (solar/electrical/other business returned by the search)"
+  },
+  {
+   "name": "Technicia ad electrical",
+   "lat": 33.692185,
+   "lng": 72.944485,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJGbOVU6m93zgR5Bxr5Rs22eg"
+   ],
+   "reason": "Not an EV charging station (solar/electrical/other business returned by the search)"
+  },
+  {
+   "name": "Hakla Service Area North",
+   "lat": 33.631452,
+   "lng": 72.842212,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJZQp-2teZ3zgR8CEhj2AjYcM"
+   ],
+   "reason": "Service-area listing; the charger itself is listed separately at Hakla (kept)"
+  },
+  {
+   "name": "Adeel",
+   "lat": 33.891593,
+   "lng": 73.403491,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ9eOWBgDZ3zgRANGhGWfhaeE"
+   ],
+   "reason": "Duplicate pin at the EVX Murree charger; no reviews"
+  },
+  {
+   "name": "BMW Destination Charging Station",
+   "lat": 32.71619,
+   "lng": 73.94151,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJl6JZC4YJHzkR9yjlmF8lZNo"
+   ],
+   "reason": "Reviews report no working charger"
+  },
+  {
+   "name": "BMW Destination Charging Station",
+   "lat": 32.81253,
+   "lng": 73.86245,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJQ4wPYuyhHzkRv8d4WlH4ysw"
+   ],
+   "reason": "Reviews report the charger is not in service / no machine"
+  },
+  {
+   "name": "Umair auto Elactrician",
+   "lat": 33.247546,
+   "lng": 73.314157,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJZWNT_TMFIDkRC7tYNDvXnVo"
+   ],
+   "reason": "Not an EV charging station (solar/electrical/other business returned by the search)"
+  },
+  {
+   "name": "PSO Petrol Pump",
+   "lat": 33.721406,
+   "lng": 73.05962,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJEwsCwqC_3zgRB5uPexA1aK8"
+   ],
+   "reason": "Generic PSO fuel listing; the EV charger at this site (Electro Charging Station) is permanently closed"
+  },
+  {
+   "name": "Electro Charging Station",
+   "lat": 33.721501,
+   "lng": 73.059971,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJoVGsSqq_3zgRZ0ZBGXLpkVE"
+   ],
+   "reason": "Marked permanently closed on Google Maps"
+  },
+  {
+   "name": "Tesla Industries",
+   "lat": 33.654404,
+   "lng": 73.036224,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJTU9-3KGV3zgRdtQJZZvbvLc"
+   ],
+   "reason": "Solar inverter/panel supplier, not a charger"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.599387,
+   "lng": 73.104107,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJhQ4GX6fs3zgRV7asdPX6mJI"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.633823,
+   "lng": 73.076748,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJX_tZaduU3zgR9t_-l8JpA4A"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.666707,
+   "lng": 73.072641,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJXcVvnheV3zgRsHVHqb7jvNI"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.598665,
+   "lng": 73.13895,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJKR3ZdJDt3zgR6AIrvvGBLCc"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.604513,
+   "lng": 73.06569,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJpe-Lk_2V3zgRBXzhlmQFmgA"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.638983,
+   "lng": 73.06863,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ5Y-twSCV3zgRJZsUIiTUirk"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell Khanna Petrol Pump Khanna Rd",
+   "lat": 33.629376,
+   "lng": 73.109448,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJa583pD3r3zgRiW8zfMvouqo"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.624143,
+   "lng": 73.052289,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ3xggdRiV3zgRjLnUpZspbZk"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.709158,
+   "lng": 73.091859,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJEeXss4PB3zgRFO2K1tBPf2k"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.661289,
+   "lng": 73.085196,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJF4G86ZiU3zgRtnp-Kc4wRJs"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.6416,
+   "lng": 73.0705,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJkbuzvmuV3zgRc5Xl72kTPYs"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.644546,
+   "lng": 73.169721,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJIfnQPM7r3zgRzkOzYagDgYg"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.585017,
+   "lng": 73.094694,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJFy3FkLHs3zgR19uvE4yIIrM"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.598462,
+   "lng": 73.046956,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ2dPuvWuU3zgRJieASZ637B0"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.687853,
+   "lng": 73.1108,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJkRaV8x_A3zgRjAJ8xdUSz7Q"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.672758,
+   "lng": 73.016158,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJv_l6T_WV3zgR_cZABggeKWQ"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.591394,
+   "lng": 73.059342,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJi42VNwCT3zgRcYrBkME0w3A"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Caltex",
+   "lat": 33.72034,
+   "lng": 73.054629,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ5f7pr6e_3zgRnnmJC6lBq9M"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.643928,
+   "lng": 73.049531,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJXTlzCQWV3zgRKDI89r88Lmk"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.731152,
+   "lng": 73.078393,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJHXOFKnq_3zgR6KUvpSpquD8"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.625479,
+   "lng": 72.947857,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ82pyQQft3zgRY-D8eQpyfwk"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.70885,
+   "lng": 73.10497,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJa7e4pGzA3zgRBiFxnjetD10"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.693776,
+   "lng": 73.015046,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJqSgZFBW-3zgR0CJ5c-Jv23o"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.600103,
+   "lng": 73.062289,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJh8mi6ZiU3zgRO1VJb1RLu4I"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.577447,
+   "lng": 73.040982,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ4d17p1KV3zgRKHHxkoLf4DU"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.558596,
+   "lng": 73.09289,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJC_-iENTs3zgRa2clA96m3Uc"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.605109,
+   "lng": 73.020877,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJWxv3LpyV3zgR0sKLJ3Nj6FM"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.544722,
+   "lng": 73.185833,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJldQzOtjv3zgRwPDil-OvfVY"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.588885,
+   "lng": 73.045731,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJzyu4b36T3zgRG0s-QQ0Ib0U"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.631713,
+   "lng": 72.939817,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJlXuojLGX3zgR3ivpb2BeVYg"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell Pump",
+   "lat": 33.617087,
+   "lng": 72.870181,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJOf5gbgCZ3zgRI2k3WO1mZz8"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.564218,
+   "lng": 73.102512,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJkZan4trs3zgRjAS1kdnIiVE"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.6473,
+   "lng": 72.9161,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJi_qpI0aX3zgRq-ubTBotHOg"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.556124,
+   "lng": 73.060452,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ01vYIhmT3zgRBIkkxnDvPSI"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.531072,
+   "lng": 73.130284,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJc0rO9JDt3zgRX3yQ_3JLVG0"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.68538,
+   "lng": 72.840659,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJN3OfwlGi3zgRaAOpbsOlKvo"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.642451,
+   "lng": 72.923478,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJMzR41sGX3zgR3LsP263L84s"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.565561,
+   "lng": 73.025274,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJQ6i496ST3zgRQjpEz7E7wWQ"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.578186,
+   "lng": 73.025719,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJQwxpNI6T3zgROyuuKzrooMs"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.7619,
+   "lng": 73.2313,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJ4YK2jfHD3zgR8I8mAycI2lA"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.575554,
+   "lng": 73.284292,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJmZn-Y3nl3zgRWo3nVXlaZbo"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.595653,
+   "lng": 73.358178,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJXW29skjj3zgRUnx8RzlQBYU"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Shell",
+   "lat": 33.453962,
+   "lng": 73.219838,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJaQVhi2Lx3zgRPuQDIs3dY3Y"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  },
+  {
+   "name": "Tarnol filling station shell",
+   "lat": 33.649196,
+   "lng": 72.911228,
+   "source_urls": [
+    "https://www.google.com/maps/place/?q=place_id:ChIJNZZtegCX3zgRRN3xXeIhuEE"
+   ],
+   "reason": "Generic fuel station returned by the 'Shell Recharge Islamabad' search; listing name/category show no EV charger (Shell Pakistan's locator flags EV only at 3 Karachi sites); not opened individually"
+  }
+ ]
+}
