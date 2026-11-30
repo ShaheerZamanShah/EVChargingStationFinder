@@ -1,0 +1,1228 @@
+{
+ "verified": [
+  {
+   "name": "ABB Charging Station (Shell, M-9 Motorway)",
+   "operator": "Shell",
+   "address": "X6P8+676, Karachi - Hyderabad Motorway (M-9), Gadap Town, Karachi (inside Shell station)",
+   "city": "Karachi",
+   "province": "Sindh",
+   "lat": 24.9855311,
+   "lng": 67.2156456,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CHAdeMO",
+     "power_kw": 50,
+     "count": 1
+    }
+   ],
+   "status": "operational",
+   "hours": "Open 24 hours",
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3492921749a61:0x6fad4a2535b81ef5"
+   ],
+   "notes": "4.5★, 45 reviews, 16 photos; drivers describe 50 kW DC charging here (incl. BYD Atto 3) as the first stop leaving Karachi, working reliably; Google's connector panel lists CHAdeMO 50 kW ×1 (BYD reviewers imply a CCS2 lead as well)",
+   "gmaps_rating": 4.5,
+   "gmaps_reviews": 45,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "EV Charging Station - Shell Askari IV, Gulistan-e-Jauhar",
+   "operator": "Shell",
+   "address": "W428+5P3, Shell Askari IV, Rashid Minhas Rd, Gulistan-e-Jauhar, Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "lat": 24.9003889,
+   "lng": 67.1168111,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CCS2",
+     "power_kw": 50,
+     "count": 1
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb339351cec1357:0xd1c370e5dd3c4eb1"
+   ],
+   "notes": "3.2★, 18 reviews; several drivers describe charging sessions on a single 50 kW unit next to McDonald's; a review 6 months ago reports recurring connection errors; matches Shell's EV listing for Askari-4",
+   "gmaps_rating": 3.2,
+   "gmaps_reviews": 18,
+   "evidence": "reviews"
+  },
+  {
+   "name": "Z-Volta Charging Station (PECHS Block 6)",
+   "operator": "zVolta",
+   "address": "36-F, Block 6, P.E.C.H.S., Karachi 75400",
+   "city": "Karachi",
+   "province": "Sindh",
+   "lat": 24.8647222,
+   "lng": 67.0709684,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Other",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": "Open 24 hours",
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f2e26d2ed43:0xf20812ed6cc9496f"
+   ],
+   "notes": "4.7★, 10 reviews, 38 photos; reviews (incl. one a week ago) describe the charging units working smoothly and easy plug-in; also serves e-bikes; connector type/power not stated",
+   "gmaps_rating": 4.7,
+   "gmaps_reviews": 10,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "HUBCO Green Charging Station (Karachi Cantonment)",
+   "operator": "HUBCO Green",
+   "address": "V333+66P, Karachi Cantonment, Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "lat": 24.8528571,
+   "lng": 67.0530352,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CCS2",
+     "power_kw": 60,
+     "count": 2
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33d005dbe53ad:0xd1673375919385f3"
+   ],
+   "notes": "3.9★, 7 reviews, 117 photos; recent reviews (1–2 months) describe a 60 kW DC charger with two charging bays; some complain about pricing",
+   "gmaps_rating": 3.9,
+   "gmaps_reviews": 7,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "GO Petroleum - Libra Autos EV Charging (Civil Lines)",
+   "operator": "GO",
+   "address": "V23G+MGQ, Civil Lines, Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "lat": 24.8538981,
+   "lng": 67.0268238,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "CCS2",
+     "power_kw": 160,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": "Open 24 hours",
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f002d832fc3:0x66602c7edbef2f72"
+   ],
+   "notes": "3.8★, 36 reviews, 47 photos; recent reviews describe one of the fastest chargers in Karachi at 160 kW, 24/7, ~Rs 110/kWh, for EVs and PHEVs; waiting area criticised; connector assumed CCS2",
+   "gmaps_rating": 3.8,
+   "gmaps_reviews": 36,
+   "evidence": "photos+reviews"
+  },
+  {
+   "name": "Inverex Charging Station (Shahra-e-Faisal)",
+   "operator": "Inverex",
+   "address": "Plot No. 14, Main Shahra-e-Faisal, Karachi Administration Employees Society, Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "lat": 24.8679993,
+   "lng": 67.0853001,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Other",
+     "power_kw": 60,
+     "count": 2
+    }
+   ],
+   "status": "operational",
+   "hours": null,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f1d2e8e727d:0x76a2aee87b364d22"
+   ],
+   "notes": "5.0★, 7 reviews; drivers describe a 60 kW fast charger shared between two cars, adapters for different EVs, ~PKR 115/kWh; a GAC Aion owner charged here 3 days ago",
+   "gmaps_rating": 5.0,
+   "gmaps_reviews": 7,
+   "evidence": "reviews"
+  },
+  {
+   "name": "EV Charging Station - Caltex Petrol Pump (Ghani Chowrangi, SITE)",
+   "operator": "Caltex / Solcraft",
+   "address": "E, VXVQ+F9F, 32B, Sindh Industrial Trading Estate (SITE), Karachi",
+   "city": "Karachi",
+   "province": "Sindh",
+   "lat": 24.8936899,
+   "lng": 66.9884144,
+   "coord_source": "google_maps_link",
+   "connectors": [
+    {
+     "type": "Other",
+     "power_kw": null,
+     "count": null
+    }
+   ],
+   "status": "operational",
+   "hours": "Open 24 hours",
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb315002742ebc1:0xfcfad3d326eb726d"
+   ],
+   "notes": "4.9★, 7 reviews, 4 photos; several reviews (latest a month ago) state EV charging at this Caltex pump is live and operational; reviews read promotional and give no kW/connector details",
+   "gmaps_rating": 4.9,
+   "gmaps_reviews": 7,
+   "evidence": "reviews"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Electric Vehicle Charging Station (Gulzar-e-Hijri)",
+   "lat": 24.9611536,
+   "lng": 67.1695137,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb339004daaa03d:0x43f50f265737c56a"
+   ],
+   "reason": "Not an EV charger: reviews are about a medical/welfare service and the connector panel (40 × 3300 kW unknown plug) is implausible"
+  },
+  {
+   "name": "BMW Destination Charging Station (4 Club Rd)",
+   "lat": 24.84695,
+   "lng": 67.02604,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33ddf05ee4c13:0x4a1cb70d53d6b33f"
+   ],
+   "reason": "Review says no charging station found at the location (fake / no charger)"
+  },
+  {
+   "name": "BMW Destination Charging Station (4 Club Rd, second pin)",
+   "lat": 24.8497026,
+   "lng": 67.0288023,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33ddf56e88b87:0xbddcb1fddb9df2da"
+   ],
+   "reason": "Only two text-less ratings and no charger-specific evidence; same site as a pin reported to have no charger"
+  },
+  {
+   "name": "ChargePK Charging Station (M-9, Gadap)",
+   "lat": 24.9859242,
+   "lng": 67.2097622,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb349007093c05f:0x3d8779af112ffd05"
+   ],
+   "reason": "Single short review and no photos; not enough evidence (possibly real: panel lists CCS 150 kW ×2, ~500 m from the verified ABB/Shell M-9 charger)"
+  },
+  {
+   "name": "BMW Destination Charging Station (Food St Rd, Lalazar)",
+   "lat": 24.8446829,
+   "lng": 66.9944594,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb315fe2320e3bf:0x64db8412abfbc9e2"
+   ],
+   "reason": "Review says there is no charging station there (fake / no charger)"
+  },
+  {
+   "name": "BMW Destination Charging Station (Shahra-e-Faisal)",
+   "lat": 24.882788,
+   "lng": 67.1140678,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb339411d0ed841:0xb5a80579a9ff831a"
+   ],
+   "reason": "Reviews report the charger not working for months / out of order; one asks for it to be delisted"
+  },
+  {
+   "name": "Zvolta ev charger",
+   "lat": 24.974155,
+   "lng": 67.035005,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb341e2941d2811:0x8fdc58b592176f79"
+   ],
+   "reason": "No reviews and no photos"
+  },
+  {
+   "name": "ZVolta Charging Station",
+   "lat": 24.942152,
+   "lng": 67.114598,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb339b49449380d:0xdf4c2a727e660345"
+   ],
+   "reason": "No reviews and no photos"
+  },
+  {
+   "name": "BMW Charging Station (Darwaish Colony)",
+   "lat": 24.868903,
+   "lng": 67.086996,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33eae14889a8d:0xf959227949813912"
+   ],
+   "reason": "Reviews say it is no longer an EV charging station (now a BMW body & paint shop)"
+  },
+  {
+   "name": "Master E-Charge (EV Charging Station)",
+   "lat": 24.929247,
+   "lng": 67.248983,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb337028f9d5b05:0x46d4a396126aea17"
+   ],
+   "reason": "No reviews; two photos without charger evidence"
+  },
+  {
+   "name": "Electric Vehicle Charging Station (National Highway, near Abbott)",
+   "lat": 24.85428,
+   "lng": 67.2445355,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb331a816850ccd:0x7fe4e15f2249a011"
+   ],
+   "reason": "Insufficient evidence: 5 ratings with owner replies only, 2 photos, one review asks whether charging is even available"
+  },
+  {
+   "name": "Electric Vehicle Charging Station",
+   "lat": 24.823798,
+   "lng": 67.035525,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33d00627a58ff:0x8f146a699d670123"
+   ],
+   "reason": "No reviews and no photos"
+  },
+  {
+   "name": "Crown Electric Mobility - University Rd",
+   "lat": 24.937446,
+   "lng": 67.147944,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3392368414a67:0x6967bd0567f5c674"
+   ],
+   "reason": "Electric bike / LFP battery shop, not a car charger"
+  },
+  {
+   "name": "Zvolta EV Charging",
+   "lat": 24.929624,
+   "lng": 67.11298,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33980363f0d65:0x4a24706607a94999"
+   ],
+   "reason": "No reviews and no photos"
+  },
+  {
+   "name": "Amanah Solution",
+   "lat": 24.835249,
+   "lng": 67.148185,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33bb38492f909:0xad94f9f6a81100a7"
+   ],
+   "reason": "No reviews and no photos; business, not a charger"
+  },
+  {
+   "name": "Zvolta EV Charging",
+   "lat": 24.864781,
+   "lng": 67.071024,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f5082434d41:0xcbb859922b42fef1"
+   ],
+   "reason": "No reviews and no photos (duplicate pin beside the verified Z-Volta PECHS site)"
+  },
+  {
+   "name": "SHO IQBAL PANDY",
+   "lat": 24.863371,
+   "lng": 66.980409,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f9ae9ef9b97:0xea49e487d97fb741"
+   ],
+   "reason": "Not an EV charger (personal/business listing, no reviews or photos)"
+  },
+  {
+   "name": "Al Mustafa Electric store",
+   "lat": 24.96799,
+   "lng": 67.071592,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3418f6f6a04e5:0x791543e7ec8d8327"
+   ],
+   "reason": "Electrical store, not an EV charger"
+  },
+  {
+   "name": "EV Wheels (Private) Limited - Karachi Office",
+   "lat": 24.936204,
+   "lng": 67.087811,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f8840059cd9:0x24a2d2b7ac634a4d"
+   ],
+   "reason": "Company office, not a charging location"
+  },
+  {
+   "name": "ZVolta Charging Station (PECHS)",
+   "lat": 24.857012,
+   "lng": 67.062872,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33fde6a8cecfb:0x489cf7248fa88b46"
+   ],
+   "reason": "Single text-less rating; no charger evidence"
+  },
+  {
+   "name": "Zvolta EV Charging (Byco, PHA Road)",
+   "lat": 24.921751,
+   "lng": 67.140837,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33903aaec7cb1:0x6d7ea3ca7fd30a44"
+   ],
+   "reason": "Only one review (raising an issue with the EV charging facility); not enough evidence it is usable"
+  },
+  {
+   "name": "Ali (solar installer)",
+   "lat": 24.834802,
+   "lng": 67.169558,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33bd7878cea1d:0x9ec2fb47c468d55b"
+   ],
+   "reason": "Solar installer; a review says there is no charger"
+  },
+  {
+   "name": "Zvolta EV Charging",
+   "lat": 24.831566,
+   "lng": 67.071485,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33dac18a2035d:0xb495078eb69a728e"
+   ],
+   "reason": "No reviews and no photos"
+  },
+  {
+   "name": "markiting",
+   "lat": 24.903255,
+   "lng": 67.034569,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f51b785d677:0xb7a51d14317af178"
+   ],
+   "reason": "Not an EV charger (no reviews or photos)"
+  },
+  {
+   "name": "Zvolta EV Charging (Ignite Padel)",
+   "lat": 24.813315,
+   "lng": 67.022896,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33dd94256e745:0x79a4a0487288d164"
+   ],
+   "reason": "Only one review (describes QR-app charging); not enough evidence"
+  },
+  {
+   "name": "Zvolta EV Charging",
+   "lat": 24.87305,
+   "lng": 67.082327,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f8eca73cc65:0x6a1e87848624be0c"
+   ],
+   "reason": "No reviews and no photos"
+  },
+  {
+   "name": "Iman battery and diagnostic centre",
+   "lat": 24.873337,
+   "lng": 67.163381,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb339b76fa6dd05:0x463805317a8e6bae"
+   ],
+   "reason": "Battery/diagnostic shop, not an EV charger"
+  },
+  {
+   "name": "CCTV camera installation",
+   "lat": 24.839346,
+   "lng": 67.074013,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33d8c89d5f95b:0xc4bdc4703101335b"
+   ],
+   "reason": "CCTV installer, not an EV charger"
+  },
+  {
+   "name": "Zvolta EV Charging",
+   "lat": 24.923376,
+   "lng": 67.089801,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f8210ec5e4d:0xc7b57efcf113d56a"
+   ],
+   "reason": "No reviews and no photos"
+  },
+  {
+   "name": "RevMobility Charging Station",
+   "lat": 24.847083,
+   "lng": 67.037488,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33dccdccac9ef:0x2a9de7db765cf27f"
+   ],
+   "reason": "No reviews and no photos"
+  },
+  {
+   "name": "RA Engineering Pvt LTD",
+   "lat": 24.897348,
+   "lng": 67.077536,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f488505fe9d:0xdfa6dc1699d73d1"
+   ],
+   "reason": "Power-generation company office, not a charger"
+  },
+  {
+   "name": "Sufyan Auto electrician",
+   "lat": 24.882962,
+   "lng": 66.891953,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3137966424a27:0x67fb159939585764"
+   ],
+   "reason": "Auto electrician, not an EV charger"
+  },
+  {
+   "name": "Sony Ele",
+   "lat": 24.82338,
+   "lng": 67.057386,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33d7ccfa2b123:0x960b06d609cda2d0"
+   ],
+   "reason": "Not an EV charger (no reviews or photos)"
+  },
+  {
+   "name": "Muzammil motor winding shop",
+   "lat": 24.834218,
+   "lng": 67.138187,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33b59f19dbb69:0xe116428b0c4234a9"
+   ],
+   "reason": "Motor winding shop, not an EV charger"
+  },
+  {
+   "name": "ILYAS & BROTHERS MOBILE",
+   "lat": 24.868996,
+   "lng": 66.959531,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3155c90c409e9:0x3b4842ccc6f48aa4"
+   ],
+   "reason": "Mobile shop, not an EV charger"
+  },
+  {
+   "name": "Fakhar cool point (Bahria Town)",
+   "lat": 25.029426,
+   "lng": 67.304345,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f67a2ad6679:0x4abc6b6818e949bb"
+   ],
+   "reason": "Reviews mention only generic service; no EV charger evidence"
+  },
+  {
+   "name": "Guddu tyre shop",
+   "lat": 24.942731,
+   "lng": 67.020341,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb34135c95d9a6f:0x4f57185fb0214823"
+   ],
+   "reason": "Tyre shop, not an EV charger"
+  },
+  {
+   "name": "M.YASEEN",
+   "lat": 24.966445,
+   "lng": 67.082809,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3415b5c22aedf:0x37882c7463e4c472"
+   ],
+   "reason": "Not an EV charger (no reviews or photos)"
+  },
+  {
+   "name": "GO petrol pump by Caspian Oils",
+   "lat": 24.8563,
+   "lng": 66.914047,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3151b4d7ab97b:0x9d796d6fd16abbb2"
+   ],
+   "reason": "No reviews and no photos showing a charger"
+  },
+  {
+   "name": "Kinetic Charging Station",
+   "lat": 24.857543,
+   "lng": 67.06121,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33fc4e97eaa7f:0x62d3c0b92dee734d"
+   ],
+   "reason": "No reviews and no photos"
+  },
+  {
+   "name": "Car and Scootey dealer",
+   "lat": 25.056601,
+   "lng": 67.108737,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3455abda0004b:0x58cc5b12f0998be6"
+   ],
+   "reason": "Vehicle dealer, no charger evidence"
+  },
+  {
+   "name": "HARMAIN ELECTRIC",
+   "lat": 24.812749,
+   "lng": 67.107323,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33b9011041887:0x9dde5944454f0251"
+   ],
+   "reason": "Electrical shop, not an EV charger"
+  },
+  {
+   "name": "Energy power",
+   "lat": 24.944782,
+   "lng": 67.057257,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb34149a3664eb3:0xdab677ea67f8a3f"
+   ],
+   "reason": "Not an EV charger (no reviews or photos)"
+  },
+  {
+   "name": "H&A electrical solution",
+   "lat": 24.979913,
+   "lng": 67.056168,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3410b8134f68f:0xdb4b2616c16ec1f6"
+   ],
+   "reason": "Electrical contractor, not an EV charger"
+  },
+  {
+   "name": "shakoor",
+   "lat": 24.79368,
+   "lng": 67.064331,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33deee8daa9e3:0xf3a5812db1a5c5ff"
+   ],
+   "reason": "Not an EV charger (single text-less rating)"
+  },
+  {
+   "name": "Shell Select - Khayaban-e-Bahria",
+   "lat": 24.817675,
+   "lng": 67.065487,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33c5c1599cdc7:0x6344d4212a8ea45"
+   ],
+   "reason": "Convenience store at a Shell fuel station; reviews and details show no EV charger"
+  },
+  {
+   "name": "Shell (Khayaban-e-Bahria, DHA Phase 5)",
+   "lat": 24.817605,
+   "lng": 67.065548,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33c5c6bb63751:0xf28fb2ddbbb381dc"
+   ],
+   "reason": "Ordinary Shell fuel station; reviews mention fuel only, no EV charger"
+  },
+  {
+   "name": "Shell (Shahrah-e-Pakistan, FB Area)",
+   "lat": 24.941359,
+   "lng": 67.082239,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f5a0820bd01:0xae9f9ab4161cb7e7"
+   ],
+   "reason": "Ordinary Shell fuel station; reviews mention fuel only, no EV charger"
+  },
+  {
+   "name": "Tesla Laptops",
+   "lat": 24.904725,
+   "lng": 67.078093,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f3b174da89d:0xf376fbe44e00da68"
+   ],
+   "reason": "Computer store matching the word 'Tesla', not a charger"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.830333,
+   "lng": 67.034713,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33d416417a037:0x4149b0ddd76186e4"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.900972,
+   "lng": 67.116972,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3392288055157:0x30e717363295b7f5"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.910423,
+   "lng": 66.957084,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3152155f3fed9:0x5d96971cb2bfd5f"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.859274,
+   "lng": 67.05826,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33e83529e5e21:0x9e406a200d0f838"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.940643,
+   "lng": 67.072012,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f19291bb4a5:0x58e7fba35fe69c1a"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.925501,
+   "lng": 67.033055,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f908b5cbd2d:0x9d9f141e268c5d4b"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.969892,
+   "lng": 67.067251,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb340eb02be604f:0x98b0b24f94f86723"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.927083,
+   "lng": 67.109139,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb338c70037bd23:0x7791d06a6a8d5759"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.778445,
+   "lng": 67.087795,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33caf2e80211d:0xcd2305695032b015"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.857098,
+   "lng": 67.043348,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33e9b80a8dbbd:0xf9ca108b52b687c6"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.856987,
+   "lng": 67.033911,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33e70bd6f1f5d:0x59d2ca465b6d3752"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.847613,
+   "lng": 67.023473,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33e0aa834a09f:0xc3ec946080e81d35"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.901639,
+   "lng": 67.111639,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3392406125155:0x1588e44e3ed02051"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell Select (Gulistan-e-Jauhar)",
+   "lat": 24.900589,
+   "lng": 67.116853,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3396509560f87:0xc4018b84c8b7dee7"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.918917,
+   "lng": 67.072694,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f836c9281a5:0xac52f175aff6ff3a"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.876617,
+   "lng": 66.965981,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb315a45b21e17d:0x1aa0ec052beb0794"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.829662,
+   "lng": 67.05274,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33c498af3d567:0x7ee92fe7bff1ed8e"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.84329,
+   "lng": 67.141118,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x391fa8db5eba961b:0xb9032c33d5d4e1e1"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.981511,
+   "lng": 67.065434,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb340e68a119b93:0x501263e1fb493feb"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.815731,
+   "lng": 67.018761,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33dc1b1a3f321:0x7787652866f2c318"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.840735,
+   "lng": 67.05954,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33c3a9017b60f:0xc4eedcc7e470b658"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.816864,
+   "lng": 67.009119,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33d5dadf45565:0x1fb2e968def2d761"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell (M-9 Motorway, Gadap)",
+   "lat": 24.985446,
+   "lng": 67.215455,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb349733517542f:0x4113125a1025843a"
+   ],
+   "reason": "Shell fuel-station listing for the M-9 site; the charger there is listed separately (ABB Charging Station, verified)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.917917,
+   "lng": 67.073545,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f3c2dc9a9f7:0xad256ad28b2fe32b"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.882965,
+   "lng": 67.03711,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33e5c5d8923a5:0x4fe7511474c42891"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.885,
+   "lng": 67.0556,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33ef1acb5f213:0x6da020ffd94f4297"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.846918,
+   "lng": 67.055639,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33c2f21dae327:0x6f84b830b4c24b2c"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.9065,
+   "lng": 66.97941,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3156a4197bdad:0x583095002c6097e2"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.956195,
+   "lng": 67.09864,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb347538a60ea07:0xf2153e34eee80c99"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.820354,
+   "lng": 67.122738,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33ba0a42a99f7:0x85b0b6baa411015"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.886578,
+   "lng": 67.156204,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb339312176fe41:0xcde88d884f6516d7"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.906263,
+   "lng": 67.031366,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33fba7e8c72d7:0x69445e7a00e7a296"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.817514,
+   "lng": 66.97704,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb317874134c5b1:0xf3436707a4115d17"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.870028,
+   "lng": 66.957417,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb315b18b97c58f:0xaf9d20b8f1c266e8"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.877573,
+   "lng": 67.03792,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33e5c5dfb36af:0xdfab6aaef1b9e7b8"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.887273,
+   "lng": 67.163215,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33993707a44d3:0xda665f67400e7b32"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.847089,
+   "lng": 67.011468,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f12519f4bfd:0x8b7d3189dfce9455"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.890149,
+   "lng": 67.052039,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f309243e415:0x6e923da885335db0"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.833058,
+   "lng": 67.081023,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33c6d743a50c1:0xbff5501c54fc7cc2"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.893468,
+   "lng": 66.989318,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3157987521db7:0x645685abbc689e7f"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.931919,
+   "lng": 67.205224,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3379a459804b5:0x6c76d5790385fefe"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.9093,
+   "lng": 67.0102,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f98e1d3c53b:0xcc475cb06f164f81"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.91975,
+   "lng": 67.002225,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33fe3b14af3a3:0x586ad01086d16df8"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.955466,
+   "lng": 67.047308,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb34100760b73fb:0x14fcec62e91f4572"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.910645,
+   "lng": 67.016909,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33fc160bd9857:0x830c8efe11c9c88d"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.963472,
+   "lng": 67.107648,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3477019a24d9b:0xc22c0a438e0dad58"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.949145,
+   "lng": 67.006597,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb34151db889d95:0x7ba17a97b5eda621"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.865782,
+   "lng": 67.007318,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33e18fc4b88ef:0x6963462a48fee852"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell Petrol Pump",
+   "lat": 24.93716,
+   "lng": 66.999335,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb340002d6b232b:0x7d1e0dde5380e2f5"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.911316,
+   "lng": 67.004076,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f2a4ef3d0d1:0x2b33ea3cf440ba4c"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.869619,
+   "lng": 67.028099,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33e6a293a3d6f:0xad3acf15ce7acbe5"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.905873,
+   "lng": 67.006288,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33fdbbf842b09:0x4d08a955c0cc13af"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.819382,
+   "lng": 66.975229,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb317406e78914b:0x28951a3f6ea02a8d"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell Pakistan Limited Hut A-9 (beach hut)",
+   "lat": 24.852644,
+   "lng": 66.882545,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb31395cb647f2b:0x8d05fa4414ca2e3d"
+   ],
+   "reason": "Shell company beach hut, not a fuel or charging site"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.84561,
+   "lng": 66.996897,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33e013842505d:0x97fabb6918d4fe3"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.8984,
+   "lng": 67.1535,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb339849d579f13:0x418e959527b93c34"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.902567,
+   "lng": 67.046514,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f05358ea84f:0x183ba98299c37a6c"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Asian Petroleum Services (Shell)",
+   "lat": 24.844681,
+   "lng": 67.153257,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33a487c732d63:0x8fc45e9d7c1b2fe6"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.9417,
+   "lng": 67.0865,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33f44df3e48b3:0x15d35e589a2fad2"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Connaught House Shell",
+   "lat": 24.837433,
+   "lng": 67.031099,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33d7f7d781a4f:0x939f46b80b9b7461"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  },
+  {
+   "name": "Shell",
+   "lat": 24.861361,
+   "lng": 67.352667,
+   "source_urls": [
+    "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb3331edbcf6f9f:0x494d5f285fb8602"
+   ],
+   "reason": "Ordinary Shell fuel station from the 'Shell Recharge Karachi' search; listing category and details show no EV charger (Shell lists EV charging only at its Askari-4, Defence and Oasis Karachi sites)"
+  }
+ ],
+ "out_of_scope": [
+  {
+   "name": "Chetan communication",
+   "lat": 25.3153466,
+   "lng": 68.4130983,
+   "url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x394c6f32073b488d:0x2b60835d1298fb30",
+   "note": "Hyderabad, outside Karachi"
+  },
+  {
+   "name": "~58 results for 'EV charging station Saddar' resolved to Saddar, Rawalpindi",
+   "lat": null,
+   "lng": null,
+   "url": null,
+   "note": "Google interpreted 'Saddar' as Rawalpindi; not checked (covered by the Islamabad/Rawalpindi research)"
+  }
+ ],
+ "unchecked": [
+  {
+   "name": "EV Electric Car Chargers",
+   "lat": 24.860402,
+   "lng": 67.064689,
+   "url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33ea59a2fffff:0x261eacfe1a3ddeea",
+   "reviews": 28,
+   "note": "4.9★ (28); category 'Electric vehicle charging station contractor' — likely an installer, needs checking"
+  },
+  {
+   "name": "PSO Petrol Pump (Q Star, Main Korangi Rd, opp. CSD)",
+   "lat": 24.852994,
+   "lng": 67.052726,
+   "url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x3eb33c29fbc0242f:0xd0c9827f8da6c6f2",
+   "reviews": 426,
+   "note": "4.1★ (426) gas station from the 'PSO EV charging Karachi' search; EV charger not yet confirmed"
+  },
+  {
+   "name": "BMW Destination Charging Station (Karachi–Hyderabad Motorway)",
+   "lat": 25.17708,
+   "lng": 67.79653,
+   "url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x394c96432597cfd5:0x4fe38d9752b7a21",
+   "reviews": 12,
+   "note": "3.3★ (12) on the M-9; reviews not read"
+  },
+  {
+   "name": "Electric Vehicle Charging Station (Bilal Caltex, M-9)",
+   "lat": 25.1641114,
+   "lng": 67.6859715,
+   "url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x394cbd2aba7c455d:0xe74666bdd39f33c",
+   "reviews": 0,
+   "note": "No reviews per search card"
+  }
+ ]
+}
