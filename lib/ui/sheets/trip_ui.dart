@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_map/flutter_map.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:provider/provider.dart';
 
@@ -36,13 +35,13 @@ class TripHeader extends StatelessWidget {
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Row(children: [
-              const Icon(Icons.trip_origin_rounded, size: 12, color: VoltColors.blue),
+              Icon(Icons.trip_origin_rounded, size: 12, color: VoltColors.blue),
               const SizedBox(width: 6),
               Expanded(child: Text(req?.originName ?? '', maxLines: 1, overflow: TextOverflow.ellipsis, style: VoltText.body(13, color: VoltColors.text2))),
             ]),
             const SizedBox(height: 3),
             Row(children: [
-              const Icon(Icons.place_rounded, size: 13, color: VoltColors.volt),
+              Icon(Icons.place_rounded, size: 13, color: VoltColors.volt),
               const SizedBox(width: 5),
               Expanded(
                 child: Text(req?.destinationName ?? '', maxLines: 1, overflow: TextOverflow.ellipsis, style: VoltText.body(15, weight: FontWeight.w700)),
@@ -144,7 +143,7 @@ class TripSheetContent extends StatelessWidget {
               border: Border.all(color: VoltColors.amber.withValues(alpha: 0.4)),
             ),
             child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              const Icon(Icons.warning_amber_rounded, color: VoltColors.amber, size: 20),
+              Icon(Icons.warning_amber_rounded, color: VoltColors.amber, size: 20),
               const SizedBox(width: 10),
               Expanded(child: Text(t.warning!, style: VoltText.body(13, color: VoltColors.text))),
             ]),
@@ -229,7 +228,7 @@ class _Node extends StatelessWidget {
     this.icon,
     this.number,
     this.detail,
-    this.detailColor = VoltColors.volt,
+    this.detailColor,
     this.last = false,
   });
 
@@ -239,7 +238,7 @@ class _Node extends StatelessWidget {
   final String title;
   final String subtitle;
   final String? detail;
-  final Color detailColor;
+  final Color? detailColor;
   final VoidCallback onTap;
   final bool last;
 
@@ -279,7 +278,7 @@ class _Node extends StatelessWidget {
                 Text(subtitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: VoltText.body(12.5, color: VoltColors.text2)),
                 if (detail != null) ...[
                   const SizedBox(height: 4),
-                  Text(detail!, style: VoltText.body(12.5, weight: FontWeight.w600, color: detailColor)),
+                  Text(detail!, style: VoltText.body(12.5, weight: FontWeight.w600, color: detailColor ?? VoltColors.volt)),
                 ],
               ]),
             ),
@@ -307,86 +306,5 @@ class _Leg extends StatelessWidget {
           const SizedBox(width: 6),
           Text('${Fmt.distance(meters, miles: miles)} · ${Fmt.duration(seconds)}', style: VoltText.body(12.5, color: VoltColors.text3)),
         ]),
-      );
-}
-
-/// Numbered charging stops and the destination flag on the map.
-class TripStopsLayer extends StatelessWidget {
-  const TripStopsLayer({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    final (mode, trip, nav) = context.select((AppState s) => (s.mode, s.trip, s.tripNav));
-    if (trip == null || !(mode == AppMode.trip || (mode == AppMode.navigating && nav))) return const SizedBox.shrink();
-    final markers = <Marker>[
-      Marker(
-        point: trip.request.destination,
-        width: 44,
-        height: 52,
-        alignment: Alignment.topCenter,
-        child: const _DestinationPin(),
-      ),
-      for (var i = 0; i < trip.stops.length; i++)
-        Marker(
-          point: trip.stops[i].charger.position,
-          width: 64,
-          height: 50,
-          alignment: Alignment.topCenter,
-          rotate: true,
-          child: _StopPin(number: i + 1),
-        ),
-    ];
-    if (mode == AppMode.trip) {
-      markers.insert(
-        0,
-        Marker(
-          point: trip.request.origin,
-          width: 22,
-          height: 22,
-          child: Container(
-            decoration: BoxDecoration(color: VoltColors.bg, shape: BoxShape.circle, border: Border.all(color: VoltColors.blue, width: 4)),
-          ),
-        ),
-      );
-    }
-    return MarkerLayer(markers: markers, rotate: true);
-  }
-}
-
-class _StopPin extends StatelessWidget {
-  const _StopPin({required this.number});
-  final int number;
-
-  @override
-  Widget build(BuildContext context) => Align(
-        alignment: Alignment.bottomCenter,
-        child: Column(mainAxisSize: MainAxisSize.min, children: [
-          Container(
-            height: 32,
-            padding: const EdgeInsets.fromLTRB(7, 0, 11, 0),
-            decoration: BoxDecoration(
-              color: VoltColors.volt,
-              borderRadius: BorderRadius.circular(999),
-              border: Border.all(color: VoltColors.onVolt, width: 2),
-              boxShadow: [BoxShadow(color: VoltColors.volt.withValues(alpha: 0.3), spreadRadius: 4)],
-            ),
-            child: Row(mainAxisSize: MainAxisSize.min, children: [
-              const Icon(Icons.ev_station_rounded, size: 17, color: VoltColors.onVolt),
-              const SizedBox(width: 2),
-              Text('$number', style: VoltText.display(14, color: VoltColors.onVolt)),
-            ]),
-          ),
-          Container(width: 3, height: 8, color: VoltColors.volt),
-        ]),
-      );
-}
-
-class _DestinationPin extends StatelessWidget {
-  const _DestinationPin();
-
-  @override
-  Widget build(BuildContext context) => const Align(
-        alignment: Alignment.bottomCenter,
-        child: Icon(Icons.location_on_rounded, size: 46, color: VoltColors.red, shadows: [Shadow(color: Colors.black54, blurRadius: 6)]),
       );
 }

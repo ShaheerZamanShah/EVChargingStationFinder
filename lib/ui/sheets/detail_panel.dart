@@ -53,7 +53,7 @@ class ChargerDetailPanel extends StatelessWidget {
             if (c.home) ...[
               const SizedBox(height: 6),
               Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                const Padding(padding: EdgeInsets.only(top: 1), child: Icon(Icons.home_outlined, size: 16, color: VoltColors.text2)),
+                Padding(padding: EdgeInsets.only(top: 1), child: Icon(Icons.home_outlined, size: 16, color: VoltColors.text2)),
                 const SizedBox(width: 6),
                 Expanded(
                   child: Text(
@@ -98,7 +98,7 @@ class ChargerDetailPanel extends StatelessWidget {
             if (c.approximate) ...[
               const SizedBox(height: 10),
               Row(children: [
-                const Icon(Icons.info_outline_rounded, size: 16, color: VoltColors.amber),
+                Icon(Icons.info_outline_rounded, size: 16, color: VoltColors.amber),
                 const SizedBox(width: 6),
                 Expanded(
                   child: Text('Pin is approximate — confirm the exact spot on arrival.',
@@ -122,7 +122,7 @@ class ChargerDetailPanel extends StatelessWidget {
                       border: Border.all(color: VoltColors.amber.withValues(alpha: 0.45)),
                     ),
                     child: Row(children: [
-                      const Icon(Icons.battery_alert_rounded, color: VoltColors.amber, size: 22),
+                      Icon(Icons.battery_alert_rounded, color: VoltColors.amber, size: 22),
                       const SizedBox(width: 10),
                       Expanded(
                         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -131,9 +131,9 @@ class ChargerDetailPanel extends StatelessWidget {
                           Text('Plan this trip with charging stops', style: VoltText.body(12.5, color: VoltColors.text2)),
                         ]),
                       ),
-                      const Icon(Icons.alt_route_rounded, color: VoltColors.volt),
+                      Icon(Icons.alt_route_rounded, color: VoltColors.volt),
                       const SizedBox(width: 4),
-                      const Icon(Icons.chevron_right_rounded, color: VoltColors.text2),
+                      Icon(Icons.chevron_right_rounded, color: VoltColors.text2),
                     ]),
                   ),
                 ),
@@ -190,7 +190,7 @@ class ChargerDetailPanel extends StatelessWidget {
               Center(
                 child: TextButton.icon(
                   onPressed: () => s.removePublished(c),
-                  icon: const Icon(Icons.delete_outline_rounded, size: 18, color: VoltColors.red),
+                  icon: Icon(Icons.delete_outline_rounded, size: 18, color: VoltColors.red),
                   label: Text('Remove from map (owner)', style: VoltText.body(13, weight: FontWeight.w600, color: VoltColors.red)),
                 ),
               ),
@@ -275,7 +275,7 @@ class _InlineError extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(14, 10, 8, 10),
         decoration: BoxDecoration(color: VoltColors.red.withValues(alpha: 0.1), borderRadius: BorderRadius.circular(VoltRadii.md)),
         child: Row(children: [
-          const Icon(Icons.error_outline_rounded, color: VoltColors.red, size: 20),
+          Icon(Icons.error_outline_rounded, color: VoltColors.red, size: 20),
           const SizedBox(width: 10),
           Expanded(child: Text(message, style: VoltText.body(13, color: VoltColors.text))),
           TextButton(onPressed: onRetry, child: Text('Retry', style: VoltText.body(13, weight: FontWeight.w700, color: VoltColors.volt))),

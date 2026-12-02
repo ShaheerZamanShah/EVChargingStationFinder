@@ -15,10 +15,26 @@ Future<T?> showVoltSheet<T>(BuildContext context, Widget child) => showModalBott
       context: context,
       isScrollControlled: true,
       useSafeArea: true,
-      backgroundColor: VoltColors.surface,
-      barrierColor: Colors.black.withValues(alpha: 0.55),
-      builder: (_) => child,
+      // The sheet paints its own background so it follows a light/dark
+      // switch made while it's open.
+      backgroundColor: Colors.transparent,
+      elevation: 0,
+      barrierColor: Colors.black.withValues(alpha: VoltColors.isDark ? 0.55 : 0.35),
+      builder: (_) => _SheetSurface(child: child),
     );
+
+class _SheetSurface extends StatelessWidget {
+  const _SheetSurface({required this.child});
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => Material(
+        color: VoltColors.surface,
+        clipBehavior: Clip.antiAlias,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(VoltRadii.xl))),
+        child: child,
+      );
+}
 
 // ------------------------------------------------------------------ range
 
@@ -310,7 +326,7 @@ class LayersSheet extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final s = context.watch<AppState>();
-    Widget card(MapStyle style, String label, IconData icon, List<Color> colors) {
+    Widget card(MapStyle style, String label, IconData icon, List<Color> colors, Color iconColor) {
       final sel = s.mapStyle == style;
       return Expanded(
         child: Semantics(
@@ -320,22 +336,27 @@ class LayersSheet extends StatelessWidget {
           excludeSemantics: true,
           child: Pressable(
             onTap: () {
+              HapticFeedback.selectionClick();
               s.setMapStyle(style);
-              Navigator.of(context).pop();
             },
             child: Column(children: [
               AnimatedContainer(
                 duration: const Duration(milliseconds: 180),
-                height: 86,
+                height: 74,
                 decoration: BoxDecoration(
-                  gradient: LinearGradient(colors: colors, begin: Alignment.topLeft, end: Alignment.bottomRight),
-                  borderRadius: BorderRadius.circular(18),
-                  border: Border.all(color: sel ? VoltColors.volt : VoltColors.line, width: sel ? 2 : 1),
+                  gradient: LinearGradient(
+                    colors: colors,
+                    stops: colors.length == 4 ? const [0, 0.5, 0.5, 1] : null,
+                    begin: Alignment.topLeft,
+                    end: Alignment.bottomRight,
+                  ),
+                  borderRadius: BorderRadius.circular(16),
+                  border: Border.all(color: sel ? VoltColors.volt : VoltColors.line, width: sel ? 2.5 : 1),
                 ),
-                child: Center(child: Icon(icon, color: Colors.white.withValues(alpha: 0.9))),
+                child: Center(child: Icon(icon, color: iconColor)),
               ),
               const SizedBox(height: 8),
-              Text(label, style: VoltText.body(13, weight: FontWeight.w600, color: sel ? VoltColors.volt : VoltColors.text)),
+              Text(label, style: VoltText.body(12.5, weight: FontWeight.w600, color: sel ? VoltColors.volt : VoltColors.text)),
             ]),
           ),
         ),
@@ -347,15 +368,76 @@ class LayersSheet extends StatelessWidget {
       child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
         const SheetHandle(),
         const SizedBox(height: 8),
+        Text('Appearance', style: VoltText.display(20, weight: FontWeight.w600)),
+        const SizedBox(height: 12),
+        const AppearanceSelector(),
+        const SizedBox(height: 22),
         Text('Map style', style: VoltText.display(20, weight: FontWeight.w600)),
-        const SizedBox(height: 16),
+        const SizedBox(height: 4),
+        Text('Auto matches the map to light or dark mode.', style: VoltText.body(13, color: VoltColors.text2)),
+        const SizedBox(height: 14),
         Row(children: [
-          card(MapStyle.dark, 'Night', Icons.dark_mode_rounded, const [Color(0xFF1A2230), Color(0xFF0B0F15)]),
-          const SizedBox(width: 12),
-          card(MapStyle.streets, 'Streets', Icons.map_rounded, const [Color(0xFF9BB7C9), Color(0xFF4F6E84)]),
-          const SizedBox(width: 12),
-          card(MapStyle.satellite, 'Satellite', Icons.satellite_alt_rounded, const [Color(0xFF3E5B3A), Color(0xFF1F2B1C)]),
+          card(MapStyle.auto, 'Auto', Icons.brightness_auto_rounded,
+              const [Color(0xFFF2EEE8), Color(0xFFDCE6EE), Color(0xFF1F2732), Color(0xFF0D1218)], Colors.white),
+          const SizedBox(width: 10),
+          card(MapStyle.day, 'Day', Icons.light_mode_rounded, const [Color(0xFFF8F4F0), Color(0xFFBFD8EC)], const Color(0xFF4D5866)),
+          const SizedBox(width: 10),
+          card(MapStyle.night, 'Night', Icons.dark_mode_rounded, const [Color(0xFF283240), Color(0xFF0D1218)], const Color(0xFFDDE3EA)),
+          const SizedBox(width: 10),
+          card(MapStyle.satellite, 'Satellite', Icons.satellite_alt_rounded, const [Color(0xFF4A6B45), Color(0xFF1F2B1C)], Colors.white),
         ]),
+      ]),
+    );
+  }
+}
+
+/// System / Light / Dark switch for the whole app.
+class AppearanceSelector extends StatelessWidget {
+  const AppearanceSelector({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final s = context.watch<AppState>();
+    Widget seg(AppTheme t, String label, IconData icon) {
+      final sel = s.appTheme == t;
+      return Expanded(
+        child: Semantics(
+          button: true,
+          selected: sel,
+          label: '$label appearance',
+          excludeSemantics: true,
+          child: Pressable(
+            onTap: () {
+              if (sel) return;
+              HapticFeedback.selectionClick();
+              s.setAppTheme(t);
+            },
+            child: AnimatedContainer(
+              duration: const Duration(milliseconds: 180),
+              height: 44,
+              decoration: BoxDecoration(
+                color: sel ? VoltColors.surface : Colors.transparent,
+                borderRadius: BorderRadius.circular(12),
+                boxShadow: sel ? [BoxShadow(color: Colors.black.withValues(alpha: VoltColors.isDark ? 0.4 : 0.1), blurRadius: 8, offset: const Offset(0, 2))] : null,
+              ),
+              child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                Icon(icon, size: 18, color: sel ? VoltColors.volt : VoltColors.text2),
+                const SizedBox(width: 6),
+                Text(label, style: VoltText.body(13.5, weight: FontWeight.w600, color: sel ? VoltColors.text : VoltColors.text2)),
+              ]),
+            ),
+          ),
+        ),
+      );
+    }
+
+    return Container(
+      padding: const EdgeInsets.all(4),
+      decoration: BoxDecoration(color: VoltColors.surface3, borderRadius: BorderRadius.circular(16)),
+      child: Row(children: [
+        seg(AppTheme.system, 'System', Icons.phone_android_rounded),
+        seg(AppTheme.light, 'Light', Icons.light_mode_rounded),
+        seg(AppTheme.dark, 'Dark', Icons.dark_mode_rounded),
       ]),
     );
   }
@@ -415,7 +497,7 @@ class _SavedSheetState extends State<SavedSheet> {
                   border: Border.all(color: VoltColors.volt.withValues(alpha: 0.45)),
                 ),
                 child: Row(children: [
-                  const Icon(Icons.add_location_alt_rounded, color: VoltColors.volt),
+                  Icon(Icons.add_location_alt_rounded, color: VoltColors.volt),
                   const SizedBox(width: 12),
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -423,7 +505,7 @@ class _SavedSheetState extends State<SavedSheet> {
                       Text('Help other drivers — takes 30 seconds', style: VoltText.body(12.5, color: VoltColors.text2)),
                     ]),
                   ),
-                  const Icon(Icons.chevron_right_rounded, color: VoltColors.text2),
+                  Icon(Icons.chevron_right_rounded, color: VoltColors.text2),
                 ]),
               ),
             ),
@@ -477,7 +559,7 @@ class _SavedSheetState extends State<SavedSheet> {
                   alignment: Alignment.centerRight,
                   padding: const EdgeInsets.only(right: 20),
                   decoration: BoxDecoration(color: VoltColors.red.withValues(alpha: 0.2), borderRadius: BorderRadius.circular(18)),
-                  child: const Icon(Icons.delete_outline_rounded, color: VoltColors.red),
+                  child: Icon(Icons.delete_outline_rounded, color: VoltColors.red),
                 ),
                 onDismissed: (_) => s.toggleSaved(c),
                 child: ChargerTile(
@@ -492,6 +574,8 @@ class _SavedSheetState extends State<SavedSheet> {
             ],
           const SizedBox(height: 18),
           Text('Preferences', style: VoltText.display(18, weight: FontWeight.w600)),
+          const SizedBox(height: 10),
+          const AppearanceSelector(),
           const SizedBox(height: 10),
           Container(
             decoration: BoxDecoration(color: VoltColors.surface2, borderRadius: BorderRadius.circular(18)),
@@ -574,7 +658,7 @@ class _SourceLink extends StatelessWidget {
           padding: const EdgeInsets.symmetric(vertical: 10),
           child: Row(children: [
             Expanded(child: Text(label, style: VoltText.body(13.5, color: VoltColors.text2))),
-            const Icon(Icons.open_in_new_rounded, size: 16, color: VoltColors.text3),
+            Icon(Icons.open_in_new_rounded, size: 16, color: VoltColors.text3),
           ]),
         ),
       );

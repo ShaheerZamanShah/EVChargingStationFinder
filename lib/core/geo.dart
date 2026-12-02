@@ -30,9 +30,54 @@ LatLng offsetPoint(LatLng from, double meters, double bearingDeg) {
   return LatLng(_deg(lat2), ((_deg(lon2) + 540) % 360) - 180);
 }
 
-/// Ground metres per screen pixel at [zoom] (256px tiles).
+/// Ground metres per logical pixel at [zoom] for MapLibre (512px tiles).
 double metersPerPixel(double latitude, double zoom) =>
-    156543.03392 * math.cos(_rad(latitude)) / math.pow(2, zoom);
+    78271.517 * math.cos(_rad(latitude)) / math.pow(2, zoom);
+
+/// Zoom (MapLibre / 512px tiles) that fits [b] into a [width]x[height] view.
+double zoomToFit(GeoBounds b, double width, double height, {double maxZoom = 17.5, double minZoom = 2}) {
+  double mercY(double lat) {
+    final s = math.sin(_rad(lat.clamp(-85.0, 85.0)));
+    return math.log((1 + s) / (1 - s)) / 2;
+  }
+
+  final dx = (b.east - b.west).abs() / 360;
+  final dy = (mercY(b.north) - mercY(b.south)).abs() / (2 * math.pi);
+  final zx = dx <= 0 ? maxZoom : math.log(width / (512 * dx)) / math.ln2;
+  final zy = dy <= 0 ? maxZoom : math.log(height / (512 * dy)) / math.ln2;
+  return math.min(zx, zy).clamp(minZoom, maxZoom).toDouble();
+}
+
+/// Simple lat/lng bounding box.
+class GeoBounds {
+  const GeoBounds(this.south, this.west, this.north, this.east);
+
+  factory GeoBounds.fromPoints(Iterable<LatLng> pts) {
+    var s = 90.0, w = 180.0, n = -90.0, e = -180.0;
+    for (final p in pts) {
+      s = math.min(s, p.latitude);
+      n = math.max(n, p.latitude);
+      w = math.min(w, p.longitude);
+      e = math.max(e, p.longitude);
+    }
+    return GeoBounds(s, w, n, e);
+  }
+
+  final double south, west, north, east;
+
+  LatLng get center => LatLng((south + north) / 2, (west + east) / 2);
+  LatLng get northEast => LatLng(north, east);
+  LatLng get southWest => LatLng(south, west);
+
+  bool contains(LatLng p) => p.latitude >= south && p.latitude <= north && p.longitude >= west && p.longitude <= east;
+
+  bool containsBounds(GeoBounds o) => o.south >= south && o.north <= north && o.west >= west && o.east <= east;
+
+  GeoBounds pad(double f) {
+    final dLat = (north - south) * f, dLng = (east - west) * f;
+    return GeoBounds(south - dLat, west - dLng, north + dLat, east + dLng);
+  }
+}
 
 List<double> cumulativeDistances(List<LatLng> pts) {
   final out = List<double>.filled(pts.length, 0);

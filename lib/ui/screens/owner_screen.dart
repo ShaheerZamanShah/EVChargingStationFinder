@@ -113,7 +113,7 @@ class _SignInState extends State<_SignIn> {
           height: 64,
           alignment: Alignment.center,
           decoration: BoxDecoration(color: VoltColors.volt.withValues(alpha: 0.14), borderRadius: BorderRadius.circular(20)),
-          child: const Icon(Icons.admin_panel_settings_rounded, color: VoltColors.volt, size: 32),
+          child: Icon(Icons.admin_panel_settings_rounded, color: VoltColors.volt, size: 32),
         ),
       ),
       const SizedBox(height: 16),
@@ -235,7 +235,7 @@ class _DashboardState extends State<_Dashboard> {
                         alignment: Alignment.centerRight,
                         child: TextButton.icon(
                           onPressed: () => _confirmRemove(c),
-                          icon: const Icon(Icons.delete_outline_rounded, size: 18, color: VoltColors.red),
+                          icon: Icon(Icons.delete_outline_rounded, size: 18, color: VoltColors.red),
                           label: Text('Remove', style: VoltText.body(13, weight: FontWeight.w600, color: VoltColors.red)),
                         ),
                       ),
@@ -340,7 +340,7 @@ class _SubmissionCardState extends State<_SubmissionCard> {
         if (c.home) ...[
           const SizedBox(height: 4),
           Row(children: [
-            const Icon(Icons.home_outlined, size: 15, color: VoltColors.text2),
+            Icon(Icons.home_outlined, size: 15, color: VoltColors.text2),
             const SizedBox(width: 5),
             Text('Home charger — address shown without house number', style: VoltText.body(12.5, color: VoltColors.text2)),
           ]),

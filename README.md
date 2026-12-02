@@ -4,7 +4,7 @@ A Flutter app for iOS and Android that shows every EV charger on a dark, high-co
 
 ## Features
 
-- **Live charger map.** Chargers load for whatever area you're looking at. They group into clusters when you zoom out, and each pin is coloured by type: green for fast DC, blue for AC, amber for partly working, grey for offline.
+- **Live charger map.** A native GPU map (MapLibre) with vector tiles: smooth pan, zoom, rotate and tilt, 3D buildings up close. Chargers load as soon as the map stops moving, and the list switches to "In this area" when you pan away from yourself. Pins group into clusters when you zoom out, and each pin is coloured by type: green for fast DC, blue for AC, amber for partly working, grey for offline.
 - **Filters.** Fast DC, CCS, Type 2, CHAdeMO, Tesla/NACS and open 24/7.
 - **Nearby list.** The closest chargers, with real **driving** distance and drive time (OSRM distance matrix).
 - **Range finder.** Enter the range your car shows, in km or mi, and optionally keep a 10% reserve. Volt draws the reach circle, checks road distances, and ranks every charger you can reach. Each result shows the distance, the drive time and how much range you'll have left when you arrive.
@@ -12,7 +12,8 @@ A Flutter app for iOS and Android that shows every EV charger on a dark, high-co
 - **Live navigation.** The map turns so your direction of travel is up, and the camera follows you more loosely at higher speed. You get the next turn plus the one after it, with remaining distance, time and arrival time updated on every GPS fix. Volt reroutes automatically when you go off route, detects arrival, and keeps the screen on.
 - **Place search.** Search addresses and towns (Photon) as well as loaded chargers.
 - **Saved chargers.** Save favourites. Settings and the last map position are kept between sessions.
-- **Map styles.** Night (default), Streets and Satellite.
+- **Light and dark mode.** System, Light or Dark, switched instantly from the Layers button or Preferences.
+- **Map styles.** Auto (follows light/dark), Day, Night and Satellite.
 
 Design mockups for the screens: <https://claude.ai/artifact/CWnAZPw9iR4SeeKKWqEjoq>
 
@@ -23,7 +24,9 @@ flutter pub get
 flutter run            # Android device/emulator, or iOS simulator on a Mac
 ```
 
-iOS builds need a Mac with Xcode: open `ios/Runner.xcworkspace`, set your signing team, then run `flutter run` or archive.
+Android builds need **JDK 21** (required by `maplibre_gl`). If Flutter picks an older JDK, point Gradle at JDK 21 for the build, e.g. `GRADLE_OPTS=-Dorg.gradle.java.home=/path/to/jdk-21 flutter build apk`, or set it once with `flutter config --jdk-dir /path/to/jdk-21`.
+
+iOS builds need iOS 15.5+ and a Mac with Xcode: open `ios/Runner.xcworkspace`, set your signing team, then run `flutter run` or archive.
 
 ## Data sources (no API keys required)
 
@@ -31,7 +34,7 @@ iOS builds need a Mac with Xcode: open `ios/Runner.xcworkspace`, set your signin
 |---|---|---|
 | Chargers | OpenStreetMap via public Overpass servers | `--dart-define=OCM_API_KEY=…` (Open Charge Map: free key, adds operational status) or `--dart-define=OVERPASS_URL=…` |
 | Routing & distance matrix | OSRM public servers | `--dart-define=OSRM_URL=https://your-osrm` |
-| Map | OpenFreeMap vector styles (Night = `dark`, Streets = `liberty`), Esri imagery for Satellite; Esri raster fallback | swap style URLs in `lib/ui/map/map_layers.dart` |
+| Map | Volt Day / Night styles built from OpenFreeMap Liberty (bundled in `assets/map/`), Esri imagery for Satellite | regenerate with `python tool/build_map_styles.py` |
 | Search | Photon (komoot) | — |
 
 The public servers are fine for development and light use but have fair-use limits. Before a production launch you should:
@@ -90,7 +93,7 @@ lib/
   services/   Overpass + Open Charge Map, OSRM route/table, Photon, location, prefs
   state/      AppState — modes (browse/range/detail/navigating), live progress & rerouting
   ui/
-    map/      tile styles, clustered charger pins, range pins, user puck
+    map/      MapLibre map + layers (volt_map), style picker, pre-rendered pin images
     sheets/   nearby/range lists, charger details, navigation UI, modal sheets
     screens/  home (map) and search
 ```

@@ -132,7 +132,7 @@ class _SearchScreenState extends State<SearchScreen> {
                     border: Border.all(color: VoltColors.volt.withValues(alpha: 0.5)),
                   ),
                   child: Row(children: [
-                    const Icon(Icons.search_rounded, color: VoltColors.text2),
+                    Icon(Icons.search_rounded, color: VoltColors.text2),
                     const SizedBox(width: 10),
                     Expanded(
                       child: TextField(
@@ -155,7 +155,7 @@ class _SearchScreenState extends State<SearchScreen> {
                     else if (_ctrl.text.isNotEmpty)
                       IconButton(
                         tooltip: 'Clear',
-                        icon: const Icon(Icons.close_rounded, color: VoltColors.text2, size: 20),
+                        icon: Icon(Icons.close_rounded, color: VoltColors.text2, size: 20),
                         onPressed: () {
                           _ctrl.clear();
                           _onChanged('');
@@ -188,7 +188,7 @@ class _SearchScreenState extends State<SearchScreen> {
                             border: Border.all(color: VoltColors.volt.withValues(alpha: 0.45)),
                           ),
                           child: Row(children: [
-                            const Icon(Icons.alt_route_rounded, color: VoltColors.volt),
+                            Icon(Icons.alt_route_rounded, color: VoltColors.volt),
                             const SizedBox(width: 12),
                             Expanded(
                               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -196,7 +196,7 @@ class _SearchScreenState extends State<SearchScreen> {
                                 Text('Route with charging stops for your range', style: VoltText.body(12.5, color: VoltColors.text2)),
                               ]),
                             ),
-                            const Icon(Icons.chevron_right_rounded, color: VoltColors.text2),
+                            Icon(Icons.chevron_right_rounded, color: VoltColors.text2),
                           ]),
                         ),
                       ),
@@ -290,7 +290,7 @@ class _PlaceRow extends StatelessWidget {
                 width: 44,
                 height: 44,
                 decoration: BoxDecoration(color: VoltColors.surface2, borderRadius: BorderRadius.circular(14)),
-                child: const Icon(Icons.place_outlined, color: VoltColors.text2),
+                child: Icon(Icons.place_outlined, color: VoltColors.text2),
               ),
               const SizedBox(width: 12),
               Expanded(

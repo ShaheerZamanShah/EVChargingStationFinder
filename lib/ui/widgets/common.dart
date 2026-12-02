@@ -55,7 +55,7 @@ class MapIconButton extends StatelessWidget {
     required this.icon,
     required this.onTap,
     required this.tooltip,
-    this.color = VoltColors.text,
+    this.color,
     this.size = 48,
     this.background,
     this.child,
@@ -64,7 +64,7 @@ class MapIconButton extends StatelessWidget {
   final IconData icon;
   final VoidCallback? onTap;
   final String tooltip;
-  final Color color;
+  final Color? color;
   final double size;
   final Color? background;
   final Widget? child;
@@ -88,7 +88,7 @@ class MapIconButton extends StatelessWidget {
               boxShadow: floatingShadow,
             ),
             alignment: Alignment.center,
-            child: child ?? Icon(icon, color: color, size: 22),
+            child: child ?? Icon(icon, color: color ?? VoltColors.text, size: 22),
           ),
         ),
       ),
@@ -96,7 +96,7 @@ class MapIconButton extends StatelessWidget {
   }
 }
 
-const floatingShadow = [BoxShadow(color: Color(0x73000000), blurRadius: 24, offset: Offset(0, 8))];
+List<BoxShadow> get floatingShadow => VoltColors.floating;
 
 class PrimaryButton extends StatelessWidget {
   const PrimaryButton({
@@ -105,8 +105,8 @@ class PrimaryButton extends StatelessWidget {
     required this.onTap,
     this.icon,
     this.loading = false,
-    this.color = VoltColors.volt,
-    this.foreground = VoltColors.onVolt,
+    this.color,
+    this.foreground,
     this.height = 58,
     this.trailingIcon,
   });
@@ -116,13 +116,15 @@ class PrimaryButton extends StatelessWidget {
   final IconData? icon;
   final IconData? trailingIcon;
   final bool loading;
-  final Color color;
-  final Color foreground;
+  final Color? color;
+  final Color? foreground;
   final double height;
 
   @override
   Widget build(BuildContext context) {
     final enabled = onTap != null && !loading;
+    final color = this.color ?? VoltColors.volt;
+    final foreground = this.foreground ?? VoltColors.onVolt;
     return Semantics(
       button: true,
       enabled: enabled,
@@ -204,7 +206,7 @@ class SheetHandle extends StatelessWidget {
           width: 40,
           height: 5,
           margin: const EdgeInsets.only(top: 10, bottom: 6),
-          decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.18), borderRadius: BorderRadius.circular(3)),
+          decoration: BoxDecoration(color: VoltColors.text.withValues(alpha: 0.18), borderRadius: BorderRadius.circular(3)),
         ),
       );
 }

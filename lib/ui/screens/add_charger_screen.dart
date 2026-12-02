@@ -2,8 +2,8 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter_map/flutter_map.dart';
 import 'package:latlong2/latlong.dart';
+import 'package:maplibre_gl/maplibre_gl.dart' as ml;
 import 'package:provider/provider.dart';
 
 import '../../core/config.dart';
@@ -12,7 +12,7 @@ import '../../models/charger.dart';
 import '../../services/community_repository.dart';
 import '../../services/geocoding_service.dart';
 import '../../state/app_state.dart';
-import '../map/map_layers.dart';
+import '../map/map_styles.dart';
 import '../widgets/common.dart';
 
 /// Add a charger: drag the map under a fixed pin, fill in a short form.
@@ -52,7 +52,7 @@ const _plugChoices = <(String, PlugType, bool)>[
 ];
 
 class _AddChargerScreenState extends State<AddChargerScreen> {
-  final _map = MapController();
+  ml.MapLibreMapController? _map;
   final _geo = GeocodingService();
   final _name = TextEditingController();
   final _otherOperator = TextEditingController();
@@ -90,12 +90,12 @@ class _AddChargerScreenState extends State<AddChargerScreen> {
     super.dispose();
   }
 
-  void _onMapEvent(MapEvent e) {
-    _center = _map.camera.center;
-    if (e is MapEventMoveEnd || e is MapEventFlingAnimationEnd || e is MapEventDoubleTapZoomEnd) {
-      _reverseTimer?.cancel();
-      _reverseTimer = Timer(const Duration(milliseconds: 500), _reverse);
-    }
+  void _onCameraIdle() {
+    final t = _map?.cameraPosition?.target;
+    if (t == null) return;
+    _center = LatLng(t.latitude, t.longitude);
+    _reverseTimer?.cancel();
+    _reverseTimer = Timer(const Duration(milliseconds: 350), _reverse);
   }
 
   Future<void> _reverse() async {
@@ -119,7 +119,7 @@ class _AddChargerScreenState extends State<AddChargerScreen> {
       ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Location unavailable — move the map to place the pin.')));
       return;
     }
-    _map.move(u, 17);
+    _map?.animateCamera(ml.CameraUpdate.newLatLngZoom(ml.LatLng(u.latitude, u.longitude), 16), duration: const Duration(milliseconds: 600));
     _center = u;
     _reverse();
   }
@@ -181,18 +181,18 @@ class _AddChargerScreenState extends State<AddChargerScreen> {
         SizedBox(
           height: mapH,
           child: Stack(children: [
-            FlutterMap(
-              mapController: _map,
-              options: MapOptions(
-                initialCenter: _center,
-                initialZoom: 16.5,
-                minZoom: 4,
-                maxZoom: 18.5,
-                backgroundColor: const Color(0xFF0B0B0B),
-                interactionOptions: const InteractionOptions(flags: InteractiveFlag.all & ~InteractiveFlag.rotate),
-                onMapEvent: _onMapEvent,
-              ),
-              children: [...StyledTileLayer.layers(s.mapStyle == MapStyle.satellite ? MapStyle.satellite : MapStyle.dark)],
+            ml.MapLibreMap(
+              styleString: MapStyles.asset(s.mapStyle),
+              initialCameraPosition: ml.CameraPosition(target: ml.LatLng(_center.latitude, _center.longitude), zoom: 15.5),
+              minMaxZoomPreference: const ml.MinMaxZoomPreference(3, 19),
+              rotateGesturesEnabled: false,
+              tiltGesturesEnabled: false,
+              compassEnabled: false,
+              attributionEnabled: false,
+              trackCameraPosition: true,
+              myLocationEnabled: s.user != null,
+              onMapCreated: (c) => _map = c,
+              onCameraIdle: _onCameraIdle,
             ),
             // fixed centre pin
             IgnorePointer(
@@ -209,7 +209,7 @@ class _AddChargerScreenState extends State<AddChargerScreen> {
                         border: Border.all(color: VoltColors.onVolt, width: 3),
                         boxShadow: [BoxShadow(color: VoltColors.volt.withValues(alpha: 0.5), blurRadius: 18)],
                       ),
-                      child: const Icon(Icons.ev_station_rounded, color: VoltColors.onVolt, size: 24),
+                      child: Icon(Icons.ev_station_rounded, color: VoltColors.onVolt, size: 24),
                     ),
                     Container(width: 3, height: 14, color: VoltColors.volt),
                     Container(width: 8, height: 4, decoration: BoxDecoration(color: Colors.black54, borderRadius: BorderRadius.circular(4))),
@@ -254,7 +254,7 @@ class _AddChargerScreenState extends State<AddChargerScreen> {
         ),
         Expanded(
           child: Container(
-            decoration: const BoxDecoration(
+            decoration: BoxDecoration(
               color: VoltColors.surface,
               borderRadius: BorderRadius.vertical(top: Radius.circular(VoltRadii.xl)),
             ),
@@ -438,7 +438,7 @@ class _Field extends StatelessWidget {
             border: OutlineInputBorder(borderRadius: BorderRadius.circular(14), borderSide: BorderSide.none),
             focusedBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(14),
-              borderSide: const BorderSide(color: VoltColors.volt, width: 1.5),
+              borderSide: BorderSide(color: VoltColors.volt, width: 1.5),
             ),
           ),
         ),
@@ -470,7 +470,7 @@ class _Chip extends StatelessWidget {
               border: Border.all(color: selected ? VoltColors.volt : VoltColors.line),
             ),
             child: Row(mainAxisSize: MainAxisSize.min, children: [
-              if (selected) ...[const Icon(Icons.check_rounded, size: 16, color: VoltColors.volt), const SizedBox(width: 4)],
+              if (selected) ...[Icon(Icons.check_rounded, size: 16, color: VoltColors.volt), const SizedBox(width: 4)],
               Text(label, style: VoltText.body(13.5, weight: FontWeight.w600, color: selected ? VoltColors.volt : VoltColors.text)),
             ]),
           ),

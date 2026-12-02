@@ -1,16 +1,16 @@
 import 'dart:math' as math;
 
-import 'package:flutter_map/flutter_map.dart';
 import 'package:latlong2/latlong.dart';
 
 import '../core/config.dart';
+import '../core/geo.dart';
 import '../models/charger.dart';
 import 'http_util.dart';
 
 /// Loads charging stations from Open Charge Map (when a key is configured)
 /// or from OpenStreetMap through the Overpass API.
 class ChargerService {
-  Future<List<Charger>> fetchInBounds(LatLngBounds b) {
+  Future<List<Charger>> fetchInBounds(GeoBounds b) {
     if (AppConfig.hasOcm) {
       final center = b.center;
       final radiusKm = math.max(haversineKm(center, b.northEast), 1.0);
@@ -154,7 +154,7 @@ out center tags 2500;''', timeout: const Duration(seconds: 40));
 
   // ---------------------------------------------------------- Open Charge Map
 
-  Future<List<Charger>> _ocmAround(LatLng c, double radiusKm, {LatLngBounds? boundingBox}) async {
+  Future<List<Charger>> _ocmAround(LatLng c, double radiusKm, {GeoBounds? boundingBox}) async {
     final params = <String, String>{
       'output': 'json',
       'compact': 'false',

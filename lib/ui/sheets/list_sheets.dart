@@ -10,11 +10,11 @@ import '../../state/app_state.dart';
 import '../widgets/charger_tile.dart';
 import '../widgets/common.dart';
 
-BoxDecoration get sheetDecoration => const BoxDecoration(
+BoxDecoration get sheetDecoration => BoxDecoration(
       color: VoltColors.surface,
       borderRadius: BorderRadius.vertical(top: Radius.circular(VoltRadii.xl)),
       border: Border(top: BorderSide(color: VoltColors.line)),
-      boxShadow: [BoxShadow(color: Color(0x80000000), blurRadius: 40, offset: Offset(0, -12))],
+      boxShadow: [BoxShadow(color: Color(VoltColors.isDark ? 0x80000000 : 0x1F000000), blurRadius: 40, offset: Offset(0, -12))],
     );
 
 /// Browse mode: nearby chargers, closest first.
@@ -29,11 +29,19 @@ class NearbySheetContent extends StatelessWidget {
   Widget build(BuildContext context) {
     final s = context.watch<AppState>();
     final user0 = s.user;
-    // Closest by road once driving distances are known (else ~straight line).
-    final list = [...s.nearest(limit: 40)];
-    if (user0 != null) {
-      double key(Charger c) => s.driveInfo[c.id]?.meters ?? haversine(user0, c.position) * 1.35;
-      list.sort((a, b) => key(a).compareTo(key(b)));
+    // Panned away from yourself? List what's on screen, nearest the middle
+    // first, so the sheet follows the map as you explore.
+    final area = s.browsingElsewhere;
+    final List<Charger> list;
+    if (area) {
+      list = s.chargersInView(limit: 40);
+    } else {
+      // Closest by road once driving distances are known (else ~straight line).
+      list = [...s.nearest(limit: 40)];
+      if (user0 != null) {
+        double key(Charger c) => s.driveInfo[c.id]?.meters ?? haversine(user0, c.position) * 1.35;
+        list.sort((a, b) => key(a).compareTo(key(b)));
+      }
     }
     final user = s.user;
 
@@ -47,11 +55,20 @@ class NearbySheetContent extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(16, 6, 16, 12),
             sliver: SliverToBoxAdapter(
               child: Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
-                Expanded(child: Text(user == null ? 'Chargers on the map' : 'Nearby chargers', style: VoltText.display(21, weight: FontWeight.w600))),
+                Expanded(
+                  child: AnimatedSwitcher(
+                    duration: const Duration(milliseconds: 200),
+                    child: Text(
+                      area ? 'In this area' : (user == null ? 'Chargers on the map' : 'Nearby chargers'),
+                      key: ValueKey(area),
+                      style: VoltText.display(21, weight: FontWeight.w600),
+                    ),
+                  ),
+                ),
                 if (s.loadingChargers)
                   const SizedBox(width: 16, height: 16, child: CircularProgressIndicator(strokeWidth: 2))
                 else
-                  Text(user == null ? '${list.length} found' : '${list.length} nearby',
+                  Text(area || user == null ? '${list.length}${list.length == 40 ? '+' : ''} on map' : '${list.length} nearby',
                       style: VoltText.body(13, color: VoltColors.text2)),
               ]),
             ),
@@ -83,7 +100,7 @@ class NearbySheetContent extends StatelessWidget {
                 separatorBuilder: (_, _) => const SizedBox(height: 10),
                 itemBuilder: (context, i) {
                   final c = list[i];
-                  final leg = s.driveInfo[c.id];
+                  final leg = area ? null : s.driveInfo[c.id];
                   final straight = user == null ? null : haversine(user, c.position);
                   return ChargerTile(
                     charger: c,
@@ -94,7 +111,7 @@ class NearbySheetContent extends StatelessWidget {
                             ? '≈ ${Fmt.distance(straight, miles: s.useMiles)}'
                             : null,
                     duration: leg != null ? Fmt.duration(leg.seconds) : null,
-                    loadingDrive: leg == null && straight != null && s.driveLoading,
+                    loadingDrive: !area && leg == null && straight != null && s.driveLoading,
                     footnote: c.isPending ? 'Your suggestion — pending review' : null,
                     footnoteColor: VoltColors.amber,
                   );

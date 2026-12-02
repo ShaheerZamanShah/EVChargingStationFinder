@@ -77,7 +77,7 @@ class ManeuverCard extends StatelessWidget {
               child: AnimatedSwitcher(
                 duration: const Duration(milliseconds: 250),
                 child: s.rerouting
-                    ? const Padding(
+                    ? Padding(
                         key: ValueKey('rr'),
                         padding: EdgeInsets.all(17),
                         child: CircularProgressIndicator(strokeWidth: 2.6, color: VoltColors.onVolt),
@@ -109,7 +109,7 @@ class ManeuverCard extends StatelessWidget {
         Container(
           margin: const EdgeInsets.only(left: 14),
           padding: const EdgeInsets.fromLTRB(12, 7, 14, 8),
-          decoration: const BoxDecoration(
+          decoration: BoxDecoration(
             color: VoltColors.voltDeep,
             borderRadius: BorderRadius.vertical(bottom: Radius.circular(14)),
           ),
@@ -165,7 +165,7 @@ class NavigationPanel extends StatelessWidget {
                   width: 64,
                   height: 64,
                   decoration: BoxDecoration(color: VoltColors.volt.withValues(alpha: 0.14), shape: BoxShape.circle),
-                  child: const Icon(Icons.ev_station_rounded, color: VoltColors.volt, size: 32),
+                  child: Icon(Icons.ev_station_rounded, color: VoltColors.volt, size: 32),
                 ),
                 const SizedBox(height: 12),
                 Text(s.tripNav ? 'Trip complete' : 'You\'ve arrived', style: VoltText.display(24, weight: FontWeight.w600)),
@@ -241,7 +241,7 @@ class NavigationPanel extends StatelessWidget {
                     ),
                     const SizedBox(width: 8),
                     Row(children: [
-                      Container(width: 7, height: 7, decoration: const BoxDecoration(color: VoltColors.volt, shape: BoxShape.circle)),
+                      Container(width: 7, height: 7, decoration: BoxDecoration(color: VoltColors.volt, shape: BoxShape.circle)),
                       const SizedBox(width: 6),
                       Text('Live', style: VoltText.body(12, weight: FontWeight.w700, color: VoltColors.volt)),
                     ]),

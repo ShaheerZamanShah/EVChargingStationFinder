@@ -136,7 +136,7 @@ class _TripPlannerScreenState extends State<TripPlannerScreen> {
                               ? null
                               : IconButton(
                                   tooltip: 'Use my location',
-                                  icon: const Icon(Icons.gps_fixed_rounded, size: 20, color: VoltColors.text2),
+                                  icon: Icon(Icons.gps_fixed_rounded, size: 20, color: VoltColors.text2),
                                   onPressed: () => setState(() => _from = _Endpoint('Your location', s.user, isMyLocation: true)),
                                 ),
                         ),
@@ -159,7 +159,7 @@ class _TripPlannerScreenState extends State<TripPlannerScreen> {
                       child: IconButton(
                         tooltip: 'Swap start and destination',
                         onPressed: _to == null ? null : _swap,
-                        icon: const Icon(Icons.swap_vert_rounded, color: VoltColors.text),
+                        icon: Icon(Icons.swap_vert_rounded, color: VoltColors.text),
                       ),
                     ),
                   ]),

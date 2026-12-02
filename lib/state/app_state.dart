@@ -2,7 +2,6 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter_map/flutter_map.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
@@ -21,7 +20,11 @@ import '../services/prefs_service.dart';
 import '../services/routing_service.dart';
 import '../services/trip_planner.dart';
 
-enum MapStyle { dark, streets, satellite }
+/// Map look. [auto] follows the app's light/dark theme.
+enum MapStyle { auto, day, night, satellite }
+
+/// App appearance setting.
+enum AppTheme { system, light, dark }
 
 enum AppMode { browse, range, detail, navigating, trip }
 
@@ -50,7 +53,8 @@ class AppState extends ChangeNotifier {
   // ------------------------------------------------------------------ state
   bool ready = false;
   AppMode mode = AppMode.browse;
-  MapStyle mapStyle = MapStyle.dark;
+  MapStyle mapStyle = MapStyle.auto;
+  AppTheme appTheme = AppTheme.system;
 
   LocationAccess access = LocationAccess.unknown;
   LatLng? user;
@@ -63,7 +67,7 @@ class AppState extends ChangeNotifier {
   int chargersVersion = 0;
   bool loadingChargers = false;
   String? chargerError;
-  final List<LatLngBounds> _loaded = [];
+  final List<GeoBounds> _loaded = [];
   int _chargerReq = 0;
   ChargerFilter filter = const ChargerFilter();
 
@@ -179,7 +183,8 @@ class AppState extends ChangeNotifier {
     useMiles = prefs.useMiles;
     reserve = prefs.reserve;
     saved = prefs.saved;
-    mapStyle = MapStyle.values.firstWhere((s) => s.name == prefs.mapStyle, orElse: () => MapStyle.dark);
+    mapStyle = MapStyle.values.firstWhere((s) => s.name == prefs.mapStyle, orElse: () => MapStyle.auto);
+    appTheme = AppTheme.values.firstWhere((t) => t.name == prefs.appTheme, orElse: () => AppTheme.system);
     for (final c in saved) {
       _chargers[c.id] = c;
     }
@@ -360,18 +365,15 @@ class AppState extends ChangeNotifier {
   }
 
   // -------------------------------------------------------------- chargers
-  Future<void> loadChargersFor(LatLngBounds view, double zoom) async {
-    if (zoom < 8.5) return;
+  Future<void> loadChargersFor(GeoBounds view, double zoom) async {
+    if (zoom < 7.5) return; // MapLibre zoom (512px tiles)
     if (_loaded.any((b) => b.containsBounds(view))) return;
     // Fetch a padded area so small pans don't trigger new requests.
     var padded = _pad(view, 0.35);
     const maxSpan = 1.2;
     if (padded.north - padded.south > maxSpan || padded.east - padded.west > maxSpan) {
       final c = view.center;
-      padded = LatLngBounds(
-        LatLng(c.latitude - maxSpan / 2, c.longitude - maxSpan / 2),
-        LatLng(c.latitude + maxSpan / 2, c.longitude + maxSpan / 2),
-      );
+      padded = GeoBounds(c.latitude - maxSpan / 2, c.longitude - maxSpan / 2, c.latitude + maxSpan / 2, c.longitude + maxSpan / 2);
     }
     final req = ++_chargerReq;
     loadingChargers = true;
@@ -398,7 +400,43 @@ class AppState extends ChangeNotifier {
     }
   }
 
-  void retryChargers(LatLngBounds view, double zoom) {
+  // The area the map is showing (updated when the camera settles).
+  GeoBounds? viewBounds;
+  LatLng? viewCenter;
+  double viewZoom = 12;
+
+  /// True when the user has panned the map well away from themselves, so
+  /// the list should show chargers in the visible area instead of "nearby".
+  bool get browsingElsewhere {
+    final c = viewCenter, u = user;
+    if (c == null || viewZoom < 8) return false;
+    if (u == null) return true;
+    return haversine(c, u) > 4000 && !(viewBounds?.contains(u) ?? false);
+  }
+
+  List<Charger>? _areaCache;
+  Object? _areaKey;
+
+  /// Chargers inside the visible area, closest to its centre first.
+  List<Charger> chargersInView({int limit = 40}) {
+    final b = viewBounds, c = viewCenter;
+    if (b == null || c == null) return const [];
+    final key = (chargersVersion, filter, b.south, b.west, b.north, b.east);
+    if (_areaCache != null && key == _areaKey) return _areaCache!;
+    _areaKey = key;
+    final list = visibleChargers.where((x) => b.contains(x.position)).toList()
+      ..sort((a, z) => haversine(a.position, c).compareTo(haversine(z.position, c)));
+    return _areaCache = list.take(limit).toList();
+  }
+
+  void setView(GeoBounds bounds, LatLng center, double zoom) {
+    viewBounds = bounds;
+    viewCenter = center;
+    viewZoom = zoom;
+    notifyListeners();
+  }
+
+  void retryChargers(GeoBounds view, double zoom) {
     _loaded.clear();
     loadChargersFor(view, zoom);
   }
@@ -425,9 +463,8 @@ class AppState extends ChangeNotifier {
     chargersVersion++;
   }
 
-  LatLngBounds _pad(LatLngBounds b, double f) {
-    final dLat = (b.north - b.south) * f, dLng = (b.east - b.west) * f;
-    return LatLngBounds(LatLng(b.south - dLat, b.west - dLng), LatLng(b.north + dLat, b.east + dLng));
+  GeoBounds _pad(GeoBounds b, double f) {
+    return b.pad(f);
   }
 
   void setShowHome(bool v) {
@@ -893,6 +930,12 @@ class AppState extends ChangeNotifier {
   }
 
   // ----------------------------------------------------------------- misc
+  void setAppTheme(AppTheme t) {
+    appTheme = t;
+    prefs.appTheme = t.name;
+    notifyListeners();
+  }
+
   void setMapStyle(MapStyle s) {
     mapStyle = s;
     prefs.mapStyle = s.name;

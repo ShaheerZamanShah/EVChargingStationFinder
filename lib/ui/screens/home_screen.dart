@@ -3,7 +3,6 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter_map/flutter_map.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:provider/provider.dart';
 
@@ -16,8 +15,8 @@ import '../../models/place.dart';
 import '../../models/trip.dart';
 import '../../services/location_service.dart';
 import '../../state/app_state.dart';
-import '../map/live_layers.dart';
-import '../map/map_layers.dart';
+import '../map/map_styles.dart';
+import '../map/volt_map.dart';
 import '../sheets/detail_panel.dart';
 import '../sheets/list_sheets.dart';
 import '../sheets/modal_sheets.dart';
@@ -36,14 +35,11 @@ class HomeScreen extends StatefulWidget {
   State<HomeScreen> createState() => _HomeScreenState();
 }
 
-class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
-  final _map = MapController();
-  final _clusters = ClusterCache();
+class _HomeScreenState extends State<HomeScreen> {
+  final _map = VoltMapController();
   final _browseSheet = DraggableScrollableController();
   final _rangeSheet = DraggableScrollableController();
   final _tripSheet = DraggableScrollableController();
-  late final AnimationController _cam = AnimationController(vsync: this);
-  VoidCallback? _camListener;
 
   late final AppState _s = context.read<AppState>();
   late final LatLng _initialCenter;
@@ -51,11 +47,9 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
 
   final _sheetExtent = ValueNotifier<double>(0.3);
   final _panelHeight = ValueNotifier<double>(0);
-  Timer? _idle;
   bool _mapReady = false;
   bool _centeredOnUser = false;
   bool _follow = true;
-  bool _rotated = false;
   String? _fittedRouteFor;
   bool _wasRangeLoading = false;
   bool _wasTripLoading = false;
@@ -64,20 +58,22 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
 
   static const _browseMin = 0.13, _browseInit = 0.3, _sheetMax = 0.9;
 
+  /// Camera tilt while navigating, for a 3D look ahead down the road.
+  static const _navTilt = 50.0;
+
   @override
   void initState() {
     super.initState();
     final last = _s.prefs.lastCamera;
     _initialCenter = last != null ? LatLng(last.$1, last.$2) : (_s.user ?? AppConfig.fallbackCenter);
-    _initialZoom = last?.$3 ?? (_s.user != null ? 14 : 11);
+    _initialZoom = last?.$3 ?? (_s.user != null ? 13 : 10);
     _s.addListener(_onState);
   }
 
   @override
   void dispose() {
     _s.removeListener(_onState);
-    _idle?.cancel();
-    _cam.dispose();
+    _map.dispose();
     _sheetExtent.dispose();
     _panelHeight.dispose();
     _browseSheet.dispose();
@@ -87,38 +83,13 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
   }
 
   // ------------------------------------------------------------- camera
+  // Zoom levels below are MapLibre's (512 px tiles): street level is ~15.
   double get _screenH => MediaQuery.sizeOf(context).height;
   EdgeInsets get _safe => MediaQuery.paddingOf(context);
 
-  void _animateTo(
-    LatLng center,
-    double zoom, {
-    double? rotation,
-    Duration duration = const Duration(milliseconds: 750),
-    Curve curve = Curves.easeInOutCubic,
-  }) {
+  void _animateTo(LatLng center, double zoom, {double? bearing, double? tilt, Duration duration = const Duration(milliseconds: 700)}) {
     if (!_mapReady) return;
-    final cam = _map.camera;
-    final c0 = cam.center, z0 = cam.zoom, r0 = cam.rotation;
-    final r1 = rotation ?? r0;
-    final dr = ((r1 - r0 + 540) % 360) - 180;
-    final z1 = zoom.clamp(3.0, 19.0);
-    final km = haversine(c0, center) / 1000;
-    final dip = km > 40 ? math.min(3.0, math.log(km / 40) + 1) : 0.0;
-    _cam.stop();
-    if (_camListener != null) _cam.removeListener(_camListener!);
-    _cam.duration = dip > 0 ? const Duration(milliseconds: 1300) : duration;
-    _camListener = () {
-      final t = curve.transform(_cam.value);
-      final z = z0 + (z1 - z0) * t - dip * math.sin(math.pi * t);
-      _map.moveAndRotate(
-        LatLng(c0.latitude + (center.latitude - c0.latitude) * t, c0.longitude + (center.longitude - c0.longitude) * t),
-        z,
-        r0 + dr * t,
-      );
-    };
-    _cam.addListener(_camListener!);
-    _cam.forward(from: 0);
+    _map.animateTo(center, zoom, bearing: bearing, tilt: tilt, duration: duration);
   }
 
   EdgeInsets _fitPadding() {
@@ -128,25 +99,22 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
       AppMode.browse => _screenH * _sheetExtent.value + 76,
       AppMode.range => _screenH * 0.42,
       AppMode.trip => _screenH * 0.46,
+      // The detail panel may not be measured yet (e.g. straight after
+      // navigation ends, when the smaller nav panel was last measured).
+      AppMode.detail => math.max(_panelHeight.value, _screenH * 0.6),
       _ => math.max(_panelHeight.value, _screenH * 0.35),
     };
     // Right side leaves room for the floating map buttons.
     return EdgeInsets.fromLTRB(48, top, 88, bottom + 28);
   }
 
-  void _fitPoints(List<LatLng> pts, {double maxZoom = 16.5}) {
+  void _fitPoints(List<LatLng> pts, {double maxZoom = 15.5}) {
     if (!_mapReady || pts.isEmpty) return;
     if (pts.length == 1) {
-      _animateTo(pts.first, 15, rotation: 0);
+      _animateTo(pts.first, 14, bearing: 0, tilt: 0);
       return;
     }
-    final b = LatLngBounds.fromPoints(pts);
-    if ((b.north - b.south).abs() < 1e-5 && (b.east - b.west).abs() < 1e-5) {
-      _animateTo(b.center, 17, rotation: 0);
-      return;
-    }
-    final target = CameraFit.bounds(bounds: b, padding: _fitPadding(), maxZoom: maxZoom).fit(_map.camera.withRotation(0));
-    _animateTo(target.center, target.zoom, rotation: 0);
+    _map.fitPoints(pts, _fitPadding(), maxZoom: maxZoom);
   }
 
   void _followUser({bool first = false}) {
@@ -154,17 +122,17 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
     if (u == null || !_mapReady) return;
     if (!first && _lastFollowed != null && haversine(_lastFollowed!, u) < 0.5) return;
     _lastFollowed = u;
-    final h = _s.heading >= 0 ? _s.heading : -_map.camera.rotation;
-    final z = 17.4 - (_s.speed.clamp(0, 30) / 30) * 1.8;
+    final h = _s.heading >= 0 ? _s.heading : _map.bearing.value;
+    final z = 16.6 - (_s.speed.clamp(0, 30) / 30) * 1.6;
     // Put the puck in the lower part of the visible map, Google-Maps style.
-    final shiftPx = _screenH * 0.17;
+    final shiftPx = _screenH * 0.12;
     final center = offsetPoint(u, metersPerPixel(u.latitude, z) * shiftPx, h);
     _animateTo(
       center,
       z,
-      rotation: -h,
-      duration: first ? const Duration(milliseconds: 900) : const Duration(milliseconds: 950),
-      curve: first ? Curves.easeInOutCubic : Curves.linear,
+      bearing: h,
+      tilt: _navTilt,
+      duration: first ? const Duration(milliseconds: 1000) : const Duration(milliseconds: 950),
     );
   }
 
@@ -175,15 +143,16 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
 
     if (!_centeredOnUser && s.user != null && _mapReady) {
       _centeredOnUser = true;
-      final far = haversine(_map.camera.center, s.user!) > 3000;
+      final c = _map.center;
+      final far = c == null || haversine(c, s.user!) > 3000;
       if (far || s.prefs.lastCamera == null) {
         // Open on the user plus their closest few chargers, so the map is
         // useful at a glance instead of an empty close-up.
         final near = s.nearest(limit: 3).where((c) => haversine(c.position, s.user!) < 80000).toList();
         if (near.isEmpty) {
-          _animateTo(s.user!, 14.5);
+          _animateTo(s.user!, 13.5);
         } else {
-          _fitPoints([s.user!, ...near.map((c) => c.position)], maxZoom: 15);
+          _fitPoints([s.user!, ...near.map((c) => c.position)], maxZoom: 14);
         }
       }
     }
@@ -195,8 +164,11 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
       } else if (_follow) {
         _followUser();
       }
-    } else if (_lastMode == AppMode.navigating && s.mode == AppMode.detail) {
-      _fittedRouteFor = null; // re-fit after ending navigation
+    } else if (_lastMode == AppMode.navigating) {
+      // Leaving navigation: back to a flat, north-up map.
+      if (s.mode == AppMode.detail) _fittedRouteFor = null; // re-fit the route
+      final c = _map.center;
+      if (c != null && s.mode != AppMode.detail && s.mode != AppMode.trip) _animateTo(c, math.min(_map.zoom, 15), bearing: 0, tilt: 0);
     }
 
     // Trip planned (or back from trip navigation): frame the whole journey.
@@ -205,7 +177,7 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         final t = _s.trip;
         if (!mounted || t == null) return;
-        _fitPoints([...t.route.points, ...t.waypoints], maxZoom: 15);
+        _fitPoints([...t.route.points, ...t.waypoints], maxZoom: 14);
       });
     }
     _wasTripLoading = s.tripLoading;
@@ -221,7 +193,7 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
     if (s.mode == AppMode.range && _wasRangeLoading && !s.rangeLoading) {
       final pts = [if (s.user != null) s.user!, ...s.rangeResults.take(12).map((r) => r.charger.position)];
       if (pts.length > 1) {
-        _fitPoints(pts, maxZoom: 15);
+        _fitPoints(pts, maxZoom: 14);
       } else if (s.user != null) {
         _fitRangeCircle();
       }
@@ -243,37 +215,25 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
     final u = _s.user;
     if (u == null) return;
     final r = _s.usableRangeKm * 1000;
-    _fitPoints([offsetPoint(u, r, 0), offsetPoint(u, r, 90), offsetPoint(u, r, 180), offsetPoint(u, r, 270)], maxZoom: 14);
+    _fitPoints([offsetPoint(u, r, 0), offsetPoint(u, r, 90), offsetPoint(u, r, 180), offsetPoint(u, r, 270)], maxZoom: 13);
   }
 
-  void _onMapEvent(MapEvent e) {
-    final user = e.source != MapEventSource.mapController && e is! MapEventNonRotatedSizeChange;
-    if (user) {
-      if (_cam.isAnimating) _cam.stop();
-      if (_s.mode == AppMode.navigating && _follow && (e is MapEventMoveStart || e is MapEventRotateStart || e is MapEventMove)) {
-        setState(() => _follow = false);
-      }
-    }
-    final rotated = _map.camera.rotation.abs() > 0.5;
-    if (rotated != _rotated) setState(() => _rotated = rotated);
-    if (e is MapEventMoveEnd ||
-        e is MapEventFlingAnimationEnd ||
-        e is MapEventDoubleTapZoomEnd ||
-        e is MapEventRotateEnd ||
-        e is MapEventScrollWheelZoom ||
-        (e is MapEventMove && e.source == MapEventSource.mapController)) {
-      _scheduleIdle();
-    }
+  /// The user touched the map: stop following them during navigation.
+  void _onUserGesture() {
+    if (_s.mode == AppMode.navigating && _follow) setState(() => _follow = false);
   }
 
-  void _scheduleIdle() {
-    _idle?.cancel();
-    _idle = Timer(const Duration(milliseconds: 450), () {
-      if (!mounted || !_mapReady || _s.mode == AppMode.navigating) return;
-      final cam = _map.camera;
-      _s.loadChargersFor(cam.visibleBounds, cam.zoom);
-      _s.prefs.setLastCamera(cam.center.latitude, cam.center.longitude, cam.zoom);
-    });
+  /// The camera came to rest: load chargers for the new area and update the
+  /// "in this area" list straight away.
+  Future<void> _onIdle() async {
+    if (!mounted || !_mapReady || _s.mode == AppMode.navigating) return;
+    final b = await _map.visibleBounds();
+    final c = _map.center;
+    if (!mounted || b == null || c == null) return;
+    final z = _map.zoom;
+    _s.loadChargersFor(b, z);
+    _s.setView(b, c, z);
+    _s.prefs.setLastCamera(c.latitude, c.longitude, z);
   }
 
   // ----------------------------------------------------------- actions
@@ -282,10 +242,10 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
     _fittedRouteFor = null;
     _s.selectCharger(c);
     if (_mapReady) {
-      final z = math.max(_map.camera.zoom, 14.0);
+      final z = math.max(_map.zoom, 13.0);
       // Keep the pin above the detail panel while the route loads.
       final shift = metersPerPixel(c.position.latitude, z) * _screenH * 0.2;
-      _animateTo(offsetPoint(c.position, shift, 180), z, rotation: 0);
+      _animateTo(offsetPoint(c.position, shift, 180), z, bearing: 0, tilt: 0);
     }
   }
 
@@ -309,7 +269,7 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
       _select(res);
     } else if (res is Place) {
       if (_s.mode == AppMode.range) _s.exitRange();
-      _animateTo(res.position, 14, rotation: 0);
+      _animateTo(res.position, 13, bearing: 0, tilt: 0);
     }
   }
 
@@ -321,7 +281,7 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
     _wasTripLoading = true;
     unawaited(_s.planTrip(req));
     // Frame start and destination while the route is computed.
-    _fitPoints([req.origin, req.destination], maxZoom: 14);
+    _fitPoints([req.origin, req.destination], maxZoom: 13);
   }
 
   /// One-tap trip to a charger that's out of range.
@@ -363,7 +323,7 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
       _followUser(first: true);
       return;
     }
-    _animateTo(u, math.max(_map.camera.zoom, 15), rotation: 0);
+    _animateTo(u, math.max(_map.zoom, 14), bearing: 0, tilt: 0);
   }
 
   void _requestLocation() {
@@ -415,12 +375,12 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
   @override
   Widget build(BuildContext context) {
     final mode = context.select((AppState s) => s.mode);
-    final style = context.select((AppState s) => s.mapStyle);
     // Also rebuild (cheaply) when these change; everything else listens locally.
-    context.select((AppState s) => (s.access, s.selected?.id));
+    context.select((AppState s) => (s.access, s.selected?.id, s.mapStyle));
     final s = _s;
     return AnnotatedRegion<SystemUiOverlayStyle>(
-      value: SystemUiOverlayStyle.light.copyWith(statusBarColor: Colors.transparent, systemNavigationBarColor: VoltColors.surface),
+      value: (VoltColors.isDark ? SystemUiOverlayStyle.light : SystemUiOverlayStyle.dark)
+          .copyWith(statusBarColor: Colors.transparent, systemNavigationBarColor: VoltColors.surface),
       child: PopScope(
         canPop: mode == AppMode.browse,
         onPopInvokedWithResult: (didPop, _) {
@@ -431,7 +391,7 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
           resizeToAvoidBottomInset: false,
           body: Stack(
             children: [
-              Positioned.fill(child: RepaintBoundary(child: _buildMap(style))),
+              Positioned.fill(child: _buildMap()),
               // subtle top scrim so overlays read on bright tiles
               Positioned(
                 left: 0,
@@ -476,48 +436,25 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
     );
   }
 
-  Widget _buildMap(MapStyle style) {
-    return FlutterMap(
-      mapController: _map,
-      options: MapOptions(
-        initialCenter: _initialCenter,
-        initialZoom: _initialZoom,
-        minZoom: 3,
-        maxZoom: 19,
-        // Matches each basemap's own background so loading tiles don't flash.
-        backgroundColor: switch (style) {
-          MapStyle.dark => const Color(0xFF0B0B0B),
-          MapStyle.streets => const Color(0xFFF8F4F0),
-          MapStyle.satellite => const Color(0xFF0B0F0B),
-        },
-        interactionOptions: const InteractionOptions(flags: InteractiveFlag.all),
-        onMapEvent: _onMapEvent,
-        onLongPress: (_, point) {
-          if (_s.mode == AppMode.browse) {
-            HapticFeedback.heavyImpact();
-            _addCharger(point);
-          }
-        },
-        onMapReady: () {
-          _mapReady = true;
-          _scheduleIdle();
-          _onState();
-        },
-      ),
-      children: [
-        ...StyledTileLayer.layers(style),
-        const RangeCircleLayer(),
-        const UnreachableDotsLayer(),
-        const AccuracyLayer(),
-        const RouteLayer(),
-        const TripStopsLayer(),
-        ChargersLayer(
-          cache: _clusters,
-          onTap: _select,
-          onCluster: (b) => _fitPoints([b.southWest, b.northEast], maxZoom: math.min(19, _map.camera.zoom + 4)),
-        ),
-        const UserLayer(),
-      ],
+  Widget _buildMap() {
+    return VoltMap(
+      controller: _map,
+      initialCenter: _initialCenter,
+      initialZoom: _initialZoom,
+      onChargerTap: _select,
+      onIdle: _onIdle,
+      onUserGesture: _onUserGesture,
+      onLongPress: (point) {
+        if (_s.mode == AppMode.browse) {
+          HapticFeedback.heavyImpact();
+          _addCharger(point);
+        }
+      },
+      onReady: () {
+        _mapReady = true;
+        _onIdle();
+        _onState();
+      },
     );
   }
 
@@ -529,7 +466,11 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
           onSaved: _openSaved,
           onEnableLocation: _requestLocation,
           onRetry: () {
-            if (_mapReady) _s.retryChargers(_map.camera.visibleBounds, _map.camera.zoom);
+            if (_mapReady) {
+              _map.visibleBounds().then((b) {
+                if (b != null) _s.retryChargers(b, _map.zoom);
+              });
+            }
           },
         );
       case AppMode.range:
@@ -551,7 +492,7 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
 
   Future<void> _addCharger([LatLng? at]) async {
     HapticFeedback.selectionClick();
-    final msg = await AddChargerScreen.open(context, at: at ?? (_mapReady ? _map.camera.center : null));
+    final msg = await AddChargerScreen.open(context, at: at ?? (_mapReady ? _map.center : null));
     if (msg != null && mounted) {
       ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(msg)));
     }
@@ -585,7 +526,7 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
           initial: 0.46,
           builder: (sc) => TripSheetContent(
             scroll: sc,
-            onFocus: (p) => _animateTo(p, math.max(_map.camera.zoom, 13), rotation: 0),
+            onFocus: (p) => _animateTo(p, math.max(_map.zoom, 12), bearing: 0, tilt: 0),
             onStart: _startTripNav,
             onEdit: _openTripPlanner,
           ),
@@ -702,27 +643,29 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
                         crossAxisAlignment: CrossAxisAlignment.end,
                         mainAxisSize: MainAxisSize.min,
                         children: [
-                          if (_rotated)
-                            Padding(
-                              padding: const EdgeInsets.only(bottom: 10),
-                              child: MapIconButton(
-                                icon: Icons.explore_rounded,
-                                tooltip: 'Point north',
-                                onTap: () {
-                                  if (mode == AppMode.navigating) setState(() => _follow = false);
-                                  _animateTo(
-                                    _map.camera.center,
-                                    _map.camera.zoom,
-                                    rotation: 0,
-                                    duration: const Duration(milliseconds: 400),
-                                  );
-                                },
-                                child: Transform.rotate(
-                                  angle: _mapReady ? _map.camera.rotation * math.pi / 180 : 0,
-                                  child: const Icon(Icons.navigation_rounded, color: VoltColors.red, size: 22),
+                          AnimatedBuilder(
+                            animation: Listenable.merge([_map.bearing, _map.tilt]),
+                            builder: (context, _) {
+                              final b = _map.bearing.value;
+                              final turned = b.abs() > 0.5 && (360 - b).abs() > 0.5;
+                              if (!turned && _map.tilt.value < 1) return const SizedBox.shrink();
+                              return Padding(
+                                padding: const EdgeInsets.only(bottom: 10),
+                                child: MapIconButton(
+                                  icon: Icons.explore_rounded,
+                                  tooltip: 'Point north',
+                                  onTap: () {
+                                    if (mode == AppMode.navigating) setState(() => _follow = false);
+                                    _map.resetNorth();
+                                  },
+                                  child: Transform.rotate(
+                                    angle: -b * math.pi / 180,
+                                    child: Icon(Icons.navigation_rounded, color: VoltColors.red, size: 22),
+                                  ),
                                 ),
-                              ),
-                            ),
+                              );
+                            },
+                          ),
                           if (mode == AppMode.browse)
                             Padding(
                               padding: const EdgeInsets.only(bottom: 10),
@@ -755,11 +698,11 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
                     Padding(
                       padding: const EdgeInsets.only(top: 6),
                       child: Text(
-                        StyledTileLayer.attribution(s.mapStyle),
+                        MapStyles.attribution(s.mapStyle),
                         style: VoltText.body(
                           9.5,
-                          color: Colors.white.withValues(alpha: 0.6),
-                        ).copyWith(shadows: const [Shadow(color: Colors.black, blurRadius: 4)]),
+                          color: VoltColors.text.withValues(alpha: 0.6),
+                        ).copyWith(shadows: [Shadow(color: VoltColors.bg, blurRadius: 4)]),
                       ),
                     ),
                 ],
@@ -817,7 +760,7 @@ class _BrowseTopBar extends StatelessWidget {
                     ),
                     child: Row(
                       children: [
-                        const Icon(Icons.search_rounded, color: VoltColors.text2, size: 22),
+                        Icon(Icons.search_rounded, color: VoltColors.text2, size: 22),
                         const SizedBox(width: 10),
                         Expanded(
                           child: Text('Search chargers or places', style: VoltText.body(15, color: VoltColors.text2)),
@@ -826,7 +769,7 @@ class _BrowseTopBar extends StatelessWidget {
                           width: 30,
                           height: 30,
                           decoration: BoxDecoration(color: VoltColors.volt, borderRadius: BorderRadius.circular(10)),
-                          child: const Icon(Icons.bolt_rounded, color: VoltColors.onVolt, size: 20),
+                          child: Icon(Icons.bolt_rounded, color: VoltColors.onVolt, size: 20),
                         ),
                       ],
                     ),
@@ -948,13 +891,14 @@ class _FilterChip extends StatelessWidget {
 }
 
 class _Banner extends StatelessWidget {
-  const _Banner({required this.icon, required this.text, required this.action, required this.onAction, this.color = VoltColors.blue});
+  const _Banner({required this.icon, required this.text, required this.action, required this.onAction, Color? color}) : _color = color; // ignore: prefer_initializing_formals
 
   final IconData icon;
   final String text;
   final String action;
   final VoidCallback onAction;
-  final Color color;
+  final Color? _color;
+  Color get color => _color ?? VoltColors.blue;
 
   @override
   Widget build(BuildContext context) => Container(
@@ -1084,8 +1028,8 @@ class _RangeCta extends StatelessWidget {
               Container(
                 width: 36,
                 height: 36,
-                decoration: const BoxDecoration(color: VoltColors.onVolt, shape: BoxShape.circle),
-                child: const Icon(Icons.battery_charging_full_rounded, color: VoltColors.volt, size: 20),
+                decoration: BoxDecoration(color: VoltColors.onVolt, shape: BoxShape.circle),
+                child: Icon(Icons.battery_charging_full_rounded, color: VoltColors.volt, size: 20),
               ),
               const SizedBox(width: 10),
               Column(
@@ -1171,7 +1115,7 @@ class _TripCta extends StatelessWidget {
         child: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
-            const Icon(Icons.alt_route_rounded, color: VoltColors.volt, size: 20),
+            Icon(Icons.alt_route_rounded, color: VoltColors.volt, size: 20),
             const SizedBox(width: 8),
             Text('Trip', style: VoltText.body(14, weight: FontWeight.w700)),
           ],

@@ -24,6 +24,9 @@ class PrefsService {
   bool get reserve => _p?.getBool('reserve') ?? true;
   set reserve(bool v) => _p?.setBool('reserve', v);
 
+  String? get appTheme => _p?.getString('appTheme');
+  set appTheme(String? v) => v == null ? _p?.remove('appTheme') : _p?.setString('appTheme', v);
+
   String? get mapStyle => _p?.getString('mapStyle');
   set mapStyle(String? v) => v == null ? _p?.remove('mapStyle') : _p?.setString('mapStyle', v);
 
@@ -40,8 +43,9 @@ class PrefsService {
 
   set saved(List<Charger> v) => _p?.setStringList('saved', v.map((c) => jsonEncode(c.toJson())).toList());
 
+  // 'lastCamera2': zoom is on MapLibre's scale (the old key used flutter_map's).
   (double, double, double)? get lastCamera {
-    final l = _p?.getStringList('lastCamera');
+    final l = _p?.getStringList('lastCamera2');
     if (l == null || l.length != 3) return null;
     final a = double.tryParse(l[0]), b = double.tryParse(l[1]), z = double.tryParse(l[2]);
     if (a == null || b == null || z == null) return null;
@@ -49,5 +53,5 @@ class PrefsService {
   }
 
   void setLastCamera(double lat, double lng, double zoom) =>
-      _p?.setStringList('lastCamera', ['$lat', '$lng', '$zoom']);
+      _p?.setStringList('lastCamera2', ['$lat', '$lng', '$zoom']);
 }

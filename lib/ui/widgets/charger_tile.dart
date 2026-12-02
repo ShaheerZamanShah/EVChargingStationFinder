@@ -27,7 +27,7 @@ class ChargerTile extends StatelessWidget {
     this.rank,
     this.highlight = false,
     this.footnote,
-    this.footnoteColor = VoltColors.volt,
+    this.footnoteColor,
   });
 
   final Charger charger;
@@ -38,7 +38,7 @@ class ChargerTile extends StatelessWidget {
   final int? rank;
   final bool highlight;
   final String? footnote;
-  final Color footnoteColor;
+  final Color? footnoteColor;
 
   @override
   Widget build(BuildContext context) {
@@ -83,7 +83,7 @@ class ChargerTile extends StatelessWidget {
                 ),
                 if (footnote != null) ...[
                   const SizedBox(height: 3),
-                  Text(footnote!, style: VoltText.body(12.5, weight: FontWeight.w600, color: footnoteColor)),
+                  Text(footnote!, style: VoltText.body(12.5, weight: FontWeight.w600, color: footnoteColor ?? VoltColors.volt)),
                 ],
               ]),
             ),
