@@ -104,3 +104,9 @@ lib/
 flutter analyze
 flutter test
 ```
+
+## Copyright
+
+Copyright (c) 2026 The Volt founders. All rights reserved.
+
+This is proprietary software. No part of this repository may be copied, modified or distributed without written permission. See [LICENSE](LICENSE).
