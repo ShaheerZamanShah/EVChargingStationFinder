@@ -7,35 +7,83 @@ import '../core/geo.dart';
 import '../models/charger.dart';
 import 'http_util.dart';
 
-/// Loads charging stations from Open Charge Map (when a key is configured)
-/// or from OpenStreetMap through the Overpass API.
+/// Loads charging stations from OpenStreetMap through the Overpass API:
+/// Volt's own server first (inside Pakistan), the public servers otherwise.
+/// With an Open Charge Map key, OCM is asked at the same time and merged in.
 class ChargerService {
+  /// How long to wait for our own server before trying the public ones. It
+  /// normally answers in well under a second.
+  static const ownServerTimeout = Duration(seconds: 10);
+
   Future<List<Charger>> fetchInBounds(GeoBounds b) {
-    if (AppConfig.hasOcm) {
-      final center = b.center;
-      final radiusKm = math.max(haversineKm(center, b.northEast), 1.0);
-      return _ocmAround(center, radiusKm, boundingBox: b);
-    }
     final bbox = '${b.south},${b.west},${b.north},${b.east}';
-    return _overpass('''
+    final osm = _overpass('''
 [out:json][timeout:25];
 (node["amenity"="charging_station"]($bbox);way["amenity"="charging_station"]($bbox););
-out center tags 1500;''');
+out center tags 1500;''', near: b.center);
+    if (!AppConfig.hasOcm) return osm;
+    final radiusKm = math.max(haversineKm(b.center, b.northEast), 1.0);
+    return _combine(osm, _ocmAround(b.center, radiusKm, boundingBox: b));
   }
 
   Future<List<Charger>> fetchAround(LatLng c, double radiusKm) {
-    if (AppConfig.hasOcm) return _ocmAround(c, radiusKm);
     final r = (radiusKm * 1000).round();
-    return _overpass('''
+    final osm = _overpass('''
 [out:json][timeout:40];
 (node["amenity"="charging_station"](around:$r,${c.latitude},${c.longitude});way["amenity"="charging_station"](around:$r,${c.latitude},${c.longitude}););
-out center tags 2500;''', timeout: const Duration(seconds: 40));
+out center tags 2500;''', near: c, timeout: const Duration(seconds: 40));
+    if (!AppConfig.hasOcm) return osm;
+    return _combine(osm, _ocmAround(c, radiusKm));
+  }
+
+  /// Either source alone is enough; this fails only when both do.
+  Future<List<Charger>> _combine(Future<List<Charger>> osmF, Future<List<Charger>> ocmF) async {
+    Object? osmError;
+    final results = await Future.wait([
+      osmF.then<List<Charger>?>((v) => v, onError: (Object e) {
+        osmError = e;
+        return null;
+      }),
+      ocmF.then<List<Charger>?>((v) => v, onError: (Object _) => null),
+    ]);
+    final osm = results[0], ocm = results[1];
+    if (osm == null) {
+      if (ocm != null) return ocm;
+      throw osmError ?? NetworkException('Charger sources unreachable');
+    }
+    if (ocm == null || ocm.isEmpty) return osm;
+    return mergeOpenData(osm, ocm);
   }
 
   // ---------------------------------------------------------------- Overpass
 
-  Future<List<Charger>> _overpass(String query, {Duration timeout = const Duration(seconds: 25)}) async {
-    final uris = AppConfig.overpassEndpoints.map(Uri.parse).toList();
+  Future<List<Charger>> _overpass(String query,
+      {required LatLng near, Duration timeout = const Duration(seconds: 25)}) async {
+    final public = AppConfig.publicOverpassEndpoints.map(Uri.parse).toList();
+    final own = AppConfig.customOverpass;
+    if (own.isEmpty || !AppConfig.ownOverpassArea.contains(near)) {
+      return _runOverpass(public, query, timeout);
+    }
+    final List<Charger> mine;
+    try {
+      mine = await _runOverpass([Uri.parse(own)], query, ownServerTimeout);
+    } catch (_) {
+      // Our server is down or restarting: the public servers take over.
+      return _runOverpass(public, query, timeout);
+    }
+    if (mine.isNotEmpty) return mine;
+    // Nothing found. Either there really are no chargers here, or the area is
+    // outside the Pakistan extract our server holds (the box is approximate,
+    // e.g. it also covers Delhi). Ask the public servers, but if they fail,
+    // our empty answer stands.
+    try {
+      return await _runOverpass(public, query, timeout);
+    } catch (_) {
+      return mine;
+    }
+  }
+
+  Future<List<Charger>> _runOverpass(List<Uri> uris, String query, Duration timeout) async {
     final json = await postFormWithFallback(uris, {'data': query}, timeout: timeout);
     final elements = (json['elements'] as List?) ?? const [];
     final out = <Charger>[];
@@ -251,3 +299,40 @@ out center tags 2500;''', timeout: const Duration(seconds: 40));
 }
 
 double haversineKm(LatLng a, LatLng b) => const Distance().as(LengthUnit.Kilometer, a, b);
+
+/// Merges Open Charge Map results into OpenStreetMap results. OSM stays the
+/// main list; an OCM station within [sameStationM] metres of an OSM one is
+/// treated as the same station and only lends its live status (when OSM has
+/// none). OCM stations OSM doesn't know are added.
+List<Charger> mergeOpenData(List<Charger> osm, List<Charger> ocm, {double sameStationM = 60}) {
+  final out = [...osm];
+  int cell(double deg) => (deg * 1000).floor(); // ~110 m
+  int key(int la, int ln) => la * 400000 + ln;
+  final grid = <int, List<int>>{};
+  for (var i = 0; i < out.length; i++) {
+    final p = out[i].position;
+    grid.putIfAbsent(key(cell(p.latitude), cell(p.longitude)), () => []).add(i);
+  }
+  for (final o in ocm) {
+    final la = cell(o.position.latitude), ln = cell(o.position.longitude);
+    int? match;
+    var best = sameStationM;
+    for (var dy = -1; dy <= 1; dy++) {
+      for (var dx = -1; dx <= 1; dx++) {
+        for (final i in grid[key(la + dy, ln + dx)] ?? const <int>[]) {
+          final d = haversine(out[i].position, o.position);
+          if (d <= best) {
+            best = d;
+            match = i;
+          }
+        }
+      }
+    }
+    if (match == null) {
+      out.add(o);
+    } else if (out[match].status == ChargerStatus.unknown && o.status != ChargerStatus.unknown) {
+      out[match] = out[match].copyWith(status: o.status);
+    }
+  }
+  return out;
+}

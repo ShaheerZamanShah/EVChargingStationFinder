@@ -13,7 +13,7 @@ A Flutter app for iOS and Android that shows every EV charger on a dark, high-co
 - **Place search.** Search addresses and towns (Photon) as well as loaded chargers.
 - **Saved chargers.** Save favourites. Settings and the last map position are kept between sessions.
 - **Light and dark mode.** System, Light or Dark, switched instantly from the Layers button or Preferences.
-- **Map styles.** Auto (follows light/dark), Day, Night and Satellite.
+- **Map styles.** Auto (follows light/dark), Day and Night.
 
 Design mockups for the screens: <https://claude.ai/artifact/CWnAZPw9iR4SeeKKWqEjoq>
 
@@ -32,18 +32,59 @@ iOS builds need iOS 15.5+ and a Mac with Xcode: open `ios/Runner.xcworkspace`, s
 
 | What | Default | Optional upgrade |
 |---|---|---|
-| Chargers | OpenStreetMap via public Overpass servers | `--dart-define=OCM_API_KEY=…` (Open Charge Map: free key, adds operational status) or `--dart-define=OVERPASS_URL=…` |
+| Chargers | OpenStreetMap via public Overpass servers | `--dart-define=OVERPASS_URL=…` (our own server, see below) and `--dart-define=OCM_API_KEY=…` (Open Charge Map: free key, merged in, adds live status) |
 | Routing & distance matrix | OSRM public servers | `--dart-define=OSRM_URL=https://your-osrm` |
-| Map | Volt Day / Night styles built from OpenFreeMap Liberty (bundled in `assets/map/`), Esri imagery for Satellite | regenerate with `python tool/build_map_styles.py` |
+| Map | Volt Day / Night styles built from OpenFreeMap Liberty (bundled in `assets/map/`) | regenerate with `python tool/build_map_styles.py` |
 | Search | Photon (komoot) | — |
 
 The public servers are fine for development and light use but have fair-use limits. Before a production launch you should:
 
-1. Get an Open Charge Map key, or host Overpass yourself.
+1. Host Overpass yourself (see "Own charger server on Railway") and add an Open Charge Map key.
 2. Use a commercial or self-hosted OSRM (or a similar routing API).
-3. For Satellite, use an Esri/ArcGIS plan that covers commercial traffic. OpenFreeMap allows commercial use with no key.
+3. Nothing to do for the map: OpenFreeMap allows commercial use with no key.
 
-Charger requests to Overpass are "hedged": the first server is asked immediately, and the next one joins every 4 s until one answers.
+Charger requests to the public Overpass servers are "hedged": the first server is asked immediately, and the next one joins every 4 s until one answers.
+
+### Where chargers come from
+
+1. **Inside Pakistan, our own Overpass server** (`OVERPASS_URL`) is asked first. If it's down or takes over 10 s, the public servers take over. If it finds nothing, the public servers are asked as well, because the coverage box is only approximate.
+2. **Outside Pakistan**, or with no `OVERPASS_URL`, the public Overpass servers are used.
+3. **With `OCM_API_KEY`**, Open Charge Map is asked at the same time. Its stations are merged in: a station both sources list (within 60 m) keeps the OpenStreetMap record and takes OCM's live status. If every Overpass server fails, OCM's results alone are shown.
+4. **The bundled Pakistan dataset** and community stations are always on the map, with or without a network.
+
+## Own charger server on Railway
+
+`deploy/overpass/Dockerfile` runs an Overpass server holding only Pakistan's OpenStreetMap data, kept up to date from Geofabrik's daily updates. All its settings are in the Dockerfile, so no Railway variables are needed. It fits the Hobby plan.
+
+1. **Create the service.** In Railway: **New Project → Deploy from GitHub repo** → this repository. In the service's **Settings**:
+   - **Root Directory:** `deploy/overpass`
+   - **Watch Paths:** `/deploy/overpass/**` (app changes then don't restart the server)
+   - **Restart policy:** On failure
+   - **Serverless / app sleeping:** off (a sleeping server can't apply its hourly updates and wakes too slowly)
+2. **Add a volume** mounted at `/db`. The default size (5 GB on Hobby) is enough: the download is about 160 MB and the finished database is a few times that.
+3. **Memory:** allow up to **4 GB** for the first start. Once the database is built, 2 GB is enough.
+4. **Deploy and watch the deploy logs.** The first start downloads the extract and builds the database (roughly 20–60 minutes). In order you should see `Running preprocessing command`, `Database created. Now updating it.`, then `Overpass container ready to receive requests`. Later restarts reuse the volume and take seconds.
+5. **Settings → Networking → Generate Domain**, target port **80**.
+6. **Check it answers.** This should return a count of Islamabad stations, not an error:
+
+   ```powershell
+   $q = '[out:json];node["amenity"="charging_station"](33.5,72.8,33.8,73.2);out count;'
+   Invoke-RestMethod -Method Post -Uri https://YOUR-DOMAIN.up.railway.app/api/interpreter -Body @{ data = $q }
+   ```
+
+7. **Usage limits** (Workspace → Usage): an email alert at about $7 and a hard limit at about $10. The server address is built into the app, so anyone could find and use it. If the limit is reached, Railway stops the server and the app falls back to the public servers and the bundled dataset.
+
+If the first start fails partway, delete the volume, add a new one at `/db`, and redeploy: the database is only built when the volume has no finished database.
+
+## Release build
+
+```powershell
+flutter build appbundle --release --obfuscate --split-debug-info=build/symbols `
+  --dart-define=OVERPASS_URL=https://YOUR-DOMAIN.up.railway.app/api/interpreter `
+  --dart-define=OCM_API_KEY=YOUR_OCM_KEY
+```
+
+Keep `build/symbols` for each release: crash reports from obfuscated builds can only be read with it.
 
 ## Pakistan charger dataset
 
@@ -96,6 +137,8 @@ lib/
     map/      MapLibre map + layers (volt_map), style picker, pre-rendered pin images
     sheets/   nearby/range lists, charger details, navigation UI, modal sheets
     screens/  home (map) and search
+deploy/
+  overpass/   Dockerfile for our own Overpass server (Railway)
 ```
 
 ## Tests
