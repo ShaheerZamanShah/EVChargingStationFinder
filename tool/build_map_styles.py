@@ -5,7 +5,6 @@
   * volt_night.json - the same detailed layer set recoloured for dark mode:
                       roads get a clear brightness hierarchy, motorways are
                       amber, buildings and labels stay readable.
-  * volt_satellite.json - Esri imagery + road and label overlays.
 
     python tool/build_map_styles.py
 """
@@ -176,34 +175,10 @@ def build_day(lib):
     return s
 
 
-# ----------------------------------------------------------------- satellite
-def build_satellite(lib):
-    esri = "https://server.arcgisonline.com/ArcGIS/rest/services"
-    return {
-        "version": 8,
-        "name": "Volt Satellite",
-        "glyphs": lib["glyphs"],
-        "sources": {
-            "imagery": {"type": "raster", "tiles": [f"{esri}/World_Imagery/MapServer/tile/{{z}}/{{y}}/{{x}}"],
-                        "tileSize": 256, "maxzoom": 19, "attribution": "© Esri, Maxar, Earthstar Geographics"},
-            "roads": {"type": "raster", "tiles": [f"{esri}/Reference/World_Transportation/MapServer/tile/{{z}}/{{y}}/{{x}}"],
-                      "tileSize": 256, "maxzoom": 19},
-            "labels": {"type": "raster", "tiles": [f"{esri}/Reference/World_Boundaries_and_Places/MapServer/tile/{{z}}/{{y}}/{{x}}"],
-                       "tileSize": 256, "maxzoom": 19},
-        },
-        "layers": [
-            {"id": "background", "type": "background", "paint": {"background-color": "#0b0f0b"}},
-            {"id": "imagery", "type": "raster", "source": "imagery"},
-            {"id": "roads", "type": "raster", "source": "roads", "paint": {"raster-opacity": 0.85}},
-            {"id": "labels", "type": "raster", "source": "labels"},
-        ],
-    }
-
-
 def main():
     lib = fetch(LIBERTY)
     OUT.mkdir(parents=True, exist_ok=True)
-    for name, style in (("volt_day", build_day(lib)), ("volt_night", build_night(lib)), ("volt_satellite", build_satellite(lib))):
+    for name, style in (("volt_day", build_day(lib)), ("volt_night", build_night(lib))):
         (OUT / f"{name}.json").write_text(json.dumps(style, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(name, len(style["layers"]), "layers")
 

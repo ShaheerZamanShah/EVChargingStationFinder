@@ -10,7 +10,6 @@ class MapStyles {
 
   static const day = 'assets/map/volt_day.json';
   static const night = 'assets/map/volt_night.json';
-  static const satellite = 'assets/map/volt_satellite.json';
 
   /// [MapStyle.auto] follows the app's light/dark appearance.
   static MapStyle resolve(MapStyle s) =>
@@ -18,7 +17,6 @@ class MapStyles {
 
   static String asset(MapStyle s) => switch (resolve(s)) {
         MapStyle.day => day,
-        MapStyle.satellite => satellite,
         _ => night,
       };
 
@@ -27,9 +25,7 @@ class MapStyles {
 
   /// The style layer our route and range overlays slide under, so road and
   /// place names stay readable on top of them.
-  static String labelsLayer(MapStyle s) => resolve(s) == MapStyle.satellite ? 'labels' : 'waterway_line_label';
+  static String labelsLayer(MapStyle s) => 'waterway_line_label';
 
-  static String attribution(MapStyle s) => resolve(s) == MapStyle.satellite
-      ? '© Esri, Maxar · OpenStreetMap'
-      : '© OpenFreeMap · OpenMapTiles · OpenStreetMap';
+  static String attribution(MapStyle s) => '© OpenFreeMap · OpenMapTiles · OpenStreetMap';
 }

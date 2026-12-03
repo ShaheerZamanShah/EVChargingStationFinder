@@ -383,8 +383,6 @@ class LayersSheet extends StatelessWidget {
           card(MapStyle.day, 'Day', Icons.light_mode_rounded, const [Color(0xFFF8F4F0), Color(0xFFBFD8EC)], const Color(0xFF4D5866)),
           const SizedBox(width: 10),
           card(MapStyle.night, 'Night', Icons.dark_mode_rounded, const [Color(0xFF283240), Color(0xFF0D1218)], const Color(0xFFDDE3EA)),
-          const SizedBox(width: 10),
-          card(MapStyle.satellite, 'Satellite', Icons.satellite_alt_rounded, const [Color(0xFF4A6B45), Color(0xFF1F2B1C)], Colors.white),
         ]),
       ]),
     );
@@ -609,7 +607,6 @@ class _SavedSheetState extends State<SavedSheet> {
               AppConfig.hasOcm ? 'https://openchargemap.org' : 'https://www.openstreetmap.org/copyright'),
           const _SourceLink('Routing: OSRM, OpenStreetMap data', 'https://project-osrm.org'),
           const _SourceLink('Map: OpenFreeMap, © OpenStreetMap contributors', 'https://openfreemap.org'),
-          const _SourceLink('Satellite: © Esri and partners', 'https://www.esri.com'),
           const _SourceLink('Search: Photon by Komoot', 'https://photon.komoot.io'),
           if (s.curatedCount > 0)
             Padding(

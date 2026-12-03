@@ -21,7 +21,8 @@ import '../services/routing_service.dart';
 import '../services/trip_planner.dart';
 
 /// Map look. [auto] follows the app's light/dark theme.
-enum MapStyle { auto, day, night, satellite }
+/// A saved style that no longer exists (e.g. the old "satellite") loads as auto.
+enum MapStyle { auto, day, night }
 
 /// App appearance setting.
 enum AppTheme { system, light, dark }

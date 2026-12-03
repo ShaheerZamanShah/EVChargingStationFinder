@@ -95,8 +95,8 @@ class VoltMapController {
   }
 }
 
-/// Volt's native (GPU) map: MapLibre vector tiles with our own day, night and
-/// satellite styles. Chargers, clusters, the route, range circle and trip
+/// Volt's native (GPU) map: MapLibre vector tiles with our own day and night
+/// styles. Chargers, clusters, the route, range circle and trip
 /// stops are style layers fed from [AppState], so panning and zooming never
 /// rebuild Flutter widgets.
 class VoltMap extends StatefulWidget {
@@ -176,8 +176,8 @@ class _VoltMapState extends State<VoltMap> {
   @override
   void reassemble() {
     super.reassemble();
-    // The app theme switched. If the map style stays the same (e.g. Satellite
-    // or a fixed Day/Night choice), rebuild our overlays in the new colours;
+    // The app theme switched. If the map style stays the same (a fixed
+    // Day or Night choice), rebuild our overlays in the new colours;
     // otherwise the style reload will do it.
     if (_styleReady && _overlayDark != VoltColors.isDark && MapStyles.asset(_s.mapStyle) == _styleAsset) {
       unawaited(_rebuildOverlays());
